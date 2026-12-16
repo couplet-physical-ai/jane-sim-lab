@@ -1,0 +1,113 @@
+{
+ "expert": {
+  "attempts": 256,
+  "mean_credit": 1.0,
+  "run_score": null,
+  "attempts_logged": 256,
+  "L_median": 20.0,
+  "L_p10": 20.0,
+  "L_mean": 20.0,
+  "share_ge5": 1.0,
+  "share_ge10": 1.0,
+  "share_ge20": 1.0,
+  "faults": {
+   "reached N": 256
+  },
+  "paddle_table_touch": 0.0,
+  "audit": {
+   "attempts": 256,
+   "paddle_table": {
+    "deepest_mm": 0.0,
+    "attempts_over_1mm": 0,
+    "attempts_touching": 0
+   },
+   "paddle_floor": {
+    "deepest_mm": 0.0,
+    "attempts_over_1mm": 0,
+    "attempts_touching": 0
+   },
+   "ball_landing": {
+    "deepest_mm": 0.0,
+    "attempts_over_1mm": 0,
+    "attempts_touching": 0
+   },
+   "ball_rim_pass_attempts": 0,
+   "ball_paddle_face": "event law (no penetration by construction)"
+  }
+ },
+ "zero": {
+  "attempts": 256,
+  "mean_credit": 0.1236,
+  "run_score": null,
+  "attempts_logged": 256,
+  "L_median": 1.0,
+  "L_p10": 0.0,
+  "L_mean": 0.54,
+  "share_ge5": 0.0,
+  "share_ge10": 0.0,
+  "share_ge20": 0.0,
+  "faults": {
+   "apex out of band / zone": 157,
+   "ball on table / floor": 155
+  },
+  "paddle_table_touch": 0.0,
+  "audit": {
+   "attempts": 312,
+   "paddle_table": {
+    "deepest_mm": 0.0,
+    "attempts_over_1mm": 0,
+    "attempts_touching": 0
+   },
+   "paddle_floor": {
+    "deepest_mm": 0.0,
+    "attempts_over_1mm": 0,
+    "attempts_touching": 0
+   },
+   "ball_landing": {
+    "deepest_mm": 1.72,
+    "attempts_over_1mm": 66,
+    "attempts_touching": 155
+   },
+   "ball_rim_pass_attempts": 79,
+   "ball_paddle_face": "event law (no penetration by construction)"
+  }
+ },
+ "random": {
+  "attempts": 256,
+  "mean_credit": 0.0027,
+  "run_score": null,
+  "attempts_logged": 256,
+  "L_median": 0.0,
+  "L_p10": 0.0,
+  "L_mean": 0.01,
+  "share_ge5": 0.0,
+  "share_ge10": 0.0,
+  "share_ge20": 0.0,
+  "faults": {
+   "apex out of band / zone": 119,
+   "double touch": 11,
+   "ball on table / floor": 267
+  },
+  "paddle_table_touch": 0.0,
+  "audit": {
+   "attempts": 397,
+   "paddle_table": {
+    "deepest_mm": 0.0,
+    "attempts_over_1mm": 0,
+    "attempts_touching": 0
+   },
+   "paddle_floor": {
+    "deepest_mm": 0.0,
+    "attempts_over_1mm": 0,
+    "attempts_touching": 0
+   },
+   "ball_landing": {
+    "deepest_mm": 1.84,
+    "attempts_over_1mm": 115,
+    "attempts_touching": 267
+   },
+   "ball_rim_pass_attempts": 60,
+   "ball_paddle_face": "event law (no penetration by construction)"
+  }
+ }
+}

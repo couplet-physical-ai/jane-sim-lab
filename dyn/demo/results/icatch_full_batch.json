@@ -1,0 +1,5417 @@
+{
+ "summary": {
+  "attempts": 100,
+  "successes": 35,
+  "success_rate": 0.35,
+  "wilson95": [
+   0.2636,
+   0.4475
+  ],
+  "mean_credit": 0.35,
+  "episodes": 20,
+  "run_score_mean": 0.1875,
+  "run_score_min": 0.0
+ },
+ "attempts": [
+  {
+   "seed": 0,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.88,
+   "launch": {
+    "p0": [
+     2.1617,
+     -0.0763,
+     1.452
+    ],
+    "aim": [
+     0.3432,
+     -0.132,
+     1.1359
+    ],
+    "T": 0.7221,
+    "v0": [
+     -2.7363,
+     -0.0718,
+     3.1762
+    ],
+    "spin": [
+     3.9991,
+     0.1,
+     -5.3517
+    ],
+    "release": 0.1757
+   },
+   "speed": 4.193,
+   "spin_rad_s": 6.68,
+   "tau_peak": [
+    4.32,
+    8.64,
+    2.01,
+    0.99,
+    0.38,
+    0.13
+   ],
+   "tau_motor_peak": [
+    4.32,
+    22.22,
+    5.81,
+    0.9,
+    0.41,
+    0.13
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.886,
+   "t_event": 0.88,
+   "t_end": 3.897777990222257
+  },
+  {
+   "seed": 1,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3004,
+     0.1295,
+     1.2869
+    ],
+    "aim": [
+     0.3727,
+     -0.0787,
+     0.9825
+    ],
+    "T": 0.6085,
+    "v0": [
+     -3.4341,
+     -0.32,
+     2.5443
+    ],
+    "spin": [
+     -13.1713,
+     3.6476,
+     -15.0851
+    ],
+    "release": 0.0979
+   },
+   "speed": 4.286,
+   "spin_rad_s": 20.36,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.7064120939702194
+  },
+  {
+   "seed": 2,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.81,
+   "launch": {
+    "p0": [
+     2.2446,
+     -0.25,
+     1.4346
+    ],
+    "aim": [
+     0.3016,
+     0.0585,
+     1.1661
+    ],
+    "T": 0.7011,
+    "v0": [
+     -3.0341,
+     0.4212,
+     3.1177
+    ],
+    "spin": [
+     -0.1076,
+     -4.9615,
+     19.4275
+    ],
+    "release": 0.1269
+   },
+   "speed": 4.371,
+   "spin_rad_s": 20.05,
+   "tau_peak": [
+    2.44,
+    9.02,
+    1.59,
+    1.0,
+    0.17,
+    0.14
+   ],
+   "tau_motor_peak": [
+    2.44,
+    20.46,
+    5.57,
+    0.96,
+    0.18,
+    0.14
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.812,
+   "t_event": 0.81,
+   "t_end": 3.827996360142542
+  },
+  {
+   "seed": 3,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2817,
+     0.2381,
+     1.7486
+    ],
+    "aim": [
+     0.3492,
+     0.0254,
+     0.9936
+    ],
+    "T": 0.7062,
+    "v0": [
+     -2.9727,
+     -0.3438,
+     2.3921
+    ],
+    "spin": [
+     5.4292,
+     -1.273,
+     5.4555
+    ],
+    "release": 0.0356
+   },
+   "speed": 3.831,
+   "spin_rad_s": 7.8,
+   "tau_peak": [
+    2.7,
+    11.78,
+    4.44,
+    1.75,
+    0.25,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.7,
+    18.17,
+    8.33,
+    1.68,
+    0.26,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.714,
+   "t_event": 0.7140000000000001,
+   "t_end": 3.741788797961237
+  },
+  {
+   "seed": 4,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3876,
+     -0.198,
+     1.3717
+    ],
+    "aim": [
+     0.3726,
+     -0.0787,
+     0.9717
+    ],
+    "T": 0.709,
+    "v0": [
+     -3.1053,
+     0.1792,
+     2.9553
+    ],
+    "spin": [
+     -1.8048,
+     -5.6058,
+     1.7393
+    ],
+    "release": 0.1315
+   },
+   "speed": 4.291,
+   "spin_rad_s": 6.14,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.8405324736535875
+  },
+  {
+   "seed": 5,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8,
+   "launch": {
+    "p0": [
+     1.9479,
+     -0.1717,
+     1.7331
+    ],
+    "aim": [
+     0.4469,
+     0.0071,
+     1.0162
+    ],
+    "T": 0.7904,
+    "v0": [
+     -2.0472,
+     0.2442,
+     3.0129
+    ],
+    "spin": [
+     7.122,
+     4.9078,
+     -1.2656
+    ],
+    "release": 0.04
+   },
+   "speed": 3.651,
+   "spin_rad_s": 8.74,
+   "tau_peak": [
+    2.18,
+    5.17,
+    4.23,
+    1.5,
+    0.16,
+    0.09
+   ],
+   "tau_motor_peak": [
+    2.18,
+    22.16,
+    10.4,
+    1.44,
+    0.16,
+    0.09
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.798,
+   "t_event": 0.8,
+   "t_end": 3.8304069832788583
+  },
+  {
+   "seed": 6,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.8977,
+     0.2163,
+     1.339
+    ],
+    "aim": [
+     0.448,
+     -0.0187,
+     0.9666
+    ],
+    "T": 0.7486,
+    "v0": [
+     -2.09,
+     -0.3317,
+     3.2263
+    ],
+    "spin": [
+     -4.4552,
+     -6.079,
+     -1.2207
+    ],
+    "release": 0.0086
+   },
+   "speed": 3.858,
+   "spin_rad_s": 7.64,
+   "tau_peak": [
+    0.06,
+    0.04,
+    0.06,
+    0.02,
+    0.01,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.06,
+    8.01,
+    3.83,
+    0.26,
+    0.01,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.7571962242219517
+  },
+  {
+   "seed": 7,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3763,
+     -0.448,
+     1.3204
+    ],
+    "aim": [
+     0.459,
+     -0.0283,
+     1.1269
+    ],
+    "T": 0.6667,
+    "v0": [
+     -3.1335,
+     0.6598,
+     3.0643
+    ],
+    "spin": [
+     2.2865,
+     1.1383,
+     7.897
+    ],
+    "release": 0.0116
+   },
+   "speed": 4.432,
+   "spin_rad_s": 8.3,
+   "tau_peak": [
+    0.01,
+    0.08,
+    0.4,
+    0.03,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.01,
+    8.01,
+    4.17,
+    0.29,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.678364789636502
+  },
+  {
+   "seed": 8,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2035,
+     -0.0482,
+     1.4949
+    ],
+    "aim": [
+     0.472,
+     0.1727,
+     1.0597
+    ],
+    "T": 0.6765,
+    "v0": [
+     -2.7621,
+     0.3531,
+     2.7154
+    ],
+    "spin": [
+     -0.1713,
+     0.3679,
+     -0.2582
+    ],
+    "release": 0.0154
+   },
+   "speed": 3.889,
+   "spin_rad_s": 0.48,
+   "tau_peak": [
+    11.72,
+    22.73,
+    19.52,
+    20.23,
+    5.57,
+    9.48
+   ],
+   "tau_motor_peak": [
+    11.72,
+    26.98,
+    25.63,
+    18.85,
+    5.72,
+    9.37
+   ],
+   "within_ceilings": false,
+   "catch_t": 0.726,
+   "t_event": 0.7260000000000004,
+   "t_end": 3.6918943307309284
+  },
+  {
+   "seed": 9,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.1656,
+     0.0612,
+     1.4726
+    ],
+    "aim": [
+     0.3875,
+     0.1043,
+     1.0331
+    ],
+    "T": 0.8078,
+    "v0": [
+     -2.4076,
+     0.0533,
+     3.4861
+    ],
+    "spin": [
+     1.555,
+     -4.9365,
+     1.2847
+    ],
+    "release": 0.1588
+   },
+   "speed": 4.237,
+   "spin_rad_s": 5.33,
+   "tau_peak": [
+    2.78,
+    11.09,
+    3.64,
+    1.6,
+    0.51,
+    0.12
+   ],
+   "tau_motor_peak": [
+    2.78,
+    18.79,
+    7.51,
+    1.48,
+    0.55,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.946,
+   "t_event": 0.9460000000000001,
+   "t_end": 3.9666241611490154
+  },
+  {
+   "seed": 10,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.8881,
+     -0.4586,
+     1.5582
+    ],
+    "aim": [
+     0.499,
+     0.181,
+     1.0087
+    ],
+    "T": 0.7864,
+    "v0": [
+     -1.9147,
+     0.8595,
+     3.2217
+    ],
+    "spin": [
+     -0.4542,
+     4.9968,
+     9.1897
+    ],
+    "release": 0.097
+   },
+   "speed": 3.845,
+   "spin_rad_s": 10.47,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.883365523600341
+  },
+  {
+   "seed": 11,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 1.0,
+   "launch": {
+    "p0": [
+     2.1494,
+     0.3667,
+     1.2626
+    ],
+    "aim": [
+     0.3434,
+     0.0181,
+     1.1109
+    ],
+    "T": 0.8826,
+    "v0": [
+     -2.2838,
+     -0.4199,
+     4.2923
+    ],
+    "spin": [
+     -7.2729,
+     -11.9859,
+     -1.7586
+    ],
+    "release": 0.1336
+   },
+   "speed": 4.88,
+   "spin_rad_s": 14.13,
+   "tau_peak": [
+    3.01,
+    9.02,
+    6.03,
+    2.1,
+    0.25,
+    0.08
+   ],
+   "tau_motor_peak": [
+    3.01,
+    22.82,
+    9.86,
+    2.26,
+    0.24,
+    0.08
+   ],
+   "within_ceilings": true,
+   "catch_t": 1.002,
+   "t_event": 1.0,
+   "t_end": 4.016194012889527
+  },
+  {
+   "seed": 12,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.8,
+   "launch": {
+    "p0": [
+     1.8641,
+     -0.3004,
+     1.646
+    ],
+    "aim": [
+     0.3206,
+     -0.1073,
+     1.0838
+    ],
+    "T": 0.6936,
+    "v0": [
+     -2.3875,
+     0.3085,
+     2.6125
+    ],
+    "spin": [
+     -7.2514,
+     0.2249,
+     -3.2032
+    ],
+    "release": 0.1357
+   },
+   "speed": 3.553,
+   "spin_rad_s": 7.93,
+   "tau_peak": [
+    4.55,
+    8.07,
+    2.78,
+    1.16,
+    0.43,
+    0.14
+   ],
+   "tau_motor_peak": [
+    4.55,
+    21.45,
+    6.57,
+    1.08,
+    0.48,
+    0.13
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.804,
+   "t_event": 0.8,
+   "t_end": 3.8292920600526896
+  },
+  {
+   "seed": 13,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.72,
+   "launch": {
+    "p0": [
+     2.1106,
+     0.0679,
+     1.5154
+    ],
+    "aim": [
+     0.3983,
+     -0.0529,
+     1.0738
+    ],
+    "T": 0.6393,
+    "v0": [
+     -2.8815,
+     -0.2054,
+     2.4725
+    ],
+    "spin": [
+     -0.3952,
+     -0.1854,
+     0.8139
+    ],
+    "release": 0.1073
+   },
+   "speed": 3.802,
+   "spin_rad_s": 0.92,
+   "tau_peak": [
+    3.06,
+    6.57,
+    6.17,
+    1.55,
+    0.28,
+    0.13
+   ],
+   "tau_motor_peak": [
+    3.06,
+    21.63,
+    11.42,
+    1.53,
+    0.28,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.726,
+   "t_event": 0.72,
+   "t_end": 3.7465724428271794
+  },
+  {
+   "seed": 14,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9,
+   "launch": {
+    "p0": [
+     1.8878,
+     0.3692,
+     1.2989
+    ],
+    "aim": [
+     0.4861,
+     -0.089,
+     1.1976
+    ],
+    "T": 0.7678,
+    "v0": [
+     -1.9716,
+     -0.6356,
+     3.7603
+    ],
+    "spin": [
+     0.6696,
+     6.2161,
+     -5.0792
+    ],
+    "release": 0.1159
+   },
+   "speed": 4.293,
+   "spin_rad_s": 8.06,
+   "tau_peak": [
+    3.34,
+    6.94,
+    3.71,
+    1.48,
+    0.28,
+    0.11
+   ],
+   "tau_motor_peak": [
+    3.34,
+    22.14,
+    9.3,
+    1.34,
+    0.28,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.896,
+   "t_event": 0.9,
+   "t_end": 3.883693555359735
+  },
+  {
+   "seed": 15,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.1382,
+     -0.1914,
+     1.2023
+    ],
+    "aim": [
+     0.3668,
+     -0.1792,
+     0.9865
+    ],
+    "T": 0.7284,
+    "v0": [
+     -2.6414,
+     0.0162,
+     3.3658
+    ],
+    "spin": [
+     0.9653,
+     -0.2376,
+     0.3981
+    ],
+    "release": 0.1203
+   },
+   "speed": 4.279,
+   "spin_rad_s": 1.07,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.8487081139057038
+  },
+  {
+   "seed": 16,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.6900000000000001,
+   "launch": {
+    "p0": [
+     1.8782,
+     -0.1056,
+     1.2177
+    ],
+    "aim": [
+     0.3685,
+     -0.09,
+     1.1672
+    ],
+    "T": 0.6643,
+    "v0": [
+     -2.4382,
+     0.0473,
+     3.275
+    ],
+    "spin": [
+     -4.2193,
+     2.299,
+     -7.743
+    ],
+    "release": 0.0431
+   },
+   "speed": 4.083,
+   "spin_rad_s": 9.11,
+   "tau_peak": [
+    3.91,
+    9.01,
+    2.48,
+    1.07,
+    0.39,
+    0.14
+   ],
+   "tau_motor_peak": [
+    3.91,
+    22.22,
+    6.7,
+    1.04,
+    0.42,
+    0.14
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.702,
+   "t_event": 0.6900000000000001,
+   "t_end": 3.7073603878537833
+  },
+  {
+   "seed": 17,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.74,
+   "launch": {
+    "p0": [
+     2.2202,
+     -0.2227,
+     1.4847
+    ],
+    "aim": [
+     0.3651,
+     -0.0725,
+     1.0157
+    ],
+    "T": 0.6887,
+    "v0": [
+     -2.9164,
+     0.2579,
+     2.7508
+    ],
+    "spin": [
+     -2.5998,
+     4.906,
+     -7.1022
+    ],
+    "release": 0.0826
+   },
+   "speed": 4.017,
+   "spin_rad_s": 9.01,
+   "tau_peak": [
+    9.12,
+    7.19,
+    5.28,
+    2.54,
+    0.6,
+    0.21
+   ],
+   "tau_motor_peak": [
+    9.12,
+    21.87,
+    9.46,
+    2.49,
+    0.61,
+    0.21
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.74,
+   "t_event": 0.74,
+   "t_end": 3.7713239858271677
+  },
+  {
+   "seed": 18,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.76,
+   "launch": {
+    "p0": [
+     2.1088,
+     -0.1857,
+     1.3161
+    ],
+    "aim": [
+     0.4254,
+     0.199,
+     1.1914
+    ],
+    "T": 0.6191,
+    "v0": [
+     -2.9304,
+     0.6675,
+     2.9033
+    ],
+    "spin": [
+     0.8764,
+     -0.9231,
+     0.5307
+    ],
+    "release": 0.1409
+   },
+   "speed": 4.179,
+   "spin_rad_s": 1.38,
+   "tau_peak": [
+    11.82,
+    6.7,
+    5.29,
+    2.5,
+    0.83,
+    0.25
+   ],
+   "tau_motor_peak": [
+    11.82,
+    21.38,
+    9.13,
+    2.46,
+    0.84,
+    0.25
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.766,
+   "t_event": 0.76,
+   "t_end": 3.7599845737867144
+  },
+  {
+   "seed": 19,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.01,
+   "launch": {
+    "p0": [
+     2.2695,
+     0.0263,
+     1.2221
+    ],
+    "aim": [
+     0.3253,
+     0.1076,
+     0.9914
+    ],
+    "T": 0.8707,
+    "v0": [
+     -2.4723,
+     0.1082,
+     4.1531
+    ],
+    "spin": [
+     0.0144,
+     -0.7968,
+     -1.5764
+    ],
+    "release": 0.1815
+   },
+   "speed": 4.834,
+   "spin_rad_s": 1.77,
+   "tau_peak": [
+    7.1,
+    7.52,
+    5.18,
+    1.75,
+    0.56,
+    0.12
+   ],
+   "tau_motor_peak": [
+    7.1,
+    22.04,
+    9.67,
+    1.89,
+    0.58,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 1.016,
+   "t_event": 1.01,
+   "t_end": 4.052198886516049
+  },
+  {
+   "seed": 20,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.78,
+   "launch": {
+    "p0": [
+     1.8736,
+     0.4756,
+     1.3204
+    ],
+    "aim": [
+     0.3249,
+     -0.1671,
+     1.0978
+    ],
+    "T": 0.7577,
+    "v0": [
+     -2.2214,
+     -0.9253,
+     3.5082
+    ],
+    "spin": [
+     1.8372,
+     -3.5294,
+     1.0829
+    ],
+    "release": 0.0582
+   },
+   "speed": 4.254,
+   "spin_rad_s": 4.12,
+   "tau_peak": [
+    6.0,
+    7.47,
+    2.61,
+    1.1,
+    0.5,
+    0.15
+   ],
+   "tau_motor_peak": [
+    6.0,
+    21.63,
+    6.6,
+    0.96,
+    0.51,
+    0.15
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.79,
+   "t_event": 0.78,
+   "t_end": 3.815917956285868
+  },
+  {
+   "seed": 21,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8200000000000001,
+   "launch": {
+    "p0": [
+     1.9153,
+     -0.2199,
+     1.6348
+    ],
+    "aim": [
+     0.3949,
+     0.0638,
+     1.1465
+    ],
+    "T": 0.7544,
+    "v0": [
+     -2.1854,
+     0.3848,
+     3.07
+    ],
+    "spin": [
+     10.5466,
+     -15.9361,
+     6.1214
+    ],
+    "release": 0.0717
+   },
+   "speed": 3.788,
+   "spin_rad_s": 20.07,
+   "tau_peak": [
+    4.39,
+    7.13,
+    5.32,
+    1.56,
+    0.36,
+    0.12
+   ],
+   "tau_motor_peak": [
+    4.39,
+    22.13,
+    9.73,
+    1.33,
+    0.37,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.822,
+   "t_event": 0.8200000000000001,
+   "t_end": 3.826105705392536
+  },
+  {
+   "seed": 22,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.05,
+   "launch": {
+    "p0": [
+     2.3021,
+     0.2381,
+     1.5792
+    ],
+    "aim": [
+     0.3404,
+     -0.1887,
+     1.1597
+    ],
+    "T": 0.8776,
+    "v0": [
+     -2.4692,
+     -0.5431,
+     3.9615
+    ],
+    "spin": [
+     4.9696,
+     5.83,
+     -0.4784
+    ],
+    "release": 0.1934
+   },
+   "speed": 4.7,
+   "spin_rad_s": 7.68,
+   "tau_peak": [
+    8.7,
+    5.63,
+    3.63,
+    1.26,
+    0.69,
+    0.16
+   ],
+   "tau_motor_peak": [
+    8.7,
+    21.12,
+    9.06,
+    1.42,
+    0.73,
+    0.16
+   ],
+   "within_ceilings": true,
+   "catch_t": 1.056,
+   "t_event": 1.05,
+   "t_end": 4.0710090380273725
+  },
+  {
+   "seed": 23,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2616,
+     0.2351,
+     1.577
+    ],
+    "aim": [
+     0.4609,
+     0.0737,
+     1.1785
+    ],
+    "T": 0.8857,
+    "v0": [
+     -2.2415,
+     -0.2009,
+     4.0164
+    ],
+    "spin": [
+     4.7261,
+     0.109,
+     -2.121
+    ],
+    "release": 0.1321
+   },
+   "speed": 4.604,
+   "spin_rad_s": 5.18,
+   "tau_peak": [
+    2.01,
+    14.89,
+    6.29,
+    1.73,
+    0.13,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.01,
+    17.61,
+    8.13,
+    1.68,
+    0.14,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 1.036,
+   "t_event": 1.036,
+   "t_end": 4.017805824914806
+  },
+  {
+   "seed": 24,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.72,
+   "launch": {
+    "p0": [
+     1.8171,
+     0.074,
+     1.5053
+    ],
+    "aim": [
+     0.3088,
+     0.141,
+     1.194
+    ],
+    "T": 0.6662,
+    "v0": [
+     -2.4266,
+     0.1031,
+     2.8454
+    ],
+    "spin": [
+     -1.3334,
+     -2.2546,
+     2.3637
+    ],
+    "release": 0.0711
+   },
+   "speed": 3.741,
+   "spin_rad_s": 3.53,
+   "tau_peak": [
+    5.8,
+    6.62,
+    2.1,
+    0.62,
+    0.54,
+    0.17
+   ],
+   "tau_motor_peak": [
+    5.8,
+    18.43,
+    5.89,
+    0.52,
+    0.58,
+    0.17
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.728,
+   "t_event": 0.72,
+   "t_end": 3.7373244618498753
+  },
+  {
+   "seed": 25,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2343,
+     0.486,
+     1.6071
+    ],
+    "aim": [
+     0.4213,
+     -0.0954,
+     1.0847
+    ],
+    "T": 0.6127,
+    "v0": [
+     -3.2037,
+     -1.01,
+     2.152
+    ],
+    "spin": [
+     8.3709,
+     -1.7858,
+     -5.8711
+    ],
+    "release": 0.0366
+   },
+   "speed": 3.989,
+   "spin_rad_s": 10.38,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.6492664396225116
+  },
+  {
+   "seed": 26,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.4446,
+     -0.4385,
+     1.6509
+    ],
+    "aim": [
+     0.4082,
+     0.0824,
+     0.903
+    ],
+    "T": 0.7546,
+    "v0": [
+     -2.9593,
+     0.7501,
+     2.7505
+    ],
+    "spin": [
+     -3.2671,
+     7.2524,
+     2.3488
+    ],
+    "release": 0.0264
+   },
+   "speed": 4.109,
+   "spin_rad_s": 8.29,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.7810299057039147
+  },
+  {
+   "seed": 27,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.67,
+   "launch": {
+    "p0": [
+     1.989,
+     -0.4572,
+     1.6513
+    ],
+    "aim": [
+     0.3988,
+     0.0635,
+     1.0626
+    ],
+    "T": 0.6522,
+    "v0": [
+     -2.6246,
+     0.8386,
+     2.3444
+    ],
+    "spin": [
+     0.8651,
+     14.9839,
+     7.8515
+    ],
+    "release": 0.0465
+   },
+   "speed": 3.618,
+   "spin_rad_s": 16.94,
+   "tau_peak": [
+    2.73,
+    6.53,
+    5.93,
+    1.65,
+    0.24,
+    0.12
+   ],
+   "tau_motor_peak": [
+    2.73,
+    21.84,
+    11.03,
+    1.43,
+    0.22,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.676,
+   "t_event": 0.67,
+   "t_end": 3.698619667999596
+  },
+  {
+   "seed": 28,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.91,
+   "launch": {
+    "p0": [
+     1.9744,
+     0.3112,
+     1.1749
+    ],
+    "aim": [
+     0.3695,
+     -0.197,
+     1.112
+    ],
+    "T": 0.7285,
+    "v0": [
+     -2.3927,
+     -0.7311,
+     3.6116
+    ],
+    "spin": [
+     -4.8443,
+     3.7581,
+     -8.1622
+    ],
+    "release": 0.1874
+   },
+   "speed": 4.394,
+   "spin_rad_s": 10.21,
+   "tau_peak": [
+    9.51,
+    7.32,
+    3.7,
+    1.76,
+    0.71,
+    0.18
+   ],
+   "tau_motor_peak": [
+    9.51,
+    21.86,
+    7.68,
+    1.64,
+    0.74,
+    0.17
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.908,
+   "t_event": 0.91,
+   "t_end": 3.915943078983008
+  },
+  {
+   "seed": 29,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.8362,
+     0.4789,
+     1.2126
+    ],
+    "aim": [
+     0.4219,
+     0.158,
+     0.997
+    ],
+    "T": 0.6918,
+    "v0": [
+     -2.2003,
+     -0.5004,
+     3.126
+    ],
+    "spin": [
+     2.7399,
+     -10.7226,
+     0.3703
+    ],
+    "release": 0.0984
+   },
+   "speed": 3.855,
+   "spin_rad_s": 11.07,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.7902136121464562
+  },
+  {
+   "seed": 30,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.985,
+     -0.1982,
+     1.6427
+    ],
+    "aim": [
+     0.4775,
+     -0.009,
+     0.9423
+    ],
+    "T": 0.6473,
+    "v0": [
+     -2.4894,
+     0.3118,
+     2.0968
+    ],
+    "spin": [
+     2.2304,
+     4.6799,
+     0.3541
+    ],
+    "release": 0.0172
+   },
+   "speed": 3.27,
+   "spin_rad_s": 5.2,
+   "tau_peak": [
+    0.02,
+    0.09,
+    0.17,
+    0.03,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.02,
+    8.01,
+    3.93,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.6644613637450356
+  },
+  {
+   "seed": 31,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.8043,
+     -0.0599,
+     1.6643
+    ],
+    "aim": [
+     0.4335,
+     0.0044,
+     0.9155
+    ],
+    "T": 0.6691,
+    "v0": [
+     -2.1805,
+     0.1145,
+     2.1618
+    ],
+    "spin": [
+     -1.5744,
+     3.4117,
+     -5.8989
+    ],
+    "release": 0.1219
+   },
+   "speed": 3.073,
+   "spin_rad_s": 6.99,
+   "tau_peak": [
+    0.02,
+    0.08,
+    0.16,
+    0.02,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.02,
+    8.01,
+    3.93,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.791054574403885
+  },
+  {
+   "seed": 32,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.4825,
+     -0.4644,
+     1.3495
+    ],
+    "aim": [
+     0.4992,
+     -0.0481,
+     1.1434
+    ],
+    "T": 0.8921,
+    "v0": [
+     -2.4435,
+     0.5363,
+     4.3675
+    ],
+    "spin": [
+     -1.0086,
+     17.7288,
+     -4.8073
+    ],
+    "release": 0.0746
+   },
+   "speed": 5.033,
+   "spin_rad_s": 18.4,
+   "tau_peak": [
+    0.0,
+    0.12,
+    0.17,
+    0.03,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.93,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.9667322546175887
+  },
+  {
+   "seed": 33,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.01,
+   "launch": {
+    "p0": [
+     1.8812,
+     0.2078,
+     1.4423
+    ],
+    "aim": [
+     0.4695,
+     0.1205,
+     0.9999
+    ],
+    "T": 0.8846,
+    "v0": [
+     -1.7422,
+     -0.1243,
+     3.9374
+    ],
+    "spin": [
+     3.7504,
+     -2.9937,
+     5.6081
+    ],
+    "release": 0.1715
+   },
+   "speed": 4.307,
+   "spin_rad_s": 7.38,
+   "tau_peak": [
+    2.99,
+    5.13,
+    4.66,
+    1.65,
+    0.24,
+    0.12
+   ],
+   "tau_motor_peak": [
+    2.99,
+    23.3,
+    9.81,
+    1.42,
+    0.27,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 1.01,
+   "t_event": 1.01,
+   "t_end": 4.056139982206308
+  },
+  {
+   "seed": 34,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2001,
+     0.0082,
+     1.463
+    ],
+    "aim": [
+     0.4346,
+     -0.1969,
+     1.0928
+    ],
+    "T": 0.854,
+    "v0": [
+     -2.2646,
+     -0.2646,
+     3.88
+    ],
+    "spin": [
+     2.6756,
+     4.7313,
+     -0.8247
+    ],
+    "release": 0.1283
+   },
+   "speed": 4.5,
+   "spin_rad_s": 5.5,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.982291485226786
+  },
+  {
+   "seed": 35,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.8214,
+     -0.0273,
+     1.3783
+    ],
+    "aim": [
+     0.424,
+     -0.0834,
+     0.9853
+    ],
+    "T": 0.7339,
+    "v0": [
+     -2.0493,
+     -0.0374,
+     3.1016
+    ],
+    "spin": [
+     -4.279,
+     -8.8363,
+     -19.3921
+    ],
+    "release": 0.117
+   },
+   "speed": 3.718,
+   "spin_rad_s": 21.74,
+   "tau_peak": [
+    0.91,
+    6.25,
+    5.76,
+    2.08,
+    0.1,
+    0.08
+   ],
+   "tau_motor_peak": [
+    0.91,
+    23.13,
+    9.76,
+    1.85,
+    0.11,
+    0.08
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.786,
+   "t_event": 0.7860000000000004,
+   "t_end": 3.850929615097833
+  },
+  {
+   "seed": 36,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.86,
+   "launch": {
+    "p0": [
+     1.8581,
+     -0.0097,
+     1.3011
+    ],
+    "aim": [
+     0.4472,
+     0.0084,
+     0.9704
+    ],
+    "T": 0.8705,
+    "v0": [
+     -1.7565,
+     0.0008,
+     4.0245
+    ],
+    "spin": [
+     3.1596,
+     7.8213,
+     8.0038
+    ],
+    "release": 0.0337
+   },
+   "speed": 4.391,
+   "spin_rad_s": 11.63,
+   "tau_peak": [
+    2.02,
+    5.28,
+    5.09,
+    1.79,
+    0.13,
+    0.08
+   ],
+   "tau_motor_peak": [
+    2.02,
+    22.55,
+    9.74,
+    1.58,
+    0.14,
+    0.08
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.854,
+   "t_event": 0.86,
+   "t_end": 3.9041956991919777
+  },
+  {
+   "seed": 37,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.1532,
+     -0.3857,
+     1.6358
+    ],
+    "aim": [
+     0.4952,
+     0.1223,
+     0.902
+    ],
+    "T": 0.8962,
+    "v0": [
+     -2.0304,
+     0.619,
+     3.6511
+    ],
+    "spin": [
+     -2.2148,
+     2.5057,
+     1.9447
+    ],
+    "release": 0.0188
+   },
+   "speed": 4.223,
+   "spin_rad_s": 3.87,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.9150858779185542
+  },
+  {
+   "seed": 38,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.72,
+   "launch": {
+    "p0": [
+     2.408,
+     0.2536,
+     1.4973
+    ],
+    "aim": [
+     0.4481,
+     0.1789,
+     1.1788
+    ],
+    "T": 0.7032,
+    "v0": [
+     -3.0301,
+     -0.1657,
+     3.0896
+    ],
+    "spin": [
+     -4.8731,
+     7.2952,
+     17.5562
+    ],
+    "release": 0.0111
+   },
+   "speed": 4.331,
+   "spin_rad_s": 19.63,
+   "tau_peak": [
+    5.05,
+    7.52,
+    5.21,
+    1.53,
+    0.39,
+    0.21
+   ],
+   "tau_motor_peak": [
+    5.05,
+    21.44,
+    10.72,
+    1.46,
+    0.42,
+    0.21
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.72,
+   "t_event": 0.72,
+   "t_end": 3.714321832742978
+  },
+  {
+   "seed": 39,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.77,
+   "launch": {
+    "p0": [
+     1.8209,
+     -0.3644,
+     1.3074
+    ],
+    "aim": [
+     0.3782,
+     0.0216,
+     0.9805
+    ],
+    "T": 0.6842,
+    "v0": [
+     -2.2629,
+     0.6067,
+     2.9186
+    ],
+    "spin": [
+     -15.2165,
+     -1.4829,
+     3.3706
+    ],
+    "release": 0.1539
+   },
+   "speed": 3.743,
+   "spin_rad_s": 15.66,
+   "tau_peak": [
+    8.43,
+    7.17,
+    5.98,
+    2.22,
+    0.52,
+    0.18
+   ],
+   "tau_motor_peak": [
+    8.43,
+    22.64,
+    9.94,
+    2.06,
+    0.49,
+    0.17
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.782,
+   "t_event": 0.77,
+   "t_end": 3.838146500154839
+  },
+  {
+   "seed": 40,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.88,
+   "launch": {
+    "p0": [
+     2.0494,
+     0.4572,
+     1.1171
+    ],
+    "aim": [
+     0.3654,
+     0.1787,
+     1.1365
+    ],
+    "T": 0.8036,
+    "v0": [
+     -2.2967,
+     -0.3774,
+     4.1186
+    ],
+    "spin": [
+     -2.5832,
+     -1.2604,
+     0.7387
+    ],
+    "release": 0.0839
+   },
+   "speed": 4.731,
+   "spin_rad_s": 2.97,
+   "tau_peak": [
+    7.32,
+    7.45,
+    5.08,
+    1.73,
+    0.58,
+    0.18
+   ],
+   "tau_motor_peak": [
+    7.32,
+    22.08,
+    9.36,
+    1.61,
+    0.64,
+    0.18
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.886,
+   "t_event": 0.88,
+   "t_end": 3.8875276846977247
+  },
+  {
+   "seed": 41,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2187,
+     -0.4056,
+     1.2843
+    ],
+    "aim": [
+     0.412,
+     -0.0248,
+     0.9427
+    ],
+    "T": 0.676,
+    "v0": [
+     -2.8903,
+     0.6524,
+     2.8452
+    ],
+    "spin": [
+     -4.6437,
+     -6.3504,
+     -14.1813
+    ],
+    "release": 0.1219
+   },
+   "speed": 4.108,
+   "spin_rad_s": 16.22,
+   "tau_peak": [
+    0.0,
+    0.22,
+    0.23,
+    0.05,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    4.0,
+    0.31,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.797902372361108
+  },
+  {
+   "seed": 42,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.8300000000000001,
+   "launch": {
+    "p0": [
+     2.2651,
+     -0.0197,
+     1.6802
+    ],
+    "aim": [
+     0.3616,
+     -0.0883,
+     1.158
+    ],
+    "T": 0.6795,
+    "v0": [
+     -3.0353,
+     -0.1157,
+     2.6316
+    ],
+    "spin": [
+     -2.447,
+     12.4671,
+     2.3301
+    ],
+    "release": 0.1642
+   },
+   "speed": 4.019,
+   "spin_rad_s": 12.92,
+   "tau_peak": [
+    3.76,
+    9.08,
+    2.87,
+    1.4,
+    0.28,
+    0.17
+   ],
+   "tau_motor_peak": [
+    3.76,
+    22.46,
+    6.96,
+    1.34,
+    0.3,
+    0.17
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.834,
+   "t_event": 0.8300000000000001,
+   "t_end": 3.8436775255321587
+  },
+  {
+   "seed": 43,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3459,
+     0.0604,
+     1.0953
+    ],
+    "aim": [
+     0.4971,
+     -0.0686,
+     0.9416
+    ],
+    "T": 0.8707,
+    "v0": [
+     -2.3467,
+     -0.1651,
+     4.2546
+    ],
+    "spin": [
+     0.6121,
+     -0.0901,
+     0.1074
+    ],
+    "release": 0.1655
+   },
+   "speed": 4.862,
+   "spin_rad_s": 0.63,
+   "tau_peak": [
+    0.0,
+    0.03,
+    0.03,
+    0.01,
+    0.02,
+    0.01
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.01,
+    0.01
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 4.036219985229051
+  },
+  {
+   "seed": 44,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2263,
+     0.183,
+     1.1886
+    ],
+    "aim": [
+     0.3716,
+     -0.0734,
+     1.0759
+    ],
+    "T": 0.7713,
+    "v0": [
+     -2.642,
+     -0.3319,
+     3.75
+    ],
+    "spin": [
+     -3.9731,
+     -4.5547,
+     -9.3401
+    ],
+    "release": 0.0654
+   },
+   "speed": 4.599,
+   "spin_rad_s": 11.13,
+   "tau_peak": [
+    4.03,
+    11.96,
+    6.27,
+    2.01,
+    0.53,
+    0.14
+   ],
+   "tau_motor_peak": [
+    4.03,
+    19.3,
+    6.86,
+    2.36,
+    0.57,
+    0.13
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.828,
+   "t_event": 0.8280000000000001,
+   "t_end": 3.836713199869285
+  },
+  {
+   "seed": 45,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2839,
+     0.4371,
+     1.6393
+    ],
+    "aim": [
+     0.3492,
+     -0.0913,
+     0.9162
+    ],
+    "T": 0.8998,
+    "v0": [
+     -2.3814,
+     -0.6452,
+     3.6863
+    ],
+    "spin": [
+     -0.0171,
+     -0.3785,
+     -1.5551
+    ],
+    "release": 0.0172
+   },
+   "speed": 4.436,
+   "spin_rad_s": 1.6,
+   "tau_peak": [
+    4.25,
+    13.46,
+    7.02,
+    1.45,
+    0.3,
+    0.1
+   ],
+   "tau_motor_peak": [
+    4.25,
+    18.57,
+    7.23,
+    1.96,
+    0.31,
+    0.09
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.878,
+   "t_event": 0.8780000000000001,
+   "t_end": 3.9170718449775834
+  },
+  {
+   "seed": 46,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.65,
+   "launch": {
+    "p0": [
+     2.154,
+     -0.4415,
+     1.7473
+    ],
+    "aim": [
+     0.3129,
+     0.1385,
+     0.9207
+    ],
+    "T": 0.6644,
+    "v0": [
+     -3.0056,
+     0.9418,
+     1.9955
+    ],
+    "spin": [
+     6.6453,
+     -2.0493,
+     2.1218
+    ],
+    "release": 0.053
+   },
+   "speed": 3.729,
+   "spin_rad_s": 7.27,
+   "tau_peak": [
+    1.76,
+    7.27,
+    6.42,
+    2.36,
+    0.26,
+    0.1
+   ],
+   "tau_motor_peak": [
+    1.76,
+    22.22,
+    10.37,
+    2.13,
+    0.25,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.652,
+   "t_event": 0.65,
+   "t_end": 3.7174404568790447
+  },
+  {
+   "seed": 47,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.9500000000000001,
+   "launch": {
+    "p0": [
+     2.2204,
+     -0.4362,
+     1.2103
+    ],
+    "aim": [
+     0.3364,
+     -0.1184,
+     1.0948
+    ],
+    "T": 0.7879,
+    "v0": [
+     -2.6289,
+     0.4158,
+     3.8515
+    ],
+    "spin": [
+     -1.5194,
+     0.4596,
+     9.8532
+    ],
+    "release": 0.1772
+   },
+   "speed": 4.682,
+   "spin_rad_s": 9.98,
+   "tau_peak": [
+    2.9,
+    8.22,
+    5.45,
+    1.35,
+    0.25,
+    0.16
+   ],
+   "tau_motor_peak": [
+    2.9,
+    22.19,
+    9.64,
+    1.28,
+    0.24,
+    0.16
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.946,
+   "t_event": 0.9500000000000001,
+   "t_end": 3.965150976067097
+  },
+  {
+   "seed": 48,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.86,
+   "launch": {
+    "p0": [
+     2.1962,
+     -0.4819,
+     1.3651
+    ],
+    "aim": [
+     0.4329,
+     0.0526,
+     1.091
+    ],
+    "T": 0.6985,
+    "v0": [
+     -2.7421,
+     0.845,
+     3.0811
+    ],
+    "spin": [
+     2.3592,
+     -9.8168,
+     -5.9408
+    ],
+    "release": 0.1869
+   },
+   "speed": 4.21,
+   "spin_rad_s": 11.71,
+   "tau_peak": [
+    12.69,
+    6.66,
+    4.99,
+    1.97,
+    0.8,
+    0.25
+   ],
+   "tau_motor_peak": [
+    12.69,
+    21.73,
+    10.32,
+    1.9,
+    0.77,
+    0.26
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.864,
+   "t_event": 0.86,
+   "t_end": 3.8853875490539327
+  },
+  {
+   "seed": 49,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.1781,
+     0.1121,
+     1.6439
+    ],
+    "aim": [
+     0.3651,
+     0.0506,
+     1.028
+    ],
+    "T": 0.7779,
+    "v0": [
+     -2.5448,
+     -0.0746,
+     3.0181
+    ],
+    "spin": [
+     4.6899,
+     -17.1953,
+     -4.852
+    ],
+    "release": 0.0086
+   },
+   "speed": 3.948,
+   "spin_rad_s": 18.47,
+   "tau_peak": [
+    2.7,
+    11.87,
+    11.36,
+    2.04,
+    0.24,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.7,
+    19.5,
+    7.82,
+    2.41,
+    0.27,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.768,
+   "t_event": 0.7680000000000001,
+   "t_end": 3.7865129222539973
+  },
+  {
+   "seed": 50,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.0143,
+     -0.0877,
+     1.4226
+    ],
+    "aim": [
+     0.4169,
+     -0.0454,
+     1.0876
+    ],
+    "T": 0.8772,
+    "v0": [
+     -2.0071,
+     0.0403,
+     4.0221
+    ],
+    "spin": [
+     10.3895,
+     -9.3322,
+     -0.5239
+    ],
+    "release": 0.1599
+   },
+   "speed": 4.495,
+   "spin_rad_s": 13.98,
+   "tau_peak": [
+    1.86,
+    9.85,
+    7.9,
+    1.53,
+    0.3,
+    0.1
+   ],
+   "tau_motor_peak": [
+    1.86,
+    20.53,
+    8.36,
+    1.68,
+    0.32,
+    0.1
+   ],
+   "within_ceilings": true,
+   "catch_t": 1.03,
+   "t_event": 1.03,
+   "t_end": 4.03713720552044
+  },
+  {
+   "seed": 51,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.97,
+   "launch": {
+    "p0": [
+     1.9394,
+     -0.171,
+     1.7057
+    ],
+    "aim": [
+     0.3904,
+     -0.0797,
+     0.9222
+    ],
+    "T": 0.8857,
+    "v0": [
+     -1.9082,
+     0.1058,
+     3.5106
+    ],
+    "spin": [
+     5.8447,
+     -1.5584,
+     1.129
+    ],
+    "release": 0.0677
+   },
+   "speed": 3.997,
+   "spin_rad_s": 6.15,
+   "tau_peak": [
+    2.02,
+    9.35,
+    7.4,
+    1.72,
+    0.25,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.02,
+    20.59,
+    8.98,
+    1.56,
+    0.29,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.91,
+   "t_event": 0.97,
+   "t_end": 3.9534145388585107
+  },
+  {
+   "seed": 52,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.6900000000000001,
+   "launch": {
+    "p0": [
+     2.1653,
+     -0.0915,
+     1.4455
+    ],
+    "aim": [
+     0.3041,
+     -0.1407,
+     1.0282
+    ],
+    "T": 0.6831,
+    "v0": [
+     -2.9523,
+     -0.0759,
+     2.7905
+    ],
+    "spin": [
+     -0.3706,
+     1.2516,
+     -0.7192
+    ],
+    "release": 0.0394
+   },
+   "speed": 4.063,
+   "spin_rad_s": 1.49,
+   "tau_peak": [
+    6.12,
+    7.58,
+    4.22,
+    1.8,
+    0.52,
+    0.16
+   ],
+   "tau_motor_peak": [
+    6.12,
+    21.94,
+    8.23,
+    1.76,
+    0.55,
+    0.16
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.692,
+   "t_event": 0.6900000000000001,
+   "t_end": 3.7225389434038836
+  },
+  {
+   "seed": 53,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.79,
+   "launch": {
+    "p0": [
+     2.0927,
+     0.3712,
+     1.0826
+    ],
+    "aim": [
+     0.3032,
+     0.0143,
+     1.1694
+    ],
+    "T": 0.6836,
+    "v0": [
+     -2.8476,
+     -0.5154,
+     3.6298
+    ],
+    "spin": [
+     -4.6996,
+     7.0625,
+     -16.6751
+    ],
+    "release": 0.1266
+   },
+   "speed": 4.642,
+   "spin_rad_s": 18.71,
+   "tau_peak": [
+    1.5,
+    6.53,
+    2.98,
+    1.24,
+    0.14,
+    0.09
+   ],
+   "tau_motor_peak": [
+    1.5,
+    18.44,
+    6.76,
+    1.3,
+    0.14,
+    0.09
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.794,
+   "t_event": 0.79,
+   "t_end": 3.8102225543306645
+  },
+  {
+   "seed": 54,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2696,
+     -0.4324,
+     1.0586
+    ],
+    "aim": [
+     0.4923,
+     0.0913,
+     0.98
+    ],
+    "T": 0.871,
+    "v0": [
+     -2.2814,
+     0.6202,
+     4.3373
+    ],
+    "spin": [
+     6.1818,
+     -8.4911,
+     12.274
+    ],
+    "release": 0.0577
+   },
+   "speed": 4.94,
+   "spin_rad_s": 16.15,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.9286819927779284
+  },
+  {
+   "seed": 55,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9400000000000001,
+   "launch": {
+    "p0": [
+     1.9609,
+     -0.311,
+     1.216
+    ],
+    "aim": [
+     0.3127,
+     -0.0959,
+     0.9922
+    ],
+    "T": 0.7924,
+    "v0": [
+     -2.2746,
+     0.2926,
+     3.6903
+    ],
+    "spin": [
+     13.4965,
+     -10.4689,
+     -4.9931
+    ],
+    "release": 0.1933
+   },
+   "speed": 4.345,
+   "spin_rad_s": 17.8,
+   "tau_peak": [
+    3.8,
+    8.2,
+    5.41,
+    1.51,
+    0.34,
+    0.13
+   ],
+   "tau_motor_peak": [
+    3.8,
+    22.66,
+    9.66,
+    1.63,
+    0.39,
+    0.13
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.948,
+   "t_event": 0.9400000000000001,
+   "t_end": 3.985765819867316
+  },
+  {
+   "seed": 56,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.8,
+   "launch": {
+    "p0": [
+     2.0688,
+     -0.2576,
+     1.6007
+    ],
+    "aim": [
+     0.3121,
+     0.1716,
+     1.1196
+    ],
+    "T": 0.7275,
+    "v0": [
+     -2.6194,
+     0.66,
+     2.9275
+    ],
+    "spin": [
+     2.1828,
+     -10.7958,
+     -7.8194
+    ],
+    "release": 0.0989
+   },
+   "speed": 3.983,
+   "spin_rad_s": 13.51,
+   "tau_peak": [
+    6.19,
+    7.86,
+    3.37,
+    1.67,
+    0.54,
+    0.17
+   ],
+   "tau_motor_peak": [
+    6.19,
+    21.59,
+    7.78,
+    1.57,
+    0.56,
+    0.17
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.806,
+   "t_event": 0.8,
+   "t_end": 3.826442705256097
+  },
+  {
+   "seed": 57,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.78,
+   "launch": {
+    "p0": [
+     2.0178,
+     -0.1206,
+     1.1812
+    ],
+    "aim": [
+     0.3327,
+     -0.0943,
+     1.0977
+    ],
+    "T": 0.7491,
+    "v0": [
+     -2.4549,
+     0.0495,
+     3.6552
+    ],
+    "spin": [
+     3.6131,
+     -8.5565,
+     -6.0018
+    ],
+    "release": 0.0543
+   },
+   "speed": 4.403,
+   "spin_rad_s": 11.06,
+   "tau_peak": [
+    3.48,
+    9.21,
+    2.87,
+    1.09,
+    0.23,
+    0.15
+   ],
+   "tau_motor_peak": [
+    3.48,
+    22.75,
+    6.67,
+    0.94,
+    0.25,
+    0.15
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.778,
+   "t_event": 0.78,
+   "t_end": 3.803395804981778
+  },
+  {
+   "seed": 58,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.01,
+   "launch": {
+    "p0": [
+     1.9634,
+     -0.4386,
+     1.4865
+    ],
+    "aim": [
+     0.3916,
+     0.0538,
+     0.9978
+    ],
+    "T": 0.8735,
+    "v0": [
+     -1.9722,
+     0.6344,
+     3.8034
+    ],
+    "spin": [
+     7.4172,
+     -10.0711,
+     -10.3633
+    ],
+    "release": 0.1609
+   },
+   "speed": 4.331,
+   "spin_rad_s": 16.24,
+   "tau_peak": [
+    3.74,
+    9.98,
+    4.63,
+    1.13,
+    0.26,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.74,
+    20.04,
+    6.98,
+    1.45,
+    0.25,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 1.008,
+   "t_event": 1.01,
+   "t_end": 4.034393579299149
+  },
+  {
+   "seed": 59,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.9761,
+     0.4789,
+     1.3655
+    ],
+    "aim": [
+     0.403,
+     0.0778,
+     0.9566
+    ],
+    "T": 0.8213,
+    "v0": [
+     -2.089,
+     -0.5081,
+     3.6252
+    ],
+    "spin": [
+     -2.2696,
+     2.0277,
+     -8.7723
+    ],
+    "release": 0.0932
+   },
+   "speed": 4.215,
+   "spin_rad_s": 9.29,
+   "tau_peak": [
+    0.01,
+    0.09,
+    0.13,
+    0.04,
+    0.03,
+    0.02
+   ],
+   "tau_motor_peak": [
+    0.01,
+    8.01,
+    3.89,
+    0.27,
+    0.03,
+    0.02
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.9145641197473617
+  },
+  {
+   "seed": 60,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.1069,
+     0.2678,
+     1.5939
+    ],
+    "aim": [
+     0.3914,
+     -0.0517,
+     0.9465
+    ],
+    "T": 0.8173,
+    "v0": [
+     -2.2945,
+     -0.4255,
+     3.2328
+    ],
+    "spin": [
+     4.4311,
+     -12.4007,
+     -1.1064
+    ],
+    "release": 0.1299
+   },
+   "speed": 3.987,
+   "spin_rad_s": 13.21,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.9471439478570147
+  },
+  {
+   "seed": 61,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.1931,
+     -0.1615,
+     1.5517
+    ],
+    "aim": [
+     0.4212,
+     -0.0868,
+     1.045
+    ],
+    "T": 0.6499,
+    "v0": [
+     -2.9386,
+     0.1345,
+     2.4343
+    ],
+    "spin": [
+     -3.7398,
+     1.3652,
+     -3.5862
+    ],
+    "release": 0.1431
+   },
+   "speed": 3.818,
+   "spin_rad_s": 5.36,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.7930521151378165
+  },
+  {
+   "seed": 62,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3938,
+     0.0647,
+     1.711
+    ],
+    "aim": [
+     0.4761,
+     0.0795,
+     1.0862
+    ],
+    "T": 0.6716,
+    "v0": [
+     -3.0973,
+     -0.0116,
+     2.3271
+    ],
+    "spin": [
+     5.0413,
+     -16.2426,
+     11.8139
+    ],
+    "release": 0.1668
+   },
+   "speed": 3.874,
+   "spin_rad_s": 20.71,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.8384102710495007
+  },
+  {
+   "seed": 63,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.9558,
+     -0.3839,
+     1.3392
+    ],
+    "aim": [
+     0.4594,
+     0.1003,
+     0.9541
+    ],
+    "T": 0.7472,
+    "v0": [
+     -2.1661,
+     0.6838,
+     3.2173
+    ],
+    "spin": [
+     2.0333,
+     0.6059,
+     6.1093
+    ],
+    "release": 0.0401
+   },
+   "speed": 3.938,
+   "spin_rad_s": 6.47,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.787239457015712
+  },
+  {
+   "seed": 64,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.4789,
+     0.0938,
+     1.4284
+    ],
+    "aim": [
+     0.3566,
+     -0.0331,
+     0.9725
+    ],
+    "T": 0.7285,
+    "v0": [
+     -3.192,
+     -0.2357,
+     3.0037
+    ],
+    "spin": [
+     -4.7821,
+     -1.2891,
+     14.3515
+    ],
+    "release": 0.0324
+   },
+   "speed": 4.389,
+   "spin_rad_s": 15.18,
+   "tau_peak": [
+    0.01,
+    0.14,
+    0.08,
+    0.02,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.01,
+    8.01,
+    3.76,
+    0.28,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.7608786564728462
+  },
+  {
+   "seed": 65,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.9296,
+     -0.3748,
+     1.3959
+    ],
+    "aim": [
+     0.3987,
+     -0.1915,
+     1.0941
+    ],
+    "T": 0.6655,
+    "v0": [
+     -2.4667,
+     0.2952,
+     2.8626
+    ],
+    "spin": [
+     0.0573,
+     0.0204,
+     0.0532
+    ],
+    "release": 0.0354
+   },
+   "speed": 3.79,
+   "spin_rad_s": 0.08,
+   "tau_peak": [
+    8.15,
+    6.8,
+    6.6,
+    2.34,
+    0.59,
+    0.24
+   ],
+   "tau_motor_peak": [
+    8.15,
+    21.9,
+    10.59,
+    2.1,
+    0.64,
+    0.24
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.678,
+   "t_event": 0.6780000000000004,
+   "t_end": 3.7009154240047986
+  },
+  {
+   "seed": 66,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.9812,
+     -0.0195,
+     1.5795
+    ],
+    "aim": [
+     0.46,
+     -0.1094,
+     1.0293
+    ],
+    "T": 0.7979,
+    "v0": [
+     -2.0639,
+     -0.114,
+     3.2749
+    ],
+    "spin": [
+     -2.6169,
+     -2.5287,
+     -2.5427
+    ],
+    "release": 0.1151
+   },
+   "speed": 3.873,
+   "spin_rad_s": 4.44,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.912994460348094
+  },
+  {
+   "seed": 67,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.77,
+   "launch": {
+    "p0": [
+     2.2344,
+     0.1354,
+     1.3889
+    ],
+    "aim": [
+     0.3917,
+     0.0026,
+     1.0724
+    ],
+    "T": 0.7399,
+    "v0": [
+     -2.7116,
+     -0.1955,
+     3.2811
+    ],
+    "spin": [
+     1.3296,
+     0.5742,
+     -0.3805
+    ],
+    "release": 0.0473
+   },
+   "speed": 4.261,
+   "spin_rad_s": 1.5,
+   "tau_peak": [
+    1.39,
+    7.88,
+    5.33,
+    1.96,
+    0.15,
+    0.07
+   ],
+   "tau_motor_peak": [
+    1.39,
+    21.54,
+    9.31,
+    1.75,
+    0.15,
+    0.07
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.77,
+   "t_event": 0.77,
+   "t_end": 3.787172689281057
+  },
+  {
+   "seed": 68,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3841,
+     -0.0645,
+     1.5124
+    ],
+    "aim": [
+     0.3288,
+     0.0683,
+     0.9374
+    ],
+    "T": 0.8573,
+    "v0": [
+     -2.6531,
+     0.1685,
+     3.6051
+    ],
+    "spin": [
+     8.3667,
+     -5.1254,
+     -1.4407
+    ],
+    "release": 0.0246
+   },
+   "speed": 4.479,
+   "spin_rad_s": 9.92,
+   "tau_peak": [
+    3.04,
+    10.75,
+    5.38,
+    1.71,
+    0.34,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.04,
+    18.85,
+    8.6,
+    1.7,
+    0.36,
+    0.12
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.84,
+   "t_event": 0.8400000000000001,
+   "t_end": 3.8819201474301797
+  },
+  {
+   "seed": 69,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.73,
+   "launch": {
+    "p0": [
+     2.4694,
+     -0.0134,
+     1.2915
+    ],
+    "aim": [
+     0.3585,
+     -0.1633,
+     1.1961
+    ],
+    "T": 0.6709,
+    "v0": [
+     -3.4435,
+     -0.2515,
+     3.2573
+    ],
+    "spin": [
+     -3.664,
+     2.0533,
+     3.1344
+    ],
+    "release": 0.0694
+   },
+   "speed": 4.747,
+   "spin_rad_s": 5.24,
+   "tau_peak": [
+    4.9,
+    8.42,
+    2.59,
+    1.23,
+    0.45,
+    0.18
+   ],
+   "tau_motor_peak": [
+    4.9,
+    22.04,
+    6.38,
+    1.21,
+    0.48,
+    0.18
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.74,
+   "t_event": 0.73,
+   "t_end": 3.7402974307163213
+  },
+  {
+   "seed": 70,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.98,
+   "launch": {
+    "p0": [
+     1.8838,
+     0.4916,
+     1.4245
+    ],
+    "aim": [
+     0.3369,
+     -0.1152,
+     1.0693
+    ],
+    "T": 0.8988,
+    "v0": [
+     -1.8929,
+     -0.7448,
+     4.1456
+    ],
+    "spin": [
+     -2.0721,
+     -0.8035,
+     2.0269
+    ],
+    "release": 0.1146
+   },
+   "speed": 4.618,
+   "spin_rad_s": 3.01,
+   "tau_peak": [
+    5.84,
+    6.5,
+    3.65,
+    1.28,
+    0.48,
+    0.11
+   ],
+   "tau_motor_peak": [
+    5.84,
+    20.53,
+    7.66,
+    1.48,
+    0.5,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.982,
+   "t_event": 0.98,
+   "t_end": 4.01341472083702
+  },
+  {
+   "seed": 71,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.73,
+   "launch": {
+    "p0": [
+     2.1131,
+     0.1802,
+     1.2108
+    ],
+    "aim": [
+     0.414,
+     0.1482,
+     1.1616
+    ],
+    "T": 0.7062,
+    "v0": [
+     -2.5924,
+     -0.0492,
+     3.5381
+    ],
+    "spin": [
+     -2.0287,
+     13.7826,
+     0.8966
+    ],
+    "release": 0.0042
+   },
+   "speed": 4.386,
+   "spin_rad_s": 13.96,
+   "tau_peak": [
+    4.93,
+    8.53,
+    3.39,
+    1.46,
+    0.62,
+    0.19
+   ],
+   "tau_motor_peak": [
+    4.93,
+    21.36,
+    7.19,
+    1.39,
+    0.66,
+    0.18
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.72,
+   "t_event": 0.73,
+   "t_end": 3.7104718135425125
+  },
+  {
+   "seed": 72,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.78,
+   "launch": {
+    "p0": [
+     2.0048,
+     0.2791,
+     1.0515
+    ],
+    "aim": [
+     0.3676,
+     0.0725,
+     1.1833
+    ],
+    "T": 0.693,
+    "v0": [
+     -2.5638,
+     -0.3158,
+     3.7135
+    ],
+    "spin": [
+     -10.966,
+     -3.8394,
+     3.104
+    ],
+    "release": 0.1021
+   },
+   "speed": 4.524,
+   "spin_rad_s": 12.03,
+   "tau_peak": [
+    3.55,
+    6.56,
+    2.97,
+    1.13,
+    0.36,
+    0.14
+   ],
+   "tau_motor_peak": [
+    3.55,
+    19.53,
+    6.77,
+    0.89,
+    0.39,
+    0.14
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.792,
+   "t_event": 0.78,
+   "t_end": 3.7950663315663973
+  },
+  {
+   "seed": 73,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.4171,
+     -0.1825,
+     1.4789
+    ],
+    "aim": [
+     0.3446,
+     0.1737,
+     0.9996
+    ],
+    "T": 0.8453,
+    "v0": [
+     -2.7227,
+     0.4898,
+     3.6204
+    ],
+    "spin": [
+     -8.3053,
+     -15.8831,
+     -4.9728
+    ],
+    "release": 0.095
+   },
+   "speed": 4.556,
+   "spin_rad_s": 18.6,
+   "tau_peak": [
+    3.18,
+    11.16,
+    3.87,
+    1.59,
+    0.74,
+    0.14
+   ],
+   "tau_motor_peak": [
+    3.18,
+    18.91,
+    7.6,
+    1.53,
+    0.79,
+    0.14
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.912,
+   "t_event": 0.9120000000000001,
+   "t_end": 3.940346118057617
+  },
+  {
+   "seed": 74,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3467,
+     0.3285,
+     1.6763
+    ],
+    "aim": [
+     0.4975,
+     -0.0823,
+     1.0034
+    ],
+    "T": 0.781,
+    "v0": [
+     -2.5839,
+     -0.5757,
+     3.0026
+    ],
+    "spin": [
+     7.3105,
+     -0.0104,
+     -0.441
+    ],
+    "release": 0.0817
+   },
+   "speed": 4.003,
+   "spin_rad_s": 7.32,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.862728603398731
+  },
+  {
+   "seed": 75,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.0115,
+     0.3733,
+     1.5014
+    ],
+    "aim": [
+     0.4714,
+     0.1237,
+     1.0791
+    ],
+    "T": 0.6954,
+    "v0": [
+     -2.3834,
+     -0.3865,
+     2.8238
+    ],
+    "spin": [
+     1.1132,
+     -9.7014,
+     0.1491
+    ],
+    "release": 0.031
+   },
+   "speed": 3.715,
+   "spin_rad_s": 9.77,
+   "tau_peak": [
+    1.57,
+    11.12,
+    11.18,
+    1.99,
+    0.24,
+    0.1
+   ],
+   "tau_motor_peak": [
+    1.57,
+    20.16,
+    15.27,
+    1.95,
+    0.27,
+    0.1
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.714,
+   "t_event": 0.7140000000000004,
+   "t_end": 3.7264251919210736
+  },
+  {
+   "seed": 76,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2617,
+     0.0858,
+     1.4218
+    ],
+    "aim": [
+     0.4541,
+     0.0584,
+     1.0174
+    ],
+    "T": 0.6188,
+    "v0": [
+     -3.1464,
+     -0.0543,
+     2.445
+    ],
+    "spin": [
+     9.7549,
+     12.2392,
+     1.2594
+    ],
+    "release": 0.1701
+   },
+   "speed": 3.985,
+   "spin_rad_s": 15.7,
+   "tau_peak": [
+    0.09,
+    0.17,
+    0.13,
+    0.04,
+    0.01,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.09,
+    8.01,
+    3.9,
+    0.3,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.788887058037081
+  },
+  {
+   "seed": 77,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.0977,
+     -0.42,
+     1.3064
+    ],
+    "aim": [
+     0.473,
+     -0.1704,
+     1.0144
+    ],
+    "T": 0.7286,
+    "v0": [
+     -2.4106,
+     0.3408,
+     3.2638
+    ],
+    "spin": [
+     16.1862,
+     4.2904,
+     6.5129
+    ],
+    "release": 0.0844
+   },
+   "speed": 4.072,
+   "spin_rad_s": 17.97,
+   "tau_peak": [
+    3.46,
+    12.9,
+    12.25,
+    1.82,
+    0.77,
+    0.17
+   ],
+   "tau_motor_peak": [
+    3.46,
+    17.84,
+    16.7,
+    1.8,
+    0.84,
+    0.18
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.81,
+   "t_event": 0.8100000000000005,
+   "t_end": 3.8129775901036345
+  },
+  {
+   "seed": 78,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.221,
+     0.2405,
+     1.6051
+    ],
+    "aim": [
+     0.3866,
+     0.1165,
+     0.9
+    ],
+    "T": 0.8441,
+    "v0": [
+     -2.3848,
+     -0.1865,
+     3.3247
+    ],
+    "spin": [
+     9.0222,
+     -11.2171,
+     7.0868
+    ],
+    "release": 0.0165
+   },
+   "speed": 4.096,
+   "spin_rad_s": 16.05,
+   "tau_peak": [
+    4.03,
+    9.65,
+    7.57,
+    1.42,
+    0.48,
+    0.13
+   ],
+   "tau_motor_peak": [
+    4.03,
+    20.04,
+    13.53,
+    1.25,
+    0.51,
+    0.13
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.81,
+   "t_event": 0.81,
+   "t_end": 3.8605468098929006
+  },
+  {
+   "seed": 79,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.9453,
+     0.199,
+     1.27
+    ],
+    "aim": [
+     0.3542,
+     -0.0154,
+     0.9715
+    ],
+    "T": 0.69,
+    "v0": [
+     -2.4828,
+     -0.3418,
+     3.0065
+    ],
+    "spin": [
+     -16.0362,
+     -4.5765,
+     7.4859
+    ],
+    "release": 0.091
+   },
+   "speed": 3.914,
+   "spin_rad_s": 18.28,
+   "tau_peak": [
+    2.08,
+    11.38,
+    8.79,
+    2.26,
+    0.19,
+    0.09
+   ],
+   "tau_motor_peak": [
+    2.08,
+    18.53,
+    13.44,
+    2.21,
+    0.19,
+    0.09
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.742,
+   "t_event": 0.7420000000000001,
+   "t_end": 3.7810120232999775
+  },
+  {
+   "seed": 80,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.9643,
+     -0.1388,
+     1.342
+    ],
+    "aim": [
+     0.4484,
+     -0.0196,
+     0.9146
+    ],
+    "T": 0.8638,
+    "v0": [
+     -1.9029,
+     0.165,
+     3.8648
+    ],
+    "spin": [
+     -10.9505,
+     10.1451,
+     -0.8057
+    ],
+    "release": 0.1386
+   },
+   "speed": 4.311,
+   "spin_rad_s": 14.95,
+   "tau_peak": [
+    0.0,
+    0.04,
+    0.05,
+    0.06,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.81,
+    0.26,
+    0.0,
+    0.01
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 4.002345213338751
+  },
+  {
+   "seed": 81,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.3927,
+     0.3175,
+     1.0725
+    ],
+    "aim": [
+     0.4444,
+     -0.1341,
+     1.0919
+    ],
+    "T": 0.7061,
+    "v0": [
+     -3.0268,
+     -0.7304,
+     3.5862
+    ],
+    "spin": [
+     3.6762,
+     -9.935,
+     8.4296
+    ],
+    "release": 0.0723
+   },
+   "speed": 4.749,
+   "spin_rad_s": 13.54,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.778319256588704
+  },
+  {
+   "seed": 82,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2041,
+     0.0505,
+     1.4016
+    ],
+    "aim": [
+     0.3813,
+     0.0636,
+     0.9636
+    ],
+    "T": 0.6374,
+    "v0": [
+     -3.087,
+     0.0207,
+     2.4681
+    ],
+    "spin": [
+     -3.4666,
+     -0.5098,
+     0.917
+    ],
+    "release": 0.0699
+   },
+   "speed": 3.952,
+   "spin_rad_s": 3.62,
+   "tau_peak": [
+    0.03,
+    0.02,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.03,
+    8.01,
+    3.77,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.707297596638106
+  },
+  {
+   "seed": 83,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.77,
+   "launch": {
+    "p0": [
+     2.0817,
+     0.1478,
+     1.673
+    ],
+    "aim": [
+     0.3408,
+     -0.1734,
+     1.1362
+    ],
+    "T": 0.6123,
+    "v0": [
+     -3.0579,
+     -0.5736,
+     2.1259
+    ],
+    "spin": [
+     2.2841,
+     -2.7717,
+     3.3274
+    ],
+    "release": 0.1769
+   },
+   "speed": 3.768,
+   "spin_rad_s": 4.9,
+   "tau_peak": [
+    8.2,
+    6.24,
+    4.63,
+    1.73,
+    0.67,
+    0.21
+   ],
+   "tau_motor_peak": [
+    8.2,
+    20.22,
+    8.45,
+    1.49,
+    0.69,
+    0.21
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.778,
+   "t_event": 0.77,
+   "t_end": 3.7892058866185057
+  },
+  {
+   "seed": 84,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.8264,
+     0.3891,
+     1.0777
+    ],
+    "aim": [
+     0.4905,
+     0.1249,
+     1.0822
+    ],
+    "T": 0.7568,
+    "v0": [
+     -1.9096,
+     -0.3687,
+     3.8358
+    ],
+    "spin": [
+     0.1106,
+     -2.1661,
+     -4.0181
+    ],
+    "release": 0.0894
+   },
+   "speed": 4.301,
+   "spin_rad_s": 4.57,
+   "tau_peak": [
+    0.02,
+    0.01,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.02,
+    8.01,
+    3.77,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.8461882258955145
+  },
+  {
+   "seed": 85,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.121,
+     0.1462,
+     1.2854
+    ],
+    "aim": [
+     0.3871,
+     -0.0177,
+     1.0555
+    ],
+    "T": 0.7656,
+    "v0": [
+     -2.4639,
+     -0.2303,
+     3.5586
+    ],
+    "spin": [
+     -2.5173,
+     1.6317,
+     -0.0526
+    ],
+    "release": 0.1962
+   },
+   "speed": 4.334,
+   "spin_rad_s": 3.0,
+   "tau_peak": [
+    2.17,
+    9.95,
+    3.6,
+    1.67,
+    0.18,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.17,
+    19.12,
+    7.45,
+    1.81,
+    0.18,
+    0.11
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.946,
+   "t_event": 0.9460000000000001,
+   "t_end": 3.961802778918763
+  },
+  {
+   "seed": 86,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.87,
+   "launch": {
+    "p0": [
+     2.1657,
+     0.097,
+     1.2546
+    ],
+    "aim": [
+     0.3578,
+     0.0522,
+     1.1203
+    ],
+    "T": 0.7762,
+    "v0": [
+     -2.5293,
+     -0.0498,
+     3.796
+    ],
+    "spin": [
+     -4.1717,
+     14.0202,
+     -2.868
+    ],
+    "release": 0.119
+   },
+   "speed": 4.562,
+   "spin_rad_s": 14.91,
+   "tau_peak": [
+    3.19,
+    8.71,
+    4.35,
+    1.41,
+    0.31,
+    0.15
+   ],
+   "tau_motor_peak": [
+    3.19,
+    22.4,
+    7.44,
+    1.32,
+    0.32,
+    0.15
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.88,
+   "t_event": 0.87,
+   "t_end": 3.8951825060049847
+  },
+  {
+   "seed": 87,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8300000000000001,
+   "launch": {
+    "p0": [
+     1.9417,
+     -0.1611,
+     1.5989
+    ],
+    "aim": [
+     0.3046,
+     -0.1825,
+     1.0435
+    ],
+    "T": 0.8323,
+    "v0": [
+     -2.1334,
+     -0.0023,
+     3.5149
+    ],
+    "spin": [
+     6.0587,
+     11.7389,
+     -12.0608
+    ],
+    "release": 0.0358
+   },
+   "speed": 4.112,
+   "spin_rad_s": 17.89,
+   "tau_peak": [
+    4.22,
+    6.89,
+    2.97,
+    1.07,
+    0.36,
+    0.16
+   ],
+   "tau_motor_peak": [
+    4.22,
+    21.0,
+    7.45,
+    0.82,
+    0.42,
+    0.16
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.83,
+   "t_event": 0.8300000000000001,
+   "t_end": 3.868191947829505
+  },
+  {
+   "seed": 88,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2334,
+     -0.0995,
+     1.1647
+    ],
+    "aim": [
+     0.4766,
+     0.0213,
+     0.96
+    ],
+    "T": 0.7203,
+    "v0": [
+     -2.6356,
+     0.2118,
+     3.3656
+    ],
+    "spin": [
+     -4.9285,
+     10.83,
+     -9.2321
+    ],
+    "release": 0.1415
+   },
+   "speed": 4.28,
+   "spin_rad_s": 15.06,
+   "tau_peak": [
+    0.01,
+    0.04,
+    0.19,
+    0.03,
+    0.01,
+    0.03
+   ],
+   "tau_motor_peak": [
+    0.01,
+    8.01,
+    3.96,
+    0.27,
+    0.01,
+    0.03
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.86176723367181
+  },
+  {
+   "seed": 89,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.75,
+   "launch": {
+    "p0": [
+     2.2729,
+     0.3693,
+     1.2548
+    ],
+    "aim": [
+     0.3518,
+     0.141,
+     1.1213
+    ],
+    "T": 0.7298,
+    "v0": [
+     -2.873,
+     -0.3201,
+     3.5241
+    ],
+    "spin": [
+     -11.1815,
+     5.061,
+     -3.2547
+    ],
+    "release": 0.0296
+   },
+   "speed": 4.558,
+   "spin_rad_s": 12.7,
+   "tau_peak": [
+    4.43,
+    7.72,
+    4.62,
+    1.93,
+    0.39,
+    0.13
+   ],
+   "tau_motor_peak": [
+    4.43,
+    21.52,
+    6.83,
+    1.88,
+    0.43,
+    0.13
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.754,
+   "t_event": 0.75,
+   "t_end": 3.759415087373194
+  },
+  {
+   "seed": 90,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.9804,
+     -0.4845,
+     1.2505
+    ],
+    "aim": [
+     0.4422,
+     -0.0435,
+     1.0238
+    ],
+    "T": 0.7854,
+    "v0": [
+     -2.1265,
+     0.6117,
+     3.6674
+    ],
+    "spin": [
+     -1.302,
+     0.3371,
+     -0.1391
+    ],
+    "release": 0.1434
+   },
+   "speed": 4.283,
+   "spin_rad_s": 1.35,
+   "tau_peak": [
+    14.33,
+    14.61,
+    14.96,
+    1.87,
+    1.35,
+    0.27
+   ],
+   "tau_motor_peak": [
+    14.33,
+    17.47,
+    19.42,
+    1.84,
+    1.42,
+    0.28
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.914,
+   "t_event": 0.914,
+   "t_end": 3.928753316827331
+  },
+  {
+   "seed": 91,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.0133,
+     -0.4062,
+     1.6312
+    ],
+    "aim": [
+     0.4503,
+     0.1106,
+     0.9403
+    ],
+    "T": 0.7769,
+    "v0": [
+     -2.1771,
+     0.7189,
+     2.9573
+    ],
+    "spin": [
+     -2.0461,
+     2.7771,
+     0.7499
+    ],
+    "release": 0.1086
+   },
+   "speed": 3.742,
+   "spin_rad_s": 3.53,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.885446390496337
+  },
+  {
+   "seed": 92,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     1.8259,
+     0.4144,
+     1.0968
+    ],
+    "aim": [
+     0.4508,
+     0.1072,
+     0.9866
+    ],
+    "T": 0.8215,
+    "v0": [
+     -1.8202,
+     -0.4442,
+     4.0115
+    ],
+    "spin": [
+     17.244,
+     -3.304,
+     5.994
+    ],
+    "release": 0.1217
+   },
+   "speed": 4.427,
+   "spin_rad_s": 18.55,
+   "tau_peak": [
+    0.03,
+    0.07,
+    0.1,
+    0.01,
+    0.03,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.03,
+    8.01,
+    3.77,
+    0.26,
+    0.03,
+    0.01
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.943227570130064
+  },
+  {
+   "seed": 93,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.4057,
+     0.1203,
+     1.1737
+    ],
+    "aim": [
+     0.4005,
+     0.1357,
+     1.1819
+    ],
+    "T": 0.6819,
+    "v0": [
+     -3.2139,
+     0.0259,
+     3.4778
+    ],
+    "spin": [
+     -0.3244,
+     0.7386,
+     -0.2707
+    ],
+    "release": 0.0626
+   },
+   "speed": 4.735,
+   "spin_rad_s": 0.85,
+   "tau_peak": [
+    4.53,
+    10.89,
+    5.5,
+    2.02,
+    0.48,
+    0.18
+   ],
+   "tau_motor_peak": [
+    4.53,
+    18.17,
+    7.08,
+    1.99,
+    0.53,
+    0.18
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.762,
+   "t_event": 0.7620000000000001,
+   "t_end": 3.744482313720021
+  },
+  {
+   "seed": 94,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.92,
+   "launch": {
+    "p0": [
+     1.8969,
+     -0.274,
+     1.5472
+    ],
+    "aim": [
+     0.3634,
+     0.1898,
+     1.0838
+    ],
+    "T": 0.8861,
+    "v0": [
+     -1.9049,
+     0.5688,
+     3.9124
+    ],
+    "spin": [
+     -3.9669,
+     -6.2577,
+     3.7176
+    ],
+    "release": 0.0471
+   },
+   "speed": 4.389,
+   "spin_rad_s": 8.29,
+   "tau_peak": [
+    6.81,
+    5.92,
+    4.34,
+    1.37,
+    0.52,
+    0.13
+   ],
+   "tau_motor_peak": [
+    6.81,
+    21.93,
+    9.21,
+    1.32,
+    0.55,
+    0.13
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.916,
+   "t_event": 0.92,
+   "t_end": 3.933277055115822
+  },
+  {
+   "seed": 95,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2661,
+     0.0749,
+     1.2757
+    ],
+    "aim": [
+     0.4328,
+     0.1316,
+     1.0507
+    ],
+    "T": 0.6789,
+    "v0": [
+     -2.9307,
+     0.0948,
+     3.0611
+    ],
+    "spin": [
+     -1.4096,
+     -3.7153,
+     -1.1194
+    ],
+    "release": 0.1197
+   },
+   "speed": 4.239,
+   "spin_rad_s": 4.13,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    3.76,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.798528608014557
+  },
+  {
+   "seed": 96,
+   "task": "icatch",
+   "toss": "full",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9,
+   "launch": {
+    "p0": [
+     2.1121,
+     -0.471,
+     1.5223
+    ],
+    "aim": [
+     0.3448,
+     0.1788,
+     0.9632
+    ],
+    "T": 0.781,
+    "v0": [
+     -2.4715,
+     0.9034,
+     3.1726
+    ],
+    "spin": [
+     1.1381,
+     0.3067,
+     1.5454
+    ],
+    "release": 0.1587
+   },
+   "speed": 4.122,
+   "spin_rad_s": 1.94,
+   "tau_peak": [
+    6.35,
+    6.96,
+    5.0,
+    1.72,
+    0.46,
+    0.15
+   ],
+   "tau_motor_peak": [
+    6.35,
+    22.06,
+    9.14,
+    1.53,
+    0.47,
+    0.15
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.896,
+   "t_event": 0.9,
+   "t_end": 3.9397882992777493
+  },
+  {
+   "seed": 97,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.66,
+   "launch": {
+    "p0": [
+     2.1687,
+     0.1666,
+     1.6932
+    ],
+    "aim": [
+     0.3037,
+     -0.1738,
+     0.932
+    ],
+    "T": 0.6576,
+    "v0": [
+     -3.0802,
+     -0.5103,
+     2.0607
+    ],
+    "spin": [
+     -3.5335,
+     1.3672,
+     -17.5826
+    ],
+    "release": 0.0634
+   },
+   "speed": 3.741,
+   "spin_rad_s": 17.99,
+   "tau_peak": [
+    8.58,
+    6.87,
+    5.46,
+    1.75,
+    0.58,
+    0.24
+   ],
+   "tau_motor_peak": [
+    8.58,
+    21.16,
+    10.93,
+    1.7,
+    0.59,
+    0.24
+   ],
+   "within_ceilings": true,
+   "catch_t": 0.666,
+   "t_event": 0.66,
+   "t_end": 3.720969446809515
+  },
+  {
+   "seed": 98,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.1683,
+     -0.4475,
+     1.3123
+    ],
+    "aim": [
+     0.471,
+     -0.0611,
+     1.1411
+    ],
+    "T": 0.8064,
+    "v0": [
+     -2.3073,
+     0.5006,
+     3.8676
+    ],
+    "spin": [
+     2.8964,
+     -0.9268,
+     7.3933
+    ],
+    "release": 0.1006
+   },
+   "speed": 4.531,
+   "spin_rad_s": 7.99,
+   "tau_peak": [
+    0.0,
+    0.18,
+    0.29,
+    0.04,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    8.01,
+    4.06,
+    0.3,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 3.9069722060798457
+  },
+  {
+   "seed": 99,
+   "task": "icatch",
+   "toss": "full",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "launch": {
+    "p0": [
+     2.2424,
+     -0.4198,
+     1.0663
+    ],
+    "aim": [
+     0.3997,
+     -0.0556,
+     0.9113
+    ],
+    "T": 0.889,
+    "v0": [
+     -2.281,
+     0.4417,
+     4.3912
+    ],
+    "spin": [
+     5.3342,
+     10.6844,
+     1.2189
+    ],
+    "release": 0.1415
+   },
+   "speed": 4.968,
+   "spin_rad_s": 12.0,
+   "tau_peak": [
+    0.03,
+    0.06,
+    0.13,
+    0.01,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.03,
+    8.01,
+    3.89,
+    0.27,
+    0.01,
+    0.0
+   ],
+   "within_ceilings": true,
+   "catch_t": null,
+   "t_event": null,
+   "t_end": 4.0304984866817755
+  }
+ ]
+}

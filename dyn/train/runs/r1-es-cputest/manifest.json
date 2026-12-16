@@ -1,0 +1,185 @@
+{
+ "family": "r1-trap",
+ "pace": "slow",
+ "spec_sha": "8d4e90697325",
+ "spec": {
+  "K": 5,
+  "air": false,
+  "ball": {
+   "friction": 0.5,
+   "hollow": false,
+   "mass": 0.026,
+   "radius": 0.014,
+   "restitution_table": 0.3,
+   "rolling": 0.005
+  },
+  "bounce_x": [
+   0.55,
+   0.75
+  ],
+  "catch_x": [
+   0.3,
+   0.5
+  ],
+  "catch_y": 0.2,
+  "catch_z": [
+   0.15,
+   0.45
+  ],
+  "contact_mode": "native",
+  "family": "r1-trap",
+  "held_rel_speed": 0.05,
+  "held_time": 1.0,
+  "launch_x": [
+   1.8,
+   2.5
+  ],
+  "launch_y": 0.5,
+  "launch_z": [
+   0.3,
+   1.0
+  ],
+  "pace": "slow",
+  "phys_dt": 0.0005,
+  "policy_hz": 50.0,
+  "r1_jitter": 0.3,
+  "r1_limit": 4.0,
+  "r2_after": 2.0,
+  "r2_jitter": 0.2,
+  "spin_rev_s": [
+   0.0,
+   10.0
+  ],
+  "still_speed": 0.02,
+  "still_time": 1.0,
+  "tracker": {
+   "dropout": 0.01,
+   "history": 8,
+   "latency_s": 0.015,
+   "outlier": 0.0,
+   "rate_hz": 120.0,
+   "sigma_m": 0.0025
+  },
+  "trap_x": [
+   0.25,
+   0.5
+  ],
+  "trap_y": 0.25,
+  "zone_c": [
+   0.4,
+   0.0
+  ],
+  "zone_r": [
+   0.05,
+   0.1
+  ]
+ },
+ "dr_level": 0.0,
+ "dr_ranges_public": {
+  "mass": [
+   0.8,
+   1.2
+  ],
+  "friction": [
+   0.5,
+   2.0
+  ],
+  "rolling": [
+   0.5,
+   2.0
+  ],
+  "restitution_d": [
+   -0.1,
+   0.1
+  ],
+  "sigma_m": [
+   0.001,
+   0.005
+  ],
+  "latency_s": [
+   0.01,
+   0.045
+  ],
+  "dropout": [
+   0.0,
+   0.05
+  ],
+  "rate_hz": [
+   100.0,
+   250.0
+  ],
+  "kp": [
+   0.8,
+   1.2
+  ],
+  "kv": [
+   0.8,
+   1.2
+  ],
+  "act_delay_s": [
+   0.0,
+   0.03
+  ],
+  "drop_action": [
+   0.0,
+   0.02
+  ]
+ },
+ "train_seed": 10000,
+ "train_cells": "launcher + DR draws from the public 1A spec, train stream only; no first-time task",
+ "backend": "cpu",
+ "n_envs": 32,
+ "warm_start": {
+  "method": "DAgger on expert_r1 (privileged launcher state)",
+  "rounds": [
+   {
+    "round": 0,
+    "samples": 3200,
+    "mse": 0.02935,
+    "rollout_credit": null,
+    "n_attempts": 0
+   },
+   {
+    "round": 1,
+    "samples": 6400,
+    "mse": 0.03268,
+    "rollout_credit": 0.0,
+    "n_attempts": 13
+   }
+  ],
+  "seed_stream": 10500
+ },
+ "algo": "ES (antithetic, rank-normalized, Adam) from the warm start",
+ "es": {
+  "family": "r1-trap",
+  "pace": "slow",
+  "minutes": 1.0,
+  "n": 32,
+  "threads": 3,
+  "dr": 0.0,
+  "seed": 0,
+  "device": "cpu",
+  "T": 64,
+  "eval_attempts": 64,
+  "name": "r1-es-cputest",
+  "resume": false,
+  "eval_n": 32,
+  "hidden": "128,128",
+  "backend": "cpu",
+  "bc_steps": 3200,
+  "bc_epochs": 10,
+  "dagger_rounds": 1,
+  "log_std0": -1.0,
+  "algo": "es",
+  "es_P": 4,
+  "es_R": 4,
+  "es_sigma": 0.02,
+  "es_lr": 0.01,
+  "epochs": 5,
+  "lr": 0.0003,
+  "critic_warmup": 0,
+  "minibatches": 4
+ },
+ "es_wall_s": 61.3,
+ "sha256": "e57c6124f9697288df1d61ac998f426ba1a0684dcaa5831b118b1bc6980a636e"
+}

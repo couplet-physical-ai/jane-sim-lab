@@ -1,0 +1,3 @@
+{"pose": {"x": -2.44, "y": 0.13, "z": 0.865, "yaw_deg": 0.0},
+ "mass_kg": 0.116,
+ "note": "Ball station on bench_mobile_3 (top z 0.865) where lab-robots placed its 150 x 15 mm stand-in; origin = centre of the dish bottom. Rests by friction, no mount."}

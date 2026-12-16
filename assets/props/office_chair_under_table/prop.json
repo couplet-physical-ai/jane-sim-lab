@@ -1,0 +1,25 @@
+{
+ "id": "office_chair_under_table",
+ "usd": "assets/props/office_chair_under_table/office_chair_under_table.usda",
+ "parts": 10,
+ "triangles": 5964,
+ "bounds_local": [
+  -0.3036,
+  -0.24,
+  0.001,
+  0.2486,
+  0.2634,
+  0.7829
+ ],
+ "inventory_size": [
+  0.6,
+  0.6,
+  0.79
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

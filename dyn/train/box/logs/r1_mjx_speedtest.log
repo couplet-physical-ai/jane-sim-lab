@@ -1,0 +1,6 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+upd 1 steps 131072 wall 26s credit nan (n 0) run nan (n 0) ret nan std 0.366
+upd 2 steps 262144 wall 52s credit 0.000 (n 8) run nan (n 0) ret -1.66 std 0.364
+upd 3 steps 393216 wall 77s credit 0.003 (n 328) run nan (n 0) ret -1.90 std 0.362
+EVAL {"trained": {"attempts": 201, "mean_credit": 0.6915, "runs": 0, "mean_run_score": null}, "zero": {"attempts": 201, "mean_credit": 0.6866, "runs": 0, "mean_run_score": null}, "expert": {"attempts": 203, "mean_credit": 0.9015, "runs": 0, "mean_run_score": null}, "sha256": "ed80b168a6ff11519e0c31cbb41924b4ce750d5af508dc45d997847e35c5dba8", "env_steps": 393216}

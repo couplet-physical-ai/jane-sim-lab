@@ -1,0 +1,15 @@
+[package]
+name = "jl-dyn-examples"
+description = "Lab-owned example reflexes for the runtime (ABI v1): the compiled path's first reflex and its tests."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+jl-dyn-abi = { path = "../jl-dyn-abi" }
+jl-dyn-core = { path = "../jl-dyn-core" }
+serde_json = "1"

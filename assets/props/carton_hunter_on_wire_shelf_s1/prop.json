@@ -1,0 +1,33 @@
+{
+ "id": "carton_hunter_on_wire_shelf_s1",
+ "usd": "assets/props/carton_hunter_on_wire_shelf_s1/carton_hunter_on_wire_shelf_s1.usda",
+ "parts": 3,
+ "triangles": 120,
+ "bounds_local": [
+  -0.1785,
+  -0.21,
+  0.0,
+  0.1785,
+  0.21,
+  0.1588
+ ],
+ "inventory_size": [
+  0.355,
+  0.42,
+  0.16
+ ],
+ "exceeds_envelope_mm": [
+  2.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   546,
+   553
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.663,
+  "matched_of_covered": 1.0
+ }
+}

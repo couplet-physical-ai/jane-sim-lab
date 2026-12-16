@@ -1,0 +1,25 @@
+{
+ "id": "white_box_sw_corner_floor",
+ "usd": "assets/props/white_box_sw_corner_floor/white_box_sw_corner_floor.usda",
+ "parts": 1,
+ "triangles": 32128,
+ "bounds_local": [
+  -0.04,
+  -0.0668,
+  0.0,
+  0.0317,
+  0.0665,
+  0.5214
+ ],
+ "inventory_size": [
+  0.08,
+  0.13,
+  0.52
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  3.3,
+  1.4
+ ],
+ "bake": null
+}

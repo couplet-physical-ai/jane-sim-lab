@@ -1,0 +1,497 @@
+{
+ "_doc": "Building shell of the Physical AI R&D Lab in the LAB frame (Z up, m). Curated from tools/fit_shell.py (robust plane fits, scenes/lab/data/shell_fit.json) and the Opus shell survey (docs/equipment/zones/shell.json). Consumed by scenes/lab/tools/build_lab.py and tools/build_orb.py. Walls are modelled PLUMB at the scan's z = 1.5 m position (the scan leans every wall outward 1.4-2.2 deg; plumb cabinet fronts lean the same way, so it is LiDAR fusion distortion). source: scan = measured, plausible = completes what the scan did not capture.",
+ "interior": {
+  "x0": -3.019,
+  "x1": 3.022,
+  "y0": -0.928,
+  "y1": 4.45
+ },
+ "roof_underside_z": 5.07,
+ "partition_top_z": 3.55,
+ "floors": [
+  {
+   "name": "lab",
+   "box": [
+    -3.139,
+    -1.088,
+    3.222,
+    4.57
+   ],
+   "z": 0.0,
+   "thickness": 0.2,
+   "material": "concrete_sealed",
+   "colour_hex": "#c4beb3",
+   "source": "scan",
+   "note": "plane fit z0 -0.004 m, tilt 0.27 deg (scan), rms 22 mm = scan noise; modelled flat at z = 0",
+   "texture": {
+    "file": "textures/floor_lab.jpg",
+    "range": [
+     [
+      -3.139,
+      3.222
+     ],
+     [
+      -1.088,
+      4.57
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 45%, 377 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.42
+  },
+  {
+   "name": "vestibule",
+   "box": [
+    -3.6,
+    -2.99,
+    3.222,
+    -1.088
+   ],
+   "z": -0.035,
+   "thickness": 0.2,
+   "material": "rubber_floor",
+   "colour_hex": "#4b4d51",
+   "source": "scan",
+   "note": "dark rubber coin mat over concrete, surface z -0.06 (W) .. -0.01 (x -0.5) in the scan (warped 1.8 deg); modelled flat at -0.035; east end x > 0.7 unscanned (plausible)",
+   "texture": {
+    "file": "textures/floor_vestibule.jpg",
+    "range": [
+     [
+      -3.6,
+      3.222
+     ],
+     [
+      -2.99,
+      -1.088
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 54%, 352 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.85
+  },
+  {
+   "name": "corridor",
+   "box": [
+    -1.33,
+    -4.44,
+    -0.16,
+    -2.99
+   ],
+   "z": -0.1,
+   "thickness": 0.2,
+   "material": "ceramic",
+   "colour_hex": "#a8a49b",
+   "source": "scan",
+   "note": "ceramic tile, z -0.08 (N) .. -0.12 (S)",
+   "texture": {
+    "file": "textures/floor_corridor.jpg",
+    "range": [
+     [
+      -1.33,
+      -0.16
+     ],
+     [
+      -4.44,
+      -2.99
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 78%, 400 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.3
+  }
+ ],
+ "walls": [
+  {
+   "name": "west",
+   "axis": "x",
+   "face": -3.019,
+   "outward": -1,
+   "thickness": 0.12,
+   "s0": -1.088,
+   "s1": 4.57,
+   "z0": 0.0,
+   "z1": 3.55,
+   "material": "drywall_paint",
+   "colour_hex": "#e3e3e0",
+   "source": "scan",
+   "note": "plane fit x=-3.019 at z 1.5, yaw 0.07 deg, rms 13 mm; top ledge z 3.545; thickness not visible (0.12 plausible)",
+   "texture": {
+    "file": "textures/wall_west.jpg",
+    "range": [
+     [
+      -1.088,
+      4.57
+     ],
+     [
+      0.0,
+      3.55
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 64%, 400 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.88
+  },
+  {
+   "name": "north",
+   "axis": "y",
+   "face": 4.45,
+   "outward": 1,
+   "thickness": 0.12,
+   "s0": -3.139,
+   "s1": 3.222,
+   "z0": 0.0,
+   "z1": 3.55,
+   "material": "drywall_paint",
+   "colour_hex": "#e3e3e0",
+   "source": "scan",
+   "note": "plane fit y=4.450, yaw 0.08 deg, rms 23 mm (scan has a ghost copy 10-15 cm behind, ignored); top z 3.55",
+   "texture": {
+    "file": "textures/wall_north.jpg",
+    "range": [
+     [
+      -3.139,
+      3.222
+     ],
+     [
+      0.0,
+      3.55
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 59%, 377 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.88
+  },
+  {
+   "name": "east",
+   "axis": "x",
+   "face": 3.022,
+   "outward": 1,
+   "thickness": 0.2,
+   "s0": -2.99,
+   "s1": 4.57,
+   "z0": -0.035,
+   "z1": 5.07,
+   "material": "cmu_paint",
+   "colour_hex": "#e0e0dc",
+   "source": "scan",
+   "note": "full-height painted CMU building wall to the deck (5.07); plane fit x=3.022, rms 13 mm; south of the lab (vestibule) plausible",
+   "texture": {
+    "file": "textures/wall_east.jpg",
+    "range": [
+     [
+      -2.99,
+      4.57
+     ],
+     [
+      -0.035,
+      5.07
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 52%, 318 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.9
+  },
+  {
+   "name": "south",
+   "axis": "y",
+   "face": -0.928,
+   "outward": -1,
+   "thickness": 0.16,
+   "s0": -3.139,
+   "s1": 3.222,
+   "z0": -0.035,
+   "z1": 3.55,
+   "material": "drywall_paint",
+   "colour_hex": "#e3e3e0",
+   "source": "scan",
+   "note": "lab face y=-0.928 (rms 10 mm), vestibule face -1.07..-1.10 -> 0.16 thick",
+   "openings": [
+    {
+     "name": "cased_opening",
+     "s0": -2.706,
+     "s1": -0.155,
+     "z0": -0.035,
+     "z1": 2.217,
+     "source": "scan",
+     "note": "jambs x -2.706 / -0.155 (clear 2.551 m), head soffit z 2.217, no leaf/casing (finish wraps the returns)"
+    }
+   ],
+   "texture": {
+    "file": "textures/wall_south.jpg",
+    "range": [
+     [
+      -3.139,
+      3.222
+     ],
+     [
+      -0.035,
+      3.55
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 60%, 377 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.88
+  },
+  {
+   "name": "vestibule_south",
+   "axis": "y",
+   "face": -2.82,
+   "outward": -1,
+   "thickness": 0.17,
+   "s0": -3.6,
+   "s1": 3.222,
+   "z0": -0.1,
+   "z1": 3.55,
+   "material": "drywall_paint",
+   "colour_hex": "#e3e3e0",
+   "source": "scan",
+   "note": "north face y -2.805..-2.86 (scan skew) -> -2.82; frame throat 0.17; x > 0.7 and the top height plausible",
+   "openings": [
+    {
+     "name": "door_vestibule",
+     "s0": -1.254,
+     "s1": -0.086,
+     "z0": -0.1,
+     "z1": 2.251,
+     "source": "scan",
+     "note": "rough opening = the outer extent of lab-equip's door_vestibule frame asset (frame jambs x -1.19/-0.15 scanned, clear 1.04 m, head 2.174); frame + leaf are /Lab/Equipment/door_vestibule"
+    }
+   ],
+   "texture": {
+    "file": "textures/wall_vestibule_south.jpg",
+    "range": [
+     [
+      -3.6,
+      3.222
+     ],
+     [
+      -0.1,
+      3.55
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 38%, 352 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.88
+  },
+  {
+   "name": "vestibule_west",
+   "axis": "x",
+   "face": -3.6,
+   "outward": -1,
+   "thickness": 0.12,
+   "s0": -2.99,
+   "s1": -1.088,
+   "z0": -0.1,
+   "z1": 3.55,
+   "material": "drywall_paint",
+   "colour_hex": "#bcc0c3",
+   "source": "plausible",
+   "note": "closes the vestibule's west end at the floor's west edge x -3.6 (beyond the scan's reach): without it the cased opening looked into a black void (furnace hero / establishing cams, review wrev VOID). Flat colour = the vestibule_south bake's median so the two walls read as one paint",
+   "roughness": 0.88
+  },
+  {
+   "name": "vestibule_north_west",
+   "axis": "y",
+   "face": -1.088,
+   "outward": 1,
+   "thickness": 0.16,
+   "s0": -3.72,
+   "s1": -3.139,
+   "z0": -0.1,
+   "z1": 3.55,
+   "material": "drywall_paint",
+   "colour_hex": "#bcc0c3",
+   "source": "plausible",
+   "note": "the vestibule runs 0.46 m further west than the lab: its north side between vestibule_west and the lab's west wall (x -3.72..-3.139, in line with the south wall's vestibule face) was open to the black void",
+   "roughness": 0.88
+  },
+  {
+   "name": "corridor_west",
+   "axis": "x",
+   "face": -1.33,
+   "outward": -1,
+   "thickness": 0.12,
+   "s0": -4.44,
+   "s1": -2.99,
+   "z0": -0.12,
+   "z1": 2.7,
+   "material": "drywall_paint",
+   "colour_hex": "#dcdcd8",
+   "source": "scan",
+   "note": "+x face x -1.33; height plausible"
+  },
+  {
+   "name": "corridor_east",
+   "axis": "x",
+   "face": -0.16,
+   "outward": 1,
+   "thickness": 0.12,
+   "s0": -4.44,
+   "s1": -2.99,
+   "z0": -0.12,
+   "z1": 2.7,
+   "material": "drywall_paint",
+   "colour_hex": "#dcdcd8",
+   "source": "scan",
+   "note": "-x face x -0.16 (= east door jamb); height plausible"
+  },
+  {
+   "name": "corridor_end",
+   "axis": "y",
+   "face": -4.44,
+   "outward": -1,
+   "thickness": 0.12,
+   "s0": -1.45,
+   "s1": -0.04,
+   "z0": -0.12,
+   "z1": 2.7,
+   "material": "drywall_paint",
+   "colour_hex": "#dcdcd8",
+   "source": "scan",
+   "note": "+y face y -4.44",
+   "texture": {
+    "file": "textures/wall_corridor_end.jpg",
+    "range": [
+     [
+      -1.45,
+      -0.04
+     ],
+     [
+      -0.12,
+      2.7
+     ]
+    ],
+    "note": "baked from the scan (scan coverage 84%, 400 px/m), de-lit (divided by blurred luminance, sigma 0.4-0.5 m); texels hidden by equipment / unscanned filled smoothly; /tmp/fid-shell/bake.py -> scenes/lab/tools/build_shell_detail.py --bake"
+   },
+   "roughness": 0.88
+  }
+ ],
+ "columns": [
+  {
+   "name": "column_se",
+   "shape": "round",
+   "x": 1.89,
+   "y": -0.81,
+   "d": 0.19,
+   "z0": 0.0,
+   "z1": 4.44,
+   "material": "steel_painted",
+   "colour_hex": "#e6e6e2",
+   "source": "scan",
+   "note": "circle fit z 1.7-3.4: centre (1.89,-0.81) r 0.094; carries girder_ns_1"
+  }
+ ],
+ "boxes": [
+  {
+   "name": "corridor_ceiling",
+   "box": [
+    -1.45,
+    -4.56,
+    2.7,
+    -0.04,
+    -2.99,
+    2.74
+   ],
+   "look": "ceiling_tile",
+   "material": "drywall_paint",
+   "colour_hex": "#e6e6e2",
+   "source": "plausible",
+   "note": "corridor ceiling (not captured), at the corridor wall height"
+  }
+ ],
+ "tubes": [],
+ "lights": [
+  {
+   "name": "highbay_1",
+   "kind": "disk",
+   "at": [
+    -0.8,
+    1.2,
+    4.93
+   ],
+   "size": [
+    0.33,
+    0.33
+   ],
+   "housing_h": 0.12,
+   "lumens": 22500,
+   "cct": 5000,
+   "source": "scan",
+   "note": "the only light source in the lab: saturated glare core centred (-0.73..-0.80, 1.2..1.27, 4.97) under the deck (5.07). Type from the glare footprint + mounting: round LED UFO high-bay ~0.33 m; 150 W class at 150 lm/W = 22,500 lm, 5000 K (the most common high-bay CCT; the phone's auto white balance hides the real CCT). Emitter faces down.",
+   "housing": false
+  },
+  {
+   "name": "vestibule_wall_light",
+   "kind": "rect",
+   "at": [
+    -0.98,
+    -2.76,
+    2.78
+   ],
+   "rot_xyz": [
+    90,
+    0,
+    0
+   ],
+   "size": [
+    0.8,
+    0.12
+   ],
+   "housing_h": 0.06,
+   "lumens": 3500,
+   "cct": 4000,
+   "source": "scan",
+   "note": "saturated band on the vestibule's south wall above the corridor door (x -1.40..-0.57, z 2.58..2.98): a wall-mounted LED strip/wrap fixture facing north into the vestibule; type, lumens and CCT plausible"
+  },
+  {
+   "name": "corridor_panel",
+   "kind": "rect",
+   "at": [
+    -0.745,
+    -3.7,
+    2.69
+   ],
+   "size": [
+    0.6,
+    0.6
+   ],
+   "housing_h": 0.03,
+   "lumens": 4000,
+   "cct": 4000,
+   "source": "plausible",
+   "note": "the corridor beyond the vestibule door is blown out white in the scan (brightly lit, ceiling not captured): a 2x2 ft LED flat panel in its ceiling"
+  }
+ ],
+ "anchors": [
+  {
+   "name": "lab_origin",
+   "at": [
+    0,
+    0,
+    0
+   ],
+   "note": "lab frame origin (= Orb capture origin): floor point at the centre of the scanned walls' bounding box"
+  },
+  {
+   "name": "lab_centre",
+   "at": [
+    0.0015,
+    1.761,
+    0
+   ],
+   "note": "centre of the lab's interior floor (walls W -3.019, E 3.022, S -0.928, N 4.450)"
+  },
+  {
+   "name": "door_south_opening",
+   "at": [
+    -1.4305,
+    -0.928,
+    0
+   ],
+   "yaw_deg": -90,
+   "note": "centre of the cased opening on the lab face, +X = towards the vestibule"
+  }
+ ],
+ "showcase_fill_intensity": 60.0,
+ "_detail": "Shell detail (conduit, gas riser, disconnects/boxes/outlets, exit sign, first aid, SDS board, grilles, partition caps, HVAC plenum, ducts, high-bay housing, roof deck, girder, column plates) is real geometry in scenes/lab/shell_detail.usda (scenes/lab/tools/build_shell_detail.py); its grey-box placeholders were removed from boxes/tubes."
+}

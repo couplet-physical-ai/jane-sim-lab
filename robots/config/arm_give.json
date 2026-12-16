@@ -1,0 +1,178 @@
+{
+ "schema": "arm_give/1",
+ "status": "not measured",
+ "note": "Written by robots/tools/give_lab/fit_real.py from the real arm's load-deflection readings (robots/docs/arm-give-measurement.md). Nothing reads this file yet; nothing in the twin changes until measured figures are here and a lineage boundary brings them in (jane-hegemon D99 note 16).",
+ "source": null,
+ "joints": {
+  "joint1": {
+   "servo_stiffness_Nm_per_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m/rad"
+   },
+   "loop_width_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad"
+   },
+   "static_friction_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m"
+   },
+   "extra_compliance_rad_per_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad/(N*m)"
+   }
+  },
+  "joint2": {
+   "servo_stiffness_Nm_per_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m/rad"
+   },
+   "loop_width_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad"
+   },
+   "static_friction_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m"
+   },
+   "extra_compliance_rad_per_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad/(N*m)"
+   }
+  },
+  "joint3": {
+   "servo_stiffness_Nm_per_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m/rad"
+   },
+   "loop_width_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad"
+   },
+   "static_friction_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m"
+   },
+   "extra_compliance_rad_per_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad/(N*m)"
+   }
+  },
+  "joint4": {
+   "servo_stiffness_Nm_per_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m/rad"
+   },
+   "loop_width_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad"
+   },
+   "static_friction_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m"
+   },
+   "extra_compliance_rad_per_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad/(N*m)"
+   }
+  },
+  "joint5": {
+   "servo_stiffness_Nm_per_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m/rad"
+   },
+   "loop_width_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad"
+   },
+   "static_friction_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m"
+   },
+   "extra_compliance_rad_per_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad/(N*m)"
+   }
+  },
+  "joint6": {
+   "servo_stiffness_Nm_per_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m/rad"
+   },
+   "loop_width_rad": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad"
+   },
+   "static_friction_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "N*m"
+   },
+   "extra_compliance_rad_per_Nm": {
+    "value": null,
+    "n": 0,
+    "resid": null,
+    "unit": "rad/(N*m)"
+   }
+  }
+ },
+ "tool": {
+  "loop_width_mm": {
+   "value": null,
+   "n": 0,
+   "resid": null,
+   "unit": "mm"
+  },
+  "deadband_mm": {
+   "value": null,
+   "n": 0,
+   "resid": null,
+   "unit": "mm"
+  }
+ }
+}

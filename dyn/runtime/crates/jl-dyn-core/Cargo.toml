@@ -1,0 +1,13 @@
+[package]
+name = "jl-dyn-core"
+description = "The dynamics base library: the per-tick interfaces, the tracker reader, the bounce law, and empty estimator / predictor / planner / stroke modules with their checks."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]
+jl-dyn-abi = { path = "../jl-dyn-abi" }

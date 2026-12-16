@@ -1,0 +1,25 @@
+{
+ "id": "plastic_bags_benche",
+ "usd": "assets/props/plastic_bags_benche/plastic_bags_benche.usda",
+ "parts": 1,
+ "triangles": 2568,
+ "bounds_local": [
+  -0.1709,
+  -0.1225,
+  0.0019,
+  0.1414,
+  0.1119,
+  0.0837
+ ],
+ "inventory_size": [
+  0.44,
+  0.25,
+  0.09
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

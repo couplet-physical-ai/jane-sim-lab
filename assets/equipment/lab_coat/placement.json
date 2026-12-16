@@ -1,0 +1,4 @@
+{"pose": {"x": 2.551, "y": 1.440, "z": 2.150, "yaw_deg": 180.0},
+ "mount": {"to": "wire_shelf/body", "link": "hook"},
+ "mass_kg": 0.341,
+ "note": "White lab coat hung by its collar loop on an S-hook over the front wire of the wire_shelf top deck (z 2.150), north end. Origin = the hook seat on the deck front edge (wire_shelf deck plate front x 2.5514); coat back leans on the deck fronts at 1.76 / 1.36. Scan evidence (evidence/*.png): coat z 1.028-2.092, y 1.243-1.635, x 2.376-2.55 in front of the shelf. Replaces lab-world's visual placeholder lab_coat_on_wire_shelf. Hook mounted to wire_shelf/body; the coat itself is free (hangs by contact). Deactivate /lab_coat/standalone_only (world fix of the hook + deck-edge proxies)."}

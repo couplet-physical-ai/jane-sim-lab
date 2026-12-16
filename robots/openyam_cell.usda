@@ -1,0 +1,745 @@
+#usda 1.0
+(
+    defaultPrim = "OpenYAMCell"
+    doc = """The real OpenYAM bimanual rig from Anvil Robotics (OpenYAM bimanual kit + Wheeled Lift Base, catalogue parts)
+as ONE placeable assembly: 2x OpenYAM v2 arms with Anvil grippers and wrist cameras (twin v2), the bimanual bracket with the
+pole (top) camera, the Wheeled Lift Base and the Devbox 2.0 standing on it. Every part is referenced from the pinned
+openyam-bench submodule (robots/vendor/openyam-bench); nothing is re-modelled here and no limits are added (CONTRACT).
+
+Frame: origin = floor point under the lift column axis, +X = robot forward (workspace side), +Y = robot left, Z up.
+The bench frame `world` of the openyam_bench SDK (Anvil's robot_mount = bracket bottom face) sits at (0, 0, lift height).
+
+Placement in a stage: reference this file at /World/Bench (the openyam_bench Isaac backend finds the arms at
+/World/Bench/{left,right}_arm, the bracket at /World/Bench/bracket and the top camera at /World/Bench/cam_top) and put the
+placement on that prim's xformOp:translate / xformOp:rotateZ.
+
+Variants: bracket = middle_bracket (Anvil SDK default) | frame_with_handles (shop photos); lift_height = min 0.542 | mid
+0.692 | max 0.842 m (bracket bottom above the floor, Anvil CAD stroke 0.30 m)."""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./padpairs/openyam_padpairs.usda@
+    ]
+    upAxis = "Z"
+)
+
+def Xform "OpenYAMCell" (
+    customData = {
+        dictionary cell = {
+            string bench_frame = "openyam_bench `world` = (0, 0, lift height) in this prim, axes aligned"
+            string mobility = "Wheeled Lift Base: 4 locking casters, unpowered (pushed by a person); static collider while working"
+            string robot_forward = "+X"
+            string robot_left = "+Y"
+            string source = "openyam-bench 5e60d08 (submodule robots/vendor/openyam-bench): assets/openyam/usd/openyam_bimanual.usda, assets/kit/usd/{lift_base,devbox}.usda, scenes/bench/openyam_bench.usda kit layout"
+        }
+    }
+    kind = "assembly"
+    variants = {
+        string actuators = "recorded"
+        string bracket = "middle_bracket"
+        string finger_pads = "compliant"
+        string lift_height = "max"
+    }
+    prepend variantSets = ["bracket", "lift_height", "finger_pads", "actuators"]
+)
+{
+    def Xform "left_arm" (
+        prepend references = @./vendor/openyam-bench/assets/openyam/usd/openyam_bimanual.usda@</openyam_bimanual/left_arm>
+    )
+    {
+        uniform token[] xformOpOrder = ["xformOp:translate:mount", "xformOp:translate", "xformOp:rotateXYZ"]
+
+        # L12 contact-offset lower bound (jane-hegemon R21, jh-l12-offsetfloor): the finger pads' contact offset 2 -> 3 mm
+        # (the asset's 2 mm left the pad + part pair distance at 2.05 mm, under the 3.04 mm a pad travels per 480 Hz step at
+        # the fastest pad speed measured in lineage-11 lanes, 1.46 m/s; every other robot collider is 4 mm). Contact
+        # detection geometry only: restOffset stays 0, nothing is limited.
+        over "Geometry"
+        {
+            over "follower_l_link0"
+            {
+                over "follower_l_link1"
+                {
+                    over "follower_l_link2"
+                    {
+                        over "follower_l_link3"
+                        {
+                            over "follower_l_link4"
+                            {
+                                over "follower_l_link5"
+                                {
+                                    over "follower_l_link6"
+                                    {
+                                        over "follower_l_hand"
+                                        {
+                                            over "follower_l_left_finger"
+                                            {
+                                                over "follower_l_left_finger_c0"
+                                                {
+                                                    over "follower_l_left_finger_c0"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_left_finger_c1"
+                                                {
+                                                    over "follower_l_left_finger_c1"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_left_finger_c2"
+                                                {
+                                                    over "follower_l_left_finger_c2"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_left_finger_c3"
+                                                {
+                                                    over "follower_l_left_finger_c3"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_left_finger_c4"
+                                                {
+                                                    over "follower_l_left_finger_c4"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_left_finger_c5"
+                                                {
+                                                    over "follower_l_left_finger_c5"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                            }
+                                            over "follower_l_right_finger"
+                                            {
+                                                over "follower_l_right_finger_c0"
+                                                {
+                                                    over "follower_l_right_finger_c0"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_right_finger_c1"
+                                                {
+                                                    over "follower_l_right_finger_c1"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_right_finger_c2"
+                                                {
+                                                    over "follower_l_right_finger_c2"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_right_finger_c3"
+                                                {
+                                                    over "follower_l_right_finger_c3"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_right_finger_c4"
+                                                {
+                                                    over "follower_l_right_finger_c4"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_l_right_finger_c5"
+                                                {
+                                                    over "follower_l_right_finger_c5"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    def Xform "right_arm" (
+        prepend references = @./vendor/openyam-bench/assets/openyam/usd/openyam_bimanual.usda@</openyam_bimanual/right_arm>
+    )
+    {
+        uniform token[] xformOpOrder = ["xformOp:translate:mount", "xformOp:translate", "xformOp:rotateXYZ"]
+
+        # L12 contact-offset lower bound (jane-hegemon R21, jh-l12-offsetfloor): the finger pads' contact offset 2 -> 3 mm
+        # (the asset's 2 mm left the pad + part pair distance at 2.05 mm, under the 3.04 mm a pad travels per 480 Hz step at
+        # the fastest pad speed measured in lineage-11 lanes, 1.46 m/s; every other robot collider is 4 mm). Contact
+        # detection geometry only: restOffset stays 0, nothing is limited.
+        over "Geometry"
+        {
+            over "follower_r_link0"
+            {
+                over "follower_r_link1"
+                {
+                    over "follower_r_link2"
+                    {
+                        over "follower_r_link3"
+                        {
+                            over "follower_r_link4"
+                            {
+                                over "follower_r_link5"
+                                {
+                                    over "follower_r_link6"
+                                    {
+                                        over "follower_r_hand"
+                                        {
+                                            over "follower_r_left_finger"
+                                            {
+                                                over "follower_r_left_finger_c0"
+                                                {
+                                                    over "follower_r_left_finger_c0"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_left_finger_c1"
+                                                {
+                                                    over "follower_r_left_finger_c1"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_left_finger_c2"
+                                                {
+                                                    over "follower_r_left_finger_c2"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_left_finger_c3"
+                                                {
+                                                    over "follower_r_left_finger_c3"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_left_finger_c4"
+                                                {
+                                                    over "follower_r_left_finger_c4"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_left_finger_c5"
+                                                {
+                                                    over "follower_r_left_finger_c5"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                            }
+                                            over "follower_r_right_finger"
+                                            {
+                                                over "follower_r_right_finger_c0"
+                                                {
+                                                    over "follower_r_right_finger_c0"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_right_finger_c1"
+                                                {
+                                                    over "follower_r_right_finger_c1"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_right_finger_c2"
+                                                {
+                                                    over "follower_r_right_finger_c2"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_right_finger_c3"
+                                                {
+                                                    over "follower_r_right_finger_c3"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_right_finger_c4"
+                                                {
+                                                    over "follower_r_right_finger_c4"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                                over "follower_r_right_finger_c5"
+                                                {
+                                                    over "follower_r_right_finger_c5"
+                                                    {
+                                                        float physxCollision:contactOffset = 0.003
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    def Xform "bracket" (
+        prepend references = @./vendor/openyam-bench/assets/openyam/usd/openyam_bimanual.usda@</openyam_bimanual/bracket>
+    )
+    {
+        uniform token[] xformOpOrder = ["xformOp:translate:mount", "xformOp:translate", "xformOp:rotateXYZ"]
+    }
+
+    def Camera "cam_top" (
+        prepend references = @./vendor/openyam-bench/assets/openyam/usd/openyam_bimanual.usda@</openyam_bimanual/bracket/cam_top_mount/cam_top>
+    )
+    {
+        uniform token[] xformOpOrder = ["xformOp:translate:lift", "xformOp:transform:mount", "xformOp:rotateX"]
+    }
+
+    def Xform "lift_base" (
+        prepend references = @./vendor/openyam-bench/assets/kit/usd/lift_base.usda@
+    )
+    {
+    }
+
+    def Xform "devbox" (
+        doc = "Devbox 2.0 standing on the lift base plate behind the column (openyam-bench bench layout)"
+        prepend references = @./vendor/openyam-bench/assets/kit/usd/devbox.usda@
+    )
+    {
+        float xformOp:rotateZ = 90
+        double3 xformOp:translate = (-0.245, 0, 0.104)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+    }
+
+    variantSet "actuators" = {
+        "ideal" (
+            doc = "The vendor model's drives as before: no torque ceiling (drive maxForce inf; the openyam-bench server sets 1e9)."
+        ) {
+        }
+        "recorded" (
+            doc = """The real arm's motors as recorded (jane-hegemon D103): each driven joint's drive maxForce is the torque its motor
+and driver can deliver, the lower of the motor's peak and the driver's MIT torque range (both written beside each value).
+J1-J3 DM-J4340P-2EC 28 N*m (TMAX 28 < peak 40), J4-J6 DM-J4310-2EC 7 N*m (V1.1 peak 7 < TMAX 10), the gripper's DM-J4310-2EC
+7 N*m = 400.1 N on finger_joint1 (world-l12-peak: the ceiling is the motor's physical peak, overseer ruling 08:13Z Nov 29 2026).
+PhysX's drive performance envelope is applied so that the ceiling bounds the drive's force PLUS the controller's
+feed-forward joint force (the motor's whole MIT torque, as on the real driver); its speed terms are neutral (no torque-speed
+droop: PhysX applies the droop to braking too, which a real motor does not; robots/docs/actuators.md). The lab server
+(robots/lab_autonomy/actuators.py) keeps these values instead of its 1e9. Physics, not a limit: no joint travel, speed or workspace is bounded and nothing stops,
+trips or latches. Record table and known gaps: robots/docs/actuators.md."""
+        ) {
+            over "left_arm"
+            {
+                over "Physics"
+                {
+                    over "follower_l_joint1" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4340P-2EC: MIT-mode torque range TMAX 28 N*m (factory; Seeed wiki reproduction of the Damiao datasheet, i2rt yam driver T +-28); motor peak 40 N*m (V1.1 manual p.7; V1.0: 27). Modelled: the lower, 28 (openyam-bench specs/motors.md, specs/openyam.yaml joints.jointN.ref_effort)"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 28.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_l_joint2" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4340P-2EC: MIT-mode torque range TMAX 28 N*m (factory; Seeed wiki reproduction of the Damiao datasheet, i2rt yam driver T +-28); motor peak 40 N*m (V1.1 manual p.7; V1.0: 27). Modelled: the lower, 28 (openyam-bench specs/motors.md, specs/openyam.yaml joints.jointN.ref_effort)"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 28.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_l_joint3" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4340P-2EC: MIT-mode torque range TMAX 28 N*m (factory; Seeed wiki reproduction of the Damiao datasheet, i2rt yam driver T +-28); motor peak 40 N*m (V1.1 manual p.7; V1.0: 27). Modelled: the lower, 28 (openyam-bench specs/motors.md, specs/openyam.yaml joints.jointN.ref_effort)"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 28.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_l_joint4" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4310-2EC: MIT-mode torque range TMAX 10 N*m (factory; Seeed wiki, i2rt T +-10); motor peak 7 N*m (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; the revision lab_autonomy/capacity.py ARM_CAPACITY.peak 7 models; V1.2: 12.5) and Anvil docs (gripper rated / max force 150 / 350 N: the same DM-J4310-2EC motor at its 3 / 7 N*m). Modelled: the motor's physical deliverable = min(driver TMAX 10, motor peak 7) = 7 N*m (D103 motor saturation; overseer rulings 08:13Z / 08:30Z Nov 29 2026: the same motor gets the same rule). Was 10 (TMAX) before world-l12-peak"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 7.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_l_joint5" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4310-2EC: MIT-mode torque range TMAX 10 N*m (factory; Seeed wiki, i2rt T +-10); motor peak 7 N*m (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; the revision lab_autonomy/capacity.py ARM_CAPACITY.peak 7 models; V1.2: 12.5) and Anvil docs (gripper rated / max force 150 / 350 N: the same DM-J4310-2EC motor at its 3 / 7 N*m). Modelled: the motor's physical deliverable = min(driver TMAX 10, motor peak 7) = 7 N*m (D103 motor saturation; overseer rulings 08:13Z / 08:30Z Nov 29 2026: the same motor gets the same rule). Was 10 (TMAX) before world-l12-peak"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 7.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_l_joint6" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4310-2EC: MIT-mode torque range TMAX 10 N*m (factory; Seeed wiki, i2rt T +-10); motor peak 7 N*m (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; the revision lab_autonomy/capacity.py ARM_CAPACITY.peak 7 models; V1.2: 12.5) and Anvil docs (gripper rated / max force 150 / 350 N: the same DM-J4310-2EC motor at its 3 / 7 N*m). Modelled: the motor's physical deliverable = min(driver TMAX 10, motor peak 7) = 7 N*m (D103 motor saturation; overseer rulings 08:13Z / 08:30Z Nov 29 2026: the same motor gets the same rule). Was 10 (TMAX) before world-l12-peak"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 7.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_l_finger_joint1" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:linear"]
+                        customData = {
+                            string exowatt_actuator_source = "gripper motor DM-J4310-2EC at its physical deliverable 7 N*m = min(driver TMAX 10, motor peak 7) (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; Anvil docs: gripper rated / max force 150 / 350 N, the motor at 3 / 7 N*m; D103 motor saturation, overseer rulings 08:13Z / 08:30Z Nov 29 2026) through the rack pinion r = 0.0174949 m/rad (Anvil SDK): 7 / 0.0174949 = 400.1 N on finger_joint1 (the rack-force sum; squeeze on a part = half). Was 571.6 N (TMAX 10 N*m) before world-l12-peak. openyam-bench specs/openyam.yaml gripper.squeeze_force_model, specs/motors.md section 4"
+                        }
+                    )
+                    {
+                        float drive:linear:physics:maxForce = 400.1
+                        float physxDrivePerformanceEnvelope:linear:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:linear:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:linear:velocityDependentResistance = 0
+                    }
+                }
+            }
+            over "right_arm"
+            {
+                over "Physics"
+                {
+                    over "follower_r_joint1" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4340P-2EC: MIT-mode torque range TMAX 28 N*m (factory; Seeed wiki reproduction of the Damiao datasheet, i2rt yam driver T +-28); motor peak 40 N*m (V1.1 manual p.7; V1.0: 27). Modelled: the lower, 28 (openyam-bench specs/motors.md, specs/openyam.yaml joints.jointN.ref_effort)"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 28.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_r_joint2" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4340P-2EC: MIT-mode torque range TMAX 28 N*m (factory; Seeed wiki reproduction of the Damiao datasheet, i2rt yam driver T +-28); motor peak 40 N*m (V1.1 manual p.7; V1.0: 27). Modelled: the lower, 28 (openyam-bench specs/motors.md, specs/openyam.yaml joints.jointN.ref_effort)"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 28.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_r_joint3" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4340P-2EC: MIT-mode torque range TMAX 28 N*m (factory; Seeed wiki reproduction of the Damiao datasheet, i2rt yam driver T +-28); motor peak 40 N*m (V1.1 manual p.7; V1.0: 27). Modelled: the lower, 28 (openyam-bench specs/motors.md, specs/openyam.yaml joints.jointN.ref_effort)"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 28.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_r_joint4" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4310-2EC: MIT-mode torque range TMAX 10 N*m (factory; Seeed wiki, i2rt T +-10); motor peak 7 N*m (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; the revision lab_autonomy/capacity.py ARM_CAPACITY.peak 7 models; V1.2: 12.5) and Anvil docs (gripper rated / max force 150 / 350 N: the same DM-J4310-2EC motor at its 3 / 7 N*m). Modelled: the motor's physical deliverable = min(driver TMAX 10, motor peak 7) = 7 N*m (D103 motor saturation; overseer rulings 08:13Z / 08:30Z Nov 29 2026: the same motor gets the same rule). Was 10 (TMAX) before world-l12-peak"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 7.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_r_joint5" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4310-2EC: MIT-mode torque range TMAX 10 N*m (factory; Seeed wiki, i2rt T +-10); motor peak 7 N*m (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; the revision lab_autonomy/capacity.py ARM_CAPACITY.peak 7 models; V1.2: 12.5) and Anvil docs (gripper rated / max force 150 / 350 N: the same DM-J4310-2EC motor at its 3 / 7 N*m). Modelled: the motor's physical deliverable = min(driver TMAX 10, motor peak 7) = 7 N*m (D103 motor saturation; overseer rulings 08:13Z / 08:30Z Nov 29 2026: the same motor gets the same rule). Was 10 (TMAX) before world-l12-peak"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 7.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_r_joint6" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:angular"]
+                        customData = {
+                            string exowatt_actuator_source = "Damiao DM-J4310-2EC: MIT-mode torque range TMAX 10 N*m (factory; Seeed wiki, i2rt T +-10); motor peak 7 N*m (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; the revision lab_autonomy/capacity.py ARM_CAPACITY.peak 7 models; V1.2: 12.5) and Anvil docs (gripper rated / max force 150 / 350 N: the same DM-J4310-2EC motor at its 3 / 7 N*m). Modelled: the motor's physical deliverable = min(driver TMAX 10, motor peak 7) = 7 N*m (D103 motor saturation; overseer rulings 08:13Z / 08:30Z Nov 29 2026: the same motor gets the same rule). Was 10 (TMAX) before world-l12-peak"
+                        }
+                    )
+                    {
+                        float drive:angular:physics:maxForce = 7.0
+                        float physxDrivePerformanceEnvelope:angular:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:angular:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:angular:velocityDependentResistance = 0
+                    }
+                    over "follower_r_finger_joint1" (
+                        prepend apiSchemas = ["PhysxDrivePerformanceEnvelopeAPI:linear"]
+                        customData = {
+                            string exowatt_actuator_source = "gripper motor DM-J4310-2EC at its physical deliverable 7 N*m = min(driver TMAX 10, motor peak 7) (Damiao DM-J4310-2EC V1.1 datasheet / manual p.7: peak torque 7 N*m; Anvil docs: gripper rated / max force 150 / 350 N, the motor at 3 / 7 N*m; D103 motor saturation, overseer rulings 08:13Z / 08:30Z Nov 29 2026) through the rack pinion r = 0.0174949 m/rad (Anvil SDK): 7 / 0.0174949 = 400.1 N on finger_joint1 (the rack-force sum; squeeze on a part = half). Was 571.6 N (TMAX 10 N*m) before world-l12-peak. openyam-bench specs/openyam.yaml gripper.squeeze_force_model, specs/motors.md section 4"
+                        }
+                    )
+                    {
+                        float drive:linear:physics:maxForce = 400.1
+                        float physxDrivePerformanceEnvelope:linear:maxActuatorVelocity = 1e12
+                        float physxDrivePerformanceEnvelope:linear:speedEffortGradient = 0
+                        float physxDrivePerformanceEnvelope:linear:velocityDependentResistance = 0
+                    }
+                }
+            }
+        }
+    }
+
+    variantSet "bracket" = {
+        "frame_with_handles" {
+            over "left_arm" (
+                variants = {
+                    string bracket = "frame_with_handles"
+                }
+            )
+            {
+            }
+
+            over "right_arm" (
+                variants = {
+                    string bracket = "frame_with_handles"
+                }
+            )
+            {
+            }
+
+            over "bracket" (
+                variants = {
+                    string bracket = "frame_with_handles"
+                }
+            )
+            {
+            }
+
+            over "cam_top"
+            {
+                custom matrix4d xformOp:transform:mount = ( (0, -1, 1.503912385055779e-16, 0), (-0.90630778703665, -2.220446049250313e-16, -0.4226182617406994, 0), (0.4226182617406994, -8.86526423294847e-17, -0.9063077870366503, 0), (-0.035, -0.05, 1.5070000000000001, 1) )
+            }
+        }
+        "middle_bracket" {
+            over "left_arm" (
+                variants = {
+                    string bracket = "middle_bracket"
+                }
+            )
+            {
+            }
+
+            over "right_arm" (
+                variants = {
+                    string bracket = "middle_bracket"
+                }
+            )
+            {
+            }
+
+            over "bracket" (
+                variants = {
+                    string bracket = "middle_bracket"
+                }
+            )
+            {
+            }
+
+            over "cam_top"
+            {
+                custom matrix4d xformOp:transform:mount = ( (2.220446049250313e-16, -1, -1.192828321012239e-16, 0), (-0.8660254037844388, 0, -0.49999999999999967, 0), (0.49999999999999967, 1.8767539080477313e-16, -0.8660254037844388, 0), (0.1441, 0, 1.5668, 1) )
+            }
+        }
+    }
+    variantSet "finger_pads" = {
+        "compliant" (
+            doc = """The Anvil fingers' foam/rubber pads as a compliant contact (PhysX spring-damper per contact point),
+k = 3e4 N/m and c = 10 N*s/m per point (a ~1 cm^2, ~2 mm Shore-A 40-60 pad ~ 1e5 N/m over a 4-point patch; 45 N of
+squeeze compresses it ~0.4 mm). Damping 10, not the earlier 250 (lineage-12 pad switch; jane-hegemon set/pad-contact.md
+and l12-world/padflag.md): c/k = 250/3e4 = 8.3 ms is two 240 Hz steps and 8-70 x the critical damping of a 0.1-8 g
+part, so the damping force pushed light free parts through the pads and squirted them out. Part position iterations:
+the lineage-12 scene clamps every body to 64 (min = max), which is the switch's part count. Rigid pads on the GPU world
+bounce: a pressed fingertip takes 40-70 N one-tick impulses every 4-5 ticks, the wrist reading swings 2-5 N frame to
+frame. Friction, restitution and the colliders are the vendor model's; nothing is limited. Measurements:
+robots/docs/contact.md (era2-contact, jane-hegemon D99)."""
+        ) {
+            over "left_arm"
+            {
+                over "PhysicsMaterials"
+                {
+                    over "finger_pad" (
+                        prepend apiSchemas = ["PhysxMaterialAPI"]
+                    )
+                    {
+                        float physxMaterial:compliantContactDamping = 10
+                        float physxMaterial:compliantContactStiffness = 30000
+                    }
+
+                    over "finger_pad_paper" (
+                        prepend apiSchemas = ["PhysxMaterialAPI"]
+                    )
+                    {
+                        float physxMaterial:compliantContactDamping = 10
+                        float physxMaterial:compliantContactStiffness = 30000
+                    }
+                }
+            }
+            over "right_arm"
+            {
+                over "PhysicsMaterials"
+                {
+                    over "finger_pad" (
+                        prepend apiSchemas = ["PhysxMaterialAPI"]
+                    )
+                    {
+                        float physxMaterial:compliantContactDamping = 10
+                        float physxMaterial:compliantContactStiffness = 30000
+                    }
+
+                    over "finger_pad_paper" (
+                        prepend apiSchemas = ["PhysxMaterialAPI"]
+                    )
+                    {
+                        float physxMaterial:compliantContactDamping = 10
+                        float physxMaterial:compliantContactStiffness = 30000
+                    }
+                }
+            }
+        }
+        "rigid" (
+            doc = "The vendor model's rigid finger pads (openyam-bench usd_post.py), as before."
+        ) {
+        }
+    }
+
+    variantSet "lift_height" = {
+        "max" {
+            over "left_arm"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.842)
+            }
+
+            over "right_arm"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.842)
+            }
+
+            over "bracket"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.842)
+            }
+
+            over "cam_top"
+            {
+                custom double3 xformOp:translate:lift = (0, 0, 0)
+            }
+
+            over "lift_base" (
+                variants = {
+                    string height = "max"
+                }
+            )
+            {
+            }
+        }
+        "mid" {
+            over "left_arm"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.692)
+            }
+
+            over "right_arm"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.692)
+            }
+
+            over "bracket"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.692)
+            }
+
+            over "cam_top"
+            {
+                custom double3 xformOp:translate:lift = (0, 0, -0.15)
+            }
+
+            over "lift_base" (
+                variants = {
+                    string height = "mid"
+                }
+            )
+            {
+            }
+        }
+        "min" {
+            over "left_arm"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.542)
+            }
+
+            over "right_arm"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.542)
+            }
+
+            over "bracket"
+            {
+                custom double3 xformOp:translate:mount = (0, 0, 0.542)
+            }
+
+            over "cam_top"
+            {
+                custom double3 xformOp:translate:lift = (0, 0, -0.3)
+            }
+
+            over "lift_base" (
+                variants = {
+                    string height = "min"
+                }
+            )
+            {
+            }
+        }
+    }
+}

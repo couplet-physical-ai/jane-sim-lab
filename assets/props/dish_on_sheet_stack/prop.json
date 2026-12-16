@@ -1,0 +1,33 @@
+{
+ "id": "dish_on_sheet_stack",
+ "usd": "assets/props/dish_on_sheet_stack/dish_on_sheet_stack.usda",
+ "parts": 3,
+ "triangles": 472,
+ "bounds_local": [
+  -0.0575,
+  -0.0575,
+  0.0,
+  0.0575,
+  0.0575,
+  0.037
+ ],
+ "inventory_size": [
+  0.115,
+  0.115,
+  0.04
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   314,
+   156
+  ],
+  "texels_per_m": 1200.0,
+  "coverage": 0.745,
+  "matched_of_covered": 1.0
+ }
+}

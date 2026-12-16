@@ -1,0 +1,25 @@
+{
+ "id": "black_handheld_device_benche",
+ "usd": "assets/props/black_handheld_device_benche/black_handheld_device_benche.usda",
+ "parts": 2,
+ "triangles": 440,
+ "bounds_local": [
+  -0.085,
+  -0.04,
+  0.0,
+  0.085,
+  0.04,
+  0.031
+ ],
+ "inventory_size": [
+  0.17,
+  0.08,
+  0.03
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  1.0
+ ],
+ "bake": null
+}

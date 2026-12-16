@@ -1,0 +1,33 @@
+{
+ "id": "pails_stacked_white_black_lid_sw",
+ "usd": "assets/props/pails_stacked_white_black_lid_sw/pails_stacked_white_black_lid_sw.usda",
+ "parts": 5,
+ "triangles": 8728,
+ "bounds_local": [
+  -0.149,
+  -0.149,
+  0.0,
+  0.149,
+  0.149,
+  0.707
+ ],
+ "inventory_size": [
+  0.3,
+  0.3,
+  0.72
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   386,
+   384
+  ],
+  "texels_per_m": 450.0,
+  "coverage": 0.29,
+  "matched_of_covered": 1.0
+ }
+}

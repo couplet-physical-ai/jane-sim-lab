@@ -1,0 +1,76 @@
+{
+  "cell": {
+    "xy": [
+      0.42,
+      2.3
+    ],
+    "yaw_deg": 165.0,
+    "lift_height": "max"
+  },
+  "bench_top_z": 0.865,
+  "fixtures": {
+    "sample_dish": {
+      "xy": [
+        -2.44,
+        0.13
+      ],
+      "asset": "assets/equipment/sample_dish/sample_dish.usda",
+      "pose": {
+        "x": 0.49,
+        "y": 1.638,
+        "z": 0.777,
+        "yaw_deg": 0.0
+      }
+    },
+    "alumina_boat_crucible": {
+      "xy": [
+        -2.285,
+        -0.041
+      ],
+      "asset": "assets/equipment/alumina_boat_crucible/alumina_boat_crucible.usda",
+      "variants": {
+        "cover": "off"
+      },
+      "pose": {
+        "x": -2.285,
+        "y": -0.041,
+        "z": 0.865,
+        "yaw_deg": -5.0
+      }
+    }
+  },
+  "scenario": {
+    "out": "lab_carton_s6.usda",
+    "cell": {
+      "xy": [
+        0.42,
+        2.3
+      ],
+      "yaw_deg": 165.0,
+      "lift_height": "max"
+    },
+    "overrides": {
+      "sample_dish": {
+        "x": 0.49,
+        "y": 1.638,
+        "z": 0.777,
+        "yaw_deg": 0.0
+      }
+    },
+    "ball_in": null,
+    "props": {
+      "denstone_carton_open": {
+        "asset": "assets/equipment/denstone_carton_open/denstone_carton_open.usda",
+        "pose": {
+          "x": -0.1087,
+          "y": 2.2967,
+          "z": 0.345,
+          "yaw_deg": -1.95
+        },
+        "variants": {
+          "ball_size": "d25"
+        }
+      }
+    }
+  }
+}

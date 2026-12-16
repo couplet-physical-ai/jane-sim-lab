@@ -1,0 +1,82 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: tests (no Isaac Sim, no GPU)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      MUJOCO_GL: osmesa
+      PYOPENGL_PLATFORM: osmesa
+      PYTHONDONTWRITEBYTECODE: "1"
+      OMP_NUM_THREADS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      # robots/vendor/openyam-bench is a submodule (couplet-physical-ai/openyam-bench); most tests import it
+      - uses: actions/checkout@v7
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: System libraries (headless OpenGL)
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q libosmesa6 libgl1 libglx-mesa0
+      - name: Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[mujoco,test]"
+      - name: Build the dyn Rust reflexes (robots/tests/test_dyn_reflex.py loads them)
+        run: timeout 900 bash dyn/runtime/build.sh
+      - name: Tests
+        # Deselected: known failures of this snapshot (see README "Tests").
+        #  - test_mainline_t1t2.py::TestP4a (7 of 8): expect lab_autonomy.transfer._DEBUG_GT, absent at the lab revision Jane ran
+        #  - test_physics_rate.py::WipeForce (2): the fake contact header predates the `type` field wipe_cover reads
+        #  - test_seed_guard.py::test_recorders_use_it: imports learning.data.dagger, not part of this subset
+        # dyn/runtime/tests need the P4a station scene that jane-hegemon builds (DYN_LAB_SCENE); not run here.
+        run: |
+          export PYTHONPATH=$PWD:$PWD/robots/vendor/openyam-bench:$PWD/robots
+          timeout 1200 python -m pytest -q -rs robots/tests learning tools dyn/train/tests \
+            --deselect learning/vla/jev/test_mainline_t1t2.py::TestP4a::test_nominal_passes_through \
+            --deselect learning/vla/jev/test_mainline_t1t2.py::TestP4a::test_pick_fail_no_retry \
+            --deselect learning/vla/jev/test_mainline_t1t2.py::TestP4a::test_place_fail_no_put_back \
+            --deselect learning/vla/jev/test_mainline_t1t2.py::TestP4a::test_pregrasp_exec_fail_withheld_planning_fail_kept \
+            --deselect learning/vla/jev/test_mainline_t1t2.py::TestP4a::test_recentre_converged_passes \
+            --deselect learning/vla/jev/test_mainline_t1t2.py::TestP4a::test_recentre_iteration_withheld \
+            --deselect learning/vla/jev/test_mainline_t1t2.py::TestP4a::test_verify_fail_no_retry \
+            --deselect robots/tests/test_physics_rate.py::WipeForce::test_960_reads_the_press_too \
+            --deselect robots/tests/test_physics_rate.py::WipeForce::test_a_5_n_press_reads_5_n_at_240_and_480 \
+            --deselect learning/data/tests/test_seed_guard.py::test_recorders_use_it
+
+  gitleaks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks 8.30.1
+        run: |
+          set -euo pipefail
+          v=8.30.1
+          f="gitleaks_${v}_linux_x64.tar.gz"
+          curl -fsSL --retry 5 -o "$f" "https://github.com/gitleaks/gitleaks/releases/download/v${v}/$f"
+          curl -fsSL --retry 5 -o sums.txt "https://github.com/gitleaks/gitleaks/releases/download/v${v}/gitleaks_${v}_checksums.txt"
+          grep " $f\$" sums.txt | sha256sum -c -
+          tar -xzf "$f" gitleaks
+      - name: Scan full history
+        run: ./gitleaks git . --log-opts=--all --redact --exit-code 1 -c .gitleaks.toml

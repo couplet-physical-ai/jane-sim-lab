@@ -1,0 +1,3 @@
+MUJOCO_LOG.TXT
+# default JH_ROOT (scratch, recordings, plates, the MuJoCo lab build)
+work/

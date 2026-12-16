@@ -1,0 +1,33 @@
+{
+ "id": "sample_trays_table_centre",
+ "usd": "assets/props/sample_trays_table_centre/sample_trays_table_centre.usda",
+ "parts": 2,
+ "triangles": 360,
+ "bounds_local": [
+  -0.1755,
+  -0.035,
+  0.0,
+  0.1725,
+  0.035,
+  0.032
+ ],
+ "inventory_size": [
+  0.359,
+  0.076,
+  0.04
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   269,
+   282
+  ],
+  "texels_per_m": 900.0,
+  "coverage": 0.623,
+  "matched_of_covered": 1.0
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "eval_seed": 90001,
+ "n_envs": 32,
+ "attempts_target": 64,
+ "tracker": {
+  "rate_hz": 200.0,
+  "latency_s": 0.02,
+  "sigma_m": 0.002,
+  "dropout": 0.01,
+  "outlier": 0.0,
+  "history": 24,
+  "est_window": 0.3
+ },
+ "by_latency_ms": {
+  "0": {
+   "expert": {
+    "attempts": 64,
+    "mean_credit": 0.6562,
+    "runs": 0,
+    "mean_run_score": null,
+    "wall_s": 318.1
+   }
+  }
+ },
+ "policy_sha256": "2324ed2f9be93ddad545ca064ec177c953007225f1aa5b10c3b73afaa269cae4",
+ "phys_hz": 2000.0,
+ "substeps_per_decision": 40,
+ "run": "r2cpu-catch-s1"
+}

@@ -1,0 +1,33 @@
+{
+ "id": "plastic_tubs_on_table",
+ "usd": "assets/props/plastic_tubs_on_table/plastic_tubs_on_table.usda",
+ "parts": 2,
+ "triangles": 1816,
+ "bounds_local": [
+  -0.061,
+  -0.123,
+  0.0,
+  0.061,
+  0.123,
+  0.185
+ ],
+ "inventory_size": [
+  0.122,
+  0.25,
+  0.185
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   507,
+   539
+  ],
+  "texels_per_m": 900.0,
+  "coverage": 0.649,
+  "matched_of_covered": 1.0
+ }
+}

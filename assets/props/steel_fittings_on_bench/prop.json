@@ -1,0 +1,33 @@
+{
+ "id": "steel_fittings_on_bench",
+ "usd": "assets/props/steel_fittings_on_bench/steel_fittings_on_bench.usda",
+ "parts": 3,
+ "triangles": 2288,
+ "bounds_local": [
+  -0.169,
+  -0.101,
+  0.0,
+  0.167,
+  0.087,
+  0.066
+ ],
+ "inventory_size": [
+  0.43,
+  0.28,
+  0.085
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   569,
+   572
+  ],
+  "texels_per_m": 900.0,
+  "coverage": 0.559,
+  "matched_of_covered": 1.0
+ }
+}

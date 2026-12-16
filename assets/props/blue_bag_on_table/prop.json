@@ -1,0 +1,33 @@
+{
+ "id": "blue_bag_on_table",
+ "usd": "assets/props/blue_bag_on_table/blue_bag_on_table.usda",
+ "parts": 1,
+ "triangles": 3748,
+ "bounds_local": [
+  -0.14,
+  -0.1394,
+  0.0,
+  0.142,
+  0.1414,
+  0.112
+ ],
+ "inventory_size": [
+  0.32,
+  0.29,
+  0.13
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   256,
+   248
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.538,
+  "matched_of_covered": 1.0
+ }
+}

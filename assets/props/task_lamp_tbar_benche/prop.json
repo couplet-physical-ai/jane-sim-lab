@@ -1,0 +1,25 @@
+{
+ "id": "task_lamp_tbar_benche",
+ "usd": "assets/props/task_lamp_tbar_benche/task_lamp_tbar_benche.usda",
+ "parts": 6,
+ "triangles": 1152,
+ "bounds_local": [
+  -0.5099,
+  -0.03,
+  0.0,
+  0.49,
+  0.02,
+  0.5901
+ ],
+ "inventory_size": [
+  1.02,
+  0.07,
+  0.6
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

@@ -1,0 +1,8 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+geoms ['floor', 'table', 'ball', 'tool', 'wall0', 'wall1', 'wall2', 'wall3', 'wall4', 'wall5', 'wall6', 'wall7', 'wall8', 'wall9', 'wall10', 'wall11', 'wall12', 'wall13', 'wall14', 'wall15']
+W1201 19:21:10.381292    6203 bfc_allocator.cc:336] GPU_0_bfc: initial shared region is 7.61GiB instead of the configured 33.29GiB; collective (lower-end) capacity is limited to it.
+{"variant": "as_built", "ngeom": 20, "npair": 19, "n": 8192, "physics_steps_per_s": 599824}
+{"variant": "no_air", "ngeom": 20, "npair": 19, "n": 8192, "physics_steps_per_s": 637043}
+{"variant": "no_air_8walls", "ngeom": 12, "npair": 11, "n": 8192, "physics_steps_per_s": 1084468}
+{"variant": "no_air_0walls", "ngeom": 5, "npair": 4, "n": 8192, "physics_steps_per_s": 1667536}

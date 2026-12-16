@@ -1,0 +1,34 @@
+{
+ "id": "black_padded_case_benchw",
+ "usd": "assets/props/black_padded_case_benchw/black_padded_case_benchw.usda",
+ "parts": 3,
+ "triangles": 452,
+ "bounds_local": [
+  -0.085,
+  -0.095,
+  0.0,
+  0.09,
+  0.095,
+  0.171
+ ],
+ "inventory_size": [
+  0.17,
+  0.19,
+  0.18
+ ],
+ "exceeds_envelope_mm": [
+  5.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   194,
+   281
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.733,
+  "matched_of_covered": 1.0,
+  "post_filter": "median3 + contrast 0.35 toward the median, highlights <= +22.0 (build script)"
+ }
+}

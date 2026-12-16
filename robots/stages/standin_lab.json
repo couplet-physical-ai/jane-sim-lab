@@ -1,0 +1,39 @@
+{
+  "stations": {
+    "station_a": {
+      "center": [
+        0.43,
+        0.215
+      ],
+      "size": [
+        0.4,
+        0.38
+      ]
+    },
+    "station_b": {
+      "center": [
+        0.43,
+        -0.215
+      ],
+      "size": [
+        0.4,
+        0.38
+      ]
+    }
+  },
+  "table_top_z": 0.75,
+  "densetone": {
+    "diameter_m": 0.0254,
+    "density_kg_m3": 2400.0,
+    "static_friction": 0.5,
+    "dynamic_friction": 0.45,
+    "restitution": 0.6,
+    "angular_damping": 0.4,
+    "color": [
+      0.86,
+      0.82,
+      0.74
+    ],
+    "confidence": "lab-equip provisional (Denstone 57, NorPro)"
+  }
+}

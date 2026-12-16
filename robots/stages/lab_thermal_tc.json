@@ -1,0 +1,81 @@
+{
+  "cell": {
+    "xy": [
+      0.348,
+      3.46
+    ],
+    "yaw_deg": 90.0,
+    "lift_height": "max"
+  },
+  "bench_top_z": 0.865,
+  "fixtures": {
+    "sample_dish": {
+      "xy": [
+        -2.44,
+        0.13
+      ],
+      "asset": "assets/equipment/sample_dish/sample_dish.usda",
+      "pose": {
+        "x": 0.17,
+        "y": 3.95,
+        "z": 1.108,
+        "yaw_deg": 0.0
+      }
+    },
+    "alumina_boat_crucible": {
+      "xy": [
+        -2.285,
+        -0.041
+      ],
+      "asset": "assets/equipment/alumina_boat_crucible/alumina_boat_crucible.usda",
+      "variants": {
+        "cover": "off"
+      },
+      "pose": {
+        "x": -2.285,
+        "y": -0.041,
+        "z": 0.865,
+        "yaw_deg": -5.0
+      }
+    }
+  },
+  "scenario": {
+    "out": "lab_thermal_tc.usda",
+    "cell": {
+      "xy": [
+        0.348,
+        3.46
+      ],
+      "yaw_deg": 90.0,
+      "lift_height": "max"
+    },
+    "start_q": [
+      0.0,
+      0.3,
+      1.0,
+      0.3,
+      0.0,
+      0.0
+    ],
+    "overrides": {
+      "sample_dish": {
+        "x": 0.17,
+        "y": 3.95,
+        "z": 1.108,
+        "yaw_deg": 0.0
+      }
+    },
+    "ball_in": "sample_dish",
+    "props": {
+      "handheld_thermometer_meter": {
+        "asset": "assets/equipment/handheld_tc_probe/handheld_tc_probe.usda",
+        "pose": {
+          "x": 0.185,
+          "y": 3.7265,
+          "z": 0.858,
+          "yaw_deg": -90.0
+        }
+      }
+    }
+  }
+}

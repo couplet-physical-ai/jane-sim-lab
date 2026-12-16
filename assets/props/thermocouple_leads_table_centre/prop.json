@@ -1,0 +1,25 @@
+{
+ "id": "thermocouple_leads_table_centre",
+ "usd": "assets/props/thermocouple_leads_table_centre/thermocouple_leads_table_centre.usda",
+ "parts": 2,
+ "triangles": 5088,
+ "bounds_local": [
+  -0.2469,
+  -0.2,
+  0.0015,
+  0.2461,
+  0.1901,
+  0.086
+ ],
+ "inventory_size": [
+  0.5,
+  0.41,
+  0.1
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

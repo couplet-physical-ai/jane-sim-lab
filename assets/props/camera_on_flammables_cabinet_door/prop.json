@@ -1,0 +1,26 @@
+{
+ "id": "camera_on_flammables_cabinet_door",
+ "usd": "assets/props/camera_on_flammables_cabinet_door/camera_on_flammables_cabinet_door.usda",
+ "parts": 3,
+ "triangles": 1668,
+ "bounds_local": [
+  -0.025,
+  -0.025,
+  -0.02,
+  0.0301,
+  0.0504,
+  1.115
+ ],
+ "inventory_size": [
+  0.05,
+  0.07,
+  1.13
+ ],
+ "exceeds_envelope_mm": [
+  5.1,
+  5.4,
+  0.0
+ ],
+ "bake": null,
+ "WARNING": "geometry exceeds the inventory envelope by > 15 mm or goes below z = 0: neighbours may interpenetrate; fix the geometry or the inventory size (clutter file)"
+}

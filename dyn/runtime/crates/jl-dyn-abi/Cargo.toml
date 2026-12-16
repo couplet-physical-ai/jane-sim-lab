@@ -1,0 +1,12 @@
+[package]
+name = "jl-dyn-abi"
+description = "The per-tick reflex ABI v1 (research/L13/dynamics/runtime.md): observation / command layout, Reflex trait."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[dependencies]

@@ -1,0 +1,20 @@
+[package]
+name = "jl-dyn-py"
+description = "Loaders for compiled reflexes (ABI v1): a pyo3 abi3 class (zero-copy numpy buffers) and the same calls as a C ABI, one shared object."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+
+[lib]
+name = "jldyn_rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+jl-dyn-abi = { path = "../jl-dyn-abi" }
+jl-dyn-examples = { path = "../jl-dyn-examples" }
+pyo3 = { version = "0.30", features = ["abi3-py310", "extension-module"] }
+numpy = "0.30"

@@ -1,0 +1,154 @@
+{
+ "eval_seed": 90000,
+ "n_envs": 32,
+ "attempts_target": 128,
+ "tracker": {
+  "rate_hz": 200.0,
+  "latency_s": 0.02,
+  "sigma_m": 0.002,
+  "dropout": 0.01,
+  "outlier": 0.0,
+  "history": 24,
+  "est_window": 0.3
+ },
+ "by_latency_ms": {
+  "0": {
+   "expert": {
+    "attempts": 128,
+    "mean_credit": 0.1406,
+    "runs": 0,
+    "mean_run_score": null,
+    "wall_s": 18.9,
+    "torque": {
+     "attempts": 135,
+     "ceiling_Nm": [
+      28.0,
+      28.0,
+      28.0,
+      10.0,
+      10.0,
+      10.0
+     ],
+     "peak_p50": [
+      2.87,
+      17.3,
+      21.63,
+      4.09,
+      0.87,
+      0.09
+     ],
+     "peak_p99": [
+      5.54,
+      26.13,
+      33.31,
+      4.27,
+      2.05,
+      0.27
+     ],
+     "peak_max": [
+      5.56,
+      28.19,
+      35.92,
+      4.27,
+      2.07,
+      0.29
+     ],
+     "share_attempts_over_ceiling_any_joint": 0.0963,
+     "share_successes_over_ceiling_any_joint": 0.15
+    }
+   },
+   "zero": {
+    "attempts": 128,
+    "mean_credit": 0.0078,
+    "runs": 0,
+    "mean_run_score": null,
+    "wall_s": 10.9,
+    "torque": {
+     "attempts": 201,
+     "ceiling_Nm": [
+      28.0,
+      28.0,
+      28.0,
+      10.0,
+      10.0,
+      10.0
+     ],
+     "peak_p50": [
+      0.0,
+      6.37,
+      10.67,
+      3.33,
+      0.0,
+      0.01
+     ],
+     "peak_p99": [
+      0.07,
+      6.51,
+      10.93,
+      3.62,
+      0.05,
+      0.18
+     ],
+     "peak_max": [
+      0.09,
+      6.56,
+      10.98,
+      3.7,
+      0.07,
+      0.26
+     ],
+     "share_attempts_over_ceiling_any_joint": 0.0,
+     "share_successes_over_ceiling_any_joint": 0.0
+    }
+   },
+   "trained": {
+    "attempts": 128,
+    "mean_credit": 0.2266,
+    "runs": 0,
+    "mean_run_score": null,
+    "wall_s": 25.7,
+    "torque": {
+     "attempts": 141,
+     "ceiling_Nm": [
+      28.0,
+      28.0,
+      28.0,
+      10.0,
+      10.0,
+      10.0
+     ],
+     "peak_p50": [
+      3.55,
+      21.13,
+      22.73,
+      4.02,
+      1.01,
+      0.07
+     ],
+     "peak_p99": [
+      5.85,
+      27.65,
+      24.01,
+      4.73,
+      3.35,
+      0.25
+     ],
+     "peak_max": [
+      6.7,
+      31.16,
+      24.34,
+      5.43,
+      3.76,
+      0.25
+     ],
+     "share_attempts_over_ceiling_any_joint": 0.0071,
+     "share_successes_over_ceiling_any_joint": 0.0
+    }
+   }
+  }
+ },
+ "policy_sha256": "7f22ccf643768a7a040ffbe7d9acb49082d0b9f28dce1f3e5338b14d1cb5f5f9",
+ "phys_hz": 2000.0,
+ "substeps_per_decision": 40,
+ "run": "r2cpu-catch-s0"
+}

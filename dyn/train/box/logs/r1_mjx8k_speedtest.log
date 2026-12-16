@@ -1,0 +1,9 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+upd 1 steps 131072 wall 15s credit nan (n 0) run nan (n 0) ret nan std 0.366
+upd 2 steps 262144 wall 22s credit nan (n 0) run nan (n 0) ret nan std 0.364
+upd 3 steps 393216 wall 28s credit nan (n 0) run nan (n 0) ret nan std 0.361
+upd 4 steps 524288 wall 36s credit nan (n 0) run nan (n 0) ret nan std 0.358
+upd 5 steps 655360 wall 47s credit nan (n 0) run nan (n 0) ret nan std 0.356
+upd 6 steps 786432 wall 58s credit nan (n 0) run nan (n 0) ret nan std 0.353
+upd 7 steps 917504 wall 68s credit 0.000 (n 1) run nan (n 0) ret -1.50 std 0.351

@@ -1,0 +1,22 @@
+{
+ "trained": {
+  "attempts": 60,
+  "mean_credit": 0.2667,
+  "runs": 0,
+  "mean_run_score": null
+ },
+ "zero": {
+  "attempts": 60,
+  "mean_credit": 0.1333,
+  "runs": 0,
+  "mean_run_score": null
+ },
+ "expert": {
+  "attempts": 60,
+  "mean_credit": 0.6333,
+  "runs": 0,
+  "mean_run_score": null
+ },
+ "sha256": "ad5c3090e51b8dda0ebb1a28c79bc64406d82a9205fc65c94bb5ba87a3db0022",
+ "env_steps": 0
+}

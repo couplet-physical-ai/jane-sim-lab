@@ -1,0 +1,5 @@
+{
+ "pose": {"x": -0.115, "y": 2.315, "z": 0.0, "yaw_deg": 0.0},
+ "mass_kg": 38.471,
+ "note": "Closed NorPro Denstone carton on the floor north of the centre table (scan footprint centre (-0.115, 2.315), 0.50 x 0.38, top z 0.345). Rests freely on the floor; denstone_carton_open stands on its top (z 0.345)."
+}

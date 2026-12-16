@@ -1,0 +1,33 @@
+{
+ "id": "perforated_disc_white",
+ "usd": "assets/props/perforated_disc_white/perforated_disc_white.usda",
+ "parts": 4,
+ "triangles": 4068,
+ "bounds_local": [
+  -0.1185,
+  -0.433,
+  0.0005,
+  0.1186,
+  0.433,
+  0.923
+ ],
+ "inventory_size": [
+  0.237,
+  0.866,
+  0.922
+ ],
+ "exceeds_envelope_mm": [
+  0.1,
+  0.0,
+  1.0
+ ],
+ "bake": {
+  "atlas_px": [
+   771,
+   758
+  ],
+  "texels_per_m": 400.0,
+  "coverage": 0.623,
+  "matched_of_covered": 1.0
+ }
+}

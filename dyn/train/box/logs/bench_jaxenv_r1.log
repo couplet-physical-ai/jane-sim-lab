@@ -1,0 +1,10 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+{"n": 4096, "env_steps_per_s": 15727, "physics_steps_per_s": 629064}
+{"n": 16384, "env_steps_per_s": 45182, "physics_steps_per_s": 1807288}
+{"n": 32768, "env_steps_per_s": 69482, "physics_steps_per_s": 2779266}
+jax zero {'attempts': 1536, 'mean_credit': 0.1055}
+jax expert {'attempts': 1536, 'mean_credit': 0.6139}
+cpu zero {'attempts': 1536, 'mean_credit': 0.1094}
+cpu expert {'attempts': 1536, 'mean_credit': 0.5892}
+RESULT {"family": "r1-trap", "speed": [{"n": 4096, "env_steps_per_s": 15727, "physics_steps_per_s": 629064}, {"n": 16384, "env_steps_per_s": 45182, "physics_steps_per_s": 1807288}, {"n": 32768, "env_steps_per_s": 69482, "physics_steps_per_s": 2779266}], "agree": {"jax_zero": {"attempts": 1536, "mean_credit": 0.1055}, "jax_expert": {"attempts": 1536, "mean_credit": 0.6139}, "cpu_zero": {"attempts": 1536, "mean_credit": 0.1094}, "cpu_expert": {"attempts": 1536, "mean_credit": 0.5892}}}

@@ -1,0 +1,36 @@
+# Densetone transfer on the stand-in stage (robots/stages/standin_lab.usda).
+# Station priors are what a deployment "teaches" the robot (rough fixture locations, in the STAGE frame, m);
+# precise surface heights, fixture floors, free spots and the ball itself come from perception at run time.
+task: densetone_transfer
+stage: robots/stages/standin_lab.usda
+densetone:
+  prop: densetone            # /World/Props/densetone (ground truth for scoring only)
+  diameter: 0.0254           # Denstone 57 nominal 1" (lab-equip, provisional)
+  mass: 0.0206               # kg (2400 kg/m3)
+  mu: 0.5
+pick:
+  station: station_a
+  fixture: sample_dish
+  center: [0.43, 0.215]      # stage xy
+  surface_z: 0.75            # stage z of the station top (prior; re-estimated)
+  half_size: 0.12            # perception region half-width, m
+place:
+  station: station_b
+  fixture: furnace_tray
+  center: [0.43, -0.215]
+  surface_z: 0.75
+  half_size: 0.12
+  # ground truth for SCORING only (stand-in tray pockets, stage frame); never given to the robot
+  gt_spots: [[0.43, -0.256], [0.43, -0.215], [0.43, -0.174]]
+  floor_z: 0.754
+  gt_tol_xy: 0.010
+hero:   # demo camera (stage frame)
+  eye: [1.85, 1.25, 1.55]
+  target: [0.38, 0.0, 0.82]
+  hfov_deg: 50
+randomize:
+  # initial densetone pose: anywhere on the dish floor this far from its centre (uniform in the disc), any rotation
+  pick_radius: 0.026
+  fixture_center: [0.43, 0.215]
+  fixture_floor_z: 0.754
+retries: 3

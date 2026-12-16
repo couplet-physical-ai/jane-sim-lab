@@ -1,0 +1,6 @@
+lib/
+results/*.log
+__pycache__/
+*.pyc
+crates/target/
+MUJOCO_LOG.TXT

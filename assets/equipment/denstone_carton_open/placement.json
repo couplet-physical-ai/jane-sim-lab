@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": -0.105,
+  "y": 2.3,
+  "z": 0.345,
+  "yaw_deg": 0.0
+ },
+ "mass_kg": 7.108,
+ "note": "Open re-used carton with the last 2 layers of 1 in Denstone 57 standing on denstone_carton_closed's top (z 0.345 = its height); scan footprint centre (-0.105, 2.300), 0.45 x 0.36, walls to z 0.645. Rests freely (no mount). Free top-layer densetone centres: top_layer_balls.json (asset frame; lab = pose + xyz, yaw 0). lab-world anchor robot_bay_cartons."
+}

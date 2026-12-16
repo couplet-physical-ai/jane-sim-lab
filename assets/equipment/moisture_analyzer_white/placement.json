@@ -1,0 +1,11 @@
+{
+ "pose": {
+  "x": 0.73,
+  "y": 4.0,
+  "z": 0.858,
+  "yaw_deg": -90.0
+ },
+ "mass_kg": 4.064,
+ "note": "White halogen moisture analyzer on bench_mobile_1 (inventory pose; scan top z 1.042, body y 3.81..4.17, front/screen toward lab -y). Rests by friction, no mount. The hood opens upward/rearward to 72 deg: keep ~0.2 m free above the rear.",
+ "z_note": "z = bench_mobile_1 top collider under the asset (0.858); was 0.867 (a 9 mm placement drop at t=0, seen in the composed GPU settle 2026-11-12)"
+}

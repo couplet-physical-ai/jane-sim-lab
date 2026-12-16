@@ -1,0 +1,25 @@
+{
+ "id": "small_jar_benchw",
+ "usd": "assets/props/small_jar_benchw/small_jar_benchw.usda",
+ "parts": 2,
+ "triangles": 896,
+ "bounds_local": [
+  -0.028,
+  -0.028,
+  0.0,
+  0.028,
+  0.028,
+  0.08
+ ],
+ "inventory_size": [
+  0.06,
+  0.06,
+  0.08
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

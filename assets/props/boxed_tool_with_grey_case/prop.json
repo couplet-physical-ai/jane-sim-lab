@@ -1,0 +1,33 @@
+{
+ "id": "boxed_tool_with_grey_case",
+ "usd": "assets/props/boxed_tool_with_grey_case/boxed_tool_with_grey_case.usda",
+ "parts": 5,
+ "triangles": 1308,
+ "bounds_local": [
+  -0.145,
+  -0.201,
+  0.0,
+  0.191,
+  0.198,
+  0.3235
+ ],
+ "inventory_size": [
+  0.38,
+  0.4,
+  0.335
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   503,
+   463
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.686,
+  "matched_of_covered": 1.0
+ }
+}

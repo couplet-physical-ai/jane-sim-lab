@@ -1,0 +1,133 @@
+{
+ "map_vs_probe": [
+  {
+   "v": 10,
+   "w_in": -900,
+   "mu": 0.6,
+   "max_abs_err": 8.881784197001252e-16
+  },
+  {
+   "v": 10,
+   "w_in": 0,
+   "mu": 0.6,
+   "max_abs_err": 8.881784197001252e-16
+  },
+  {
+   "v": 10,
+   "w_in": 900,
+   "mu": 0.6,
+   "max_abs_err": 8.881784197001252e-16
+  },
+  {
+   "v": 5,
+   "w_in": 0,
+   "mu": 0.25,
+   "max_abs_err": 4.440892098500626e-16
+  }
+ ],
+ "rate": [
+  {
+   "v": 10,
+   "w_in": 0.0,
+   "mu": 0.6,
+   "per_rate": [
+    {
+     "hz": 240,
+     "angle_mean": 41.103,
+     "angle_sd": 0.075,
+     "w_out": 259.8
+    },
+    {
+     "hz": 480,
+     "angle_mean": 41.113,
+     "angle_sd": 0.045,
+     "w_out": 259.8
+    },
+    {
+     "hz": 960,
+     "angle_mean": 41.118,
+     "angle_sd": 0.017,
+     "w_out": 259.8
+    },
+    {
+     "hz": 2000,
+     "angle_mean": 41.12,
+     "angle_sd": 0.012,
+     "w_out": 259.8
+    }
+   ],
+   "angle_spread_across_rates_deg": 0.016,
+   "rigid_angle_deg": 40.577,
+   "rigid_w_out": 259.8
+  },
+  {
+   "v": 10,
+   "w_in": 900.0,
+   "mu": 0.6,
+   "per_rate": [
+    {
+     "hz": 240,
+     "angle_mean": 20.088,
+     "angle_sd": 0.049,
+     "w_out": 619.8
+    },
+    {
+     "hz": 480,
+     "angle_mean": 20.095,
+     "angle_sd": 0.029,
+     "w_out": 619.8
+    },
+    {
+     "hz": 960,
+     "angle_mean": 20.098,
+     "angle_sd": 0.011,
+     "w_out": 619.8
+    },
+    {
+     "hz": 2000,
+     "angle_mean": 20.099,
+     "angle_sd": 0.008,
+     "w_out": 619.8
+    }
+   ],
+   "angle_spread_across_rates_deg": 0.011,
+   "rigid_angle_deg": 19.747,
+   "rigid_w_out": 619.8
+  },
+  {
+   "v": 5,
+   "w_in": 0.0,
+   "mu": 0.25,
+   "per_rate": [
+    {
+     "hz": 240,
+     "angle_mean": 38.055,
+     "angle_sd": 0.155,
+     "w_out": 96.0
+    },
+    {
+     "hz": 480,
+     "angle_mean": 38.06,
+     "angle_sd": 0.106,
+     "w_out": 95.6
+    },
+    {
+     "hz": 960,
+     "angle_mean": 38.047,
+     "angle_sd": 0.037,
+     "w_out": 95.5
+    },
+    {
+     "hz": 2000,
+     "angle_mean": 38.039,
+     "angle_sd": 0.017,
+     "w_out": 95.4
+    }
+   ],
+   "angle_spread_across_rates_deg": 0.021,
+   "rigid_angle_deg": 35.245,
+   "rigid_w_out": 88.6
+  }
+ ]
+}
+MAP_EQUALS_PROBE True

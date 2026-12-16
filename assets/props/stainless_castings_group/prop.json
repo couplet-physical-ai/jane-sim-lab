@@ -1,0 +1,25 @@
+{
+ "id": "stainless_castings_group",
+ "usd": "assets/props/stainless_castings_group/stainless_castings_group.usda",
+ "parts": 5,
+ "triangles": 7104,
+ "bounds_local": [
+  -0.34,
+  -0.1748,
+  0.0,
+  0.35,
+  0.1712,
+  0.21
+ ],
+ "inventory_size": [
+  0.68,
+  0.36,
+  0.23
+ ],
+ "exceeds_envelope_mm": [
+  10.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

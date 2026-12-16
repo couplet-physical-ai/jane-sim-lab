@@ -1,0 +1,5 @@
+{
+ "pose": {"x": -0.998, "y": 3.992, "z": 0.0, "yaw_deg": -90.0},
+ "mass_kg": 29.0,
+ "note": "FOUND IN THE SCAN (replaces lab-world's placeholder of the same id): white chiller on the floor at the west end of bench_mobile_1. scanmeasure box (-1.20,3.60,0.03)-(-0.80,4.44,0.60): x -1.155..-0.840 (0.315 wide = the 0.29 m CW-5200 width + scan blur), front face (-y) at y 3.702, cabinet top z 0.405. Front (T-503 controller + rocker, label with a black display/switch) faces south (-y): yaw -90; the louvred condenser inlet is on the west face near the south end, as on the TEYU photos (left side, near the front). Origin = footprint centre: x = (-1.155 + -0.840)/2, y = 3.702 + 0.290. The scan box continues to y ~4.36-4.42 at the north end (rear barbs, hoses, power cord against the wall: not modelled), i.e. 0.66-0.71 m vs the catalogue 0.58 m cabinet. Free-standing on its 4 feet, no mount. Mass = 23 kg net (CW-5200DH) + 6 L water."
+}

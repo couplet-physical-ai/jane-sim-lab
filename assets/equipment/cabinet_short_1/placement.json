@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": -2.756,
+  "y": 2.041,
+  "z": 0.0,
+  "yaw_deg": 0.0
+ },
+ "mass_kg": 31.66,
+ "note": "free-standing on the floor (leveling glides), front +x; door front plane x = -2.527 (scanmeasure +x front, 0.53 m2); door edges y = 1.583 / 2.500; top z ~1.067 (bags on top up to 1.4 m); back ~x -2.99 (wall -3.019); origin = footprint centre = door front plane - D/2"
+}

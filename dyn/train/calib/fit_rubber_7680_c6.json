@@ -1,0 +1,1580 @@
+{
+ "surface": "rubber",
+ "target": {
+  "mu": 0.6,
+  "e0": 0.99,
+  "slope": 0.0306
+ },
+ "rate_hz": 7680.0,
+ "contact_ms": 1.0,
+ "condim": 6,
+ "train_conditions": {
+  "speed": [
+   3.0,
+   5.0,
+   10.0
+  ],
+  "angle": [
+   20.0,
+   30.0,
+   60.0
+  ],
+  "spin": [
+   -600.0,
+   0.0,
+   600.0
+  ]
+ },
+ "held_out_conditions": {
+  "speed": [
+   4.0,
+   8.0,
+   12.0
+  ],
+  "angle": [
+   25.0,
+   45.0
+  ],
+  "spin": [
+   -900.0,
+   -300.0,
+   300.0,
+   900.0
+  ]
+ },
+ "grid": [
+  {
+   "mu": 0.15,
+   "b": 0.0,
+   "angle_err_mean": 15.146,
+   "angle_err_max": 52.028,
+   "spin_err_mean": 145.0,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.901,
+   "e_ratio_mean": 1.001,
+   "loss": 18.589880828286155
+  },
+  {
+   "mu": 0.15,
+   "b": 50.0,
+   "angle_err_mean": 18.146,
+   "angle_err_max": 63.201,
+   "spin_err_mean": 176.7,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.685,
+   "e_ratio_mean": 1.0,
+   "loss": 22.383254529648486
+  },
+  {
+   "mu": 0.15,
+   "b": 100.0,
+   "angle_err_mean": 17.182,
+   "angle_err_max": 60.451,
+   "spin_err_mean": 166.7,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.725,
+   "e_ratio_mean": 1.0,
+   "loss": 21.190246949791426
+  },
+  {
+   "mu": 0.15,
+   "b": 150.0,
+   "angle_err_mean": 16.443,
+   "angle_err_max": 57.94,
+   "spin_err_mean": 159.1,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.763,
+   "e_ratio_mean": 1.001,
+   "loss": 20.26895066856031
+  },
+  {
+   "mu": 0.15,
+   "b": 200.0,
+   "angle_err_mean": 15.875,
+   "angle_err_max": 55.685,
+   "spin_err_mean": 153.4,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.822,
+   "e_ratio_mean": 1.0,
+   "loss": 19.55750233031834
+  },
+  {
+   "mu": 0.15,
+   "b": 300.0,
+   "angle_err_mean": 15.143,
+   "angle_err_max": 52.223,
+   "spin_err_mean": 145.7,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.86,
+   "e_ratio_mean": 1.0,
+   "loss": 18.62303555287485
+  },
+  {
+   "mu": 0.15,
+   "b": 400.0,
+   "angle_err_mean": 14.7,
+   "angle_err_max": 51.021,
+   "spin_err_mean": 140.7,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.081,
+   "e_ratio_mean": 1.0,
+   "loss": 18.048518431891267
+  },
+  {
+   "mu": 0.15,
+   "b": 500.0,
+   "angle_err_mean": 14.426,
+   "angle_err_max": 50.989,
+   "spin_err_mean": 137.3,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.695,
+   "e_ratio_mean": 0.998,
+   "loss": 17.683173197263194
+  },
+  {
+   "mu": 0.15,
+   "b": 700.0,
+   "angle_err_mean": 14.055,
+   "angle_err_max": 50.965,
+   "spin_err_mean": 133.3,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 1.429,
+   "e_ratio_mean": 0.998,
+   "loss": 17.207237703118793
+  },
+  {
+   "mu": 0.15,
+   "b": 1000.0,
+   "angle_err_mean": 13.719,
+   "angle_err_max": 50.855,
+   "spin_err_mean": 130.2,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.237,
+   "e_ratio_mean": 1.002,
+   "loss": 16.797331293044504
+  },
+  {
+   "mu": 0.2,
+   "b": 0.0,
+   "angle_err_mean": 14.652,
+   "angle_err_max": 50.312,
+   "spin_err_mean": 139.3,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.975,
+   "e_ratio_mean": 1.001,
+   "loss": 17.951020761130152
+  },
+  {
+   "mu": 0.2,
+   "b": 50.0,
+   "angle_err_mean": 18.127,
+   "angle_err_max": 63.187,
+   "spin_err_mean": 176.4,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.687,
+   "e_ratio_mean": 1.0,
+   "loss": 22.358229853246353
+  },
+  {
+   "mu": 0.2,
+   "b": 100.0,
+   "angle_err_mean": 17.065,
+   "angle_err_max": 60.32,
+   "spin_err_mean": 165.5,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.728,
+   "e_ratio_mean": 1.001,
+   "loss": 21.053417297761985
+  },
+  {
+   "mu": 0.2,
+   "b": 150.0,
+   "angle_err_mean": 16.191,
+   "angle_err_max": 57.611,
+   "spin_err_mean": 156.5,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.766,
+   "e_ratio_mean": 1.001,
+   "loss": 19.970206495428002
+  },
+  {
+   "mu": 0.2,
+   "b": 200.0,
+   "angle_err_mean": 15.477,
+   "angle_err_max": 55.076,
+   "spin_err_mean": 149.3,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.99,
+   "e_ratio_mean": 1.001,
+   "loss": 19.08185389101508
+  },
+  {
+   "mu": 0.2,
+   "b": 300.0,
+   "angle_err_mean": 14.416,
+   "angle_err_max": 50.619,
+   "spin_err_mean": 138.9,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.868,
+   "e_ratio_mean": 1.001,
+   "loss": 17.755028053629644
+  },
+  {
+   "mu": 0.2,
+   "b": 400.0,
+   "angle_err_mean": 13.745,
+   "angle_err_max": 47.192,
+   "spin_err_mean": 131.7,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.303,
+   "e_ratio_mean": 1.0,
+   "loss": 16.89705354755497
+  },
+  {
+   "mu": 0.2,
+   "b": 500.0,
+   "angle_err_mean": 13.313,
+   "angle_err_max": 45.45,
+   "spin_err_mean": 126.8,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.802,
+   "e_ratio_mean": 0.998,
+   "loss": 16.333248643284605
+  },
+  {
+   "mu": 0.2,
+   "b": 700.0,
+   "angle_err_mean": 12.763,
+   "angle_err_max": 45.329,
+   "spin_err_mean": 120.2,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.465,
+   "e_ratio_mean": 0.993,
+   "loss": 15.606068127427484
+  },
+  {
+   "mu": 0.2,
+   "b": 1000.0,
+   "angle_err_mean": 12.489,
+   "angle_err_max": 45.252,
+   "spin_err_mean": 115.1,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.646,
+   "e_ratio_mean": 0.984,
+   "loss": 15.20007687853686
+  },
+  {
+   "mu": 0.25,
+   "b": 0.0,
+   "angle_err_mean": 14.391,
+   "angle_err_max": 49.386,
+   "spin_err_mean": 136.4,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.002,
+   "e_ratio_mean": 1.002,
+   "loss": 17.61926219570168
+  },
+  {
+   "mu": 0.25,
+   "b": 50.0,
+   "angle_err_mean": 18.115,
+   "angle_err_max": 63.162,
+   "spin_err_mean": 176.2,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.689,
+   "e_ratio_mean": 1.0,
+   "loss": 22.343419744471863
+  },
+  {
+   "mu": 0.25,
+   "b": 100.0,
+   "angle_err_mean": 17.003,
+   "angle_err_max": 60.243,
+   "spin_err_mean": 164.8,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.731,
+   "e_ratio_mean": 1.001,
+   "loss": 20.97934510226198
+  },
+  {
+   "mu": 0.25,
+   "b": 150.0,
+   "angle_err_mean": 16.037,
+   "angle_err_max": 57.419,
+   "spin_err_mean": 154.9,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.769,
+   "e_ratio_mean": 1.001,
+   "loss": 19.78879283654853
+  },
+  {
+   "mu": 0.25,
+   "b": 200.0,
+   "angle_err_mean": 15.197,
+   "angle_err_max": 54.724,
+   "spin_err_mean": 146.6,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.175,
+   "e_ratio_mean": 1.001,
+   "loss": 18.753202833741213
+  },
+  {
+   "mu": 0.25,
+   "b": 300.0,
+   "angle_err_mean": 13.901,
+   "angle_err_max": 49.744,
+   "spin_err_mean": 133.8,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.03,
+   "e_ratio_mean": 1.0,
+   "loss": 17.142881938553256
+  },
+  {
+   "mu": 0.25,
+   "b": 400.0,
+   "angle_err_mean": 13.006,
+   "angle_err_max": 45.467,
+   "spin_err_mean": 124.9,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.974,
+   "e_ratio_mean": 0.998,
+   "loss": 16.017405603206342
+  },
+  {
+   "mu": 0.25,
+   "b": 500.0,
+   "angle_err_mean": 12.367,
+   "angle_err_max": 42.029,
+   "spin_err_mean": 118.3,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.51,
+   "e_ratio_mean": 0.996,
+   "loss": 15.203631562465516
+  },
+  {
+   "mu": 0.25,
+   "b": 700.0,
+   "angle_err_mean": 11.528,
+   "angle_err_max": 39.494,
+   "spin_err_mean": 109.3,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.645,
+   "e_ratio_mean": 0.996,
+   "loss": 14.128100880491091
+  },
+  {
+   "mu": 0.25,
+   "b": 1000.0,
+   "angle_err_mean": 10.911,
+   "angle_err_max": 39.456,
+   "spin_err_mean": 101.9,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 3.406,
+   "e_ratio_mean": 0.983,
+   "loss": 13.308137448410431
+  },
+  {
+   "mu": 0.3,
+   "b": 0.0,
+   "angle_err_mean": 14.226,
+   "angle_err_max": 48.783,
+   "spin_err_mean": 134.7,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.008,
+   "e_ratio_mean": 1.003,
+   "loss": 17.412712380067234
+  },
+  {
+   "mu": 0.3,
+   "b": 50.0,
+   "angle_err_mean": 18.105,
+   "angle_err_max": 63.107,
+   "spin_err_mean": 176.1,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.685,
+   "e_ratio_mean": 1.0,
+   "loss": 22.331184686216393
+  },
+  {
+   "mu": 0.3,
+   "b": 100.0,
+   "angle_err_mean": 16.964,
+   "angle_err_max": 60.208,
+   "spin_err_mean": 164.4,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.732,
+   "e_ratio_mean": 1.001,
+   "loss": 20.932110967859252
+  },
+  {
+   "mu": 0.3,
+   "b": 150.0,
+   "angle_err_mean": 15.922,
+   "angle_err_max": 57.306,
+   "spin_err_mean": 153.9,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.771,
+   "e_ratio_mean": 1.001,
+   "loss": 19.65563058211391
+  },
+  {
+   "mu": 0.3,
+   "b": 200.0,
+   "angle_err_mean": 15.008,
+   "angle_err_max": 54.487,
+   "spin_err_mean": 144.7,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.378,
+   "e_ratio_mean": 1.001,
+   "loss": 18.53229450535095
+  },
+  {
+   "mu": 0.3,
+   "b": 300.0,
+   "angle_err_mean": 13.52,
+   "angle_err_max": 49.173,
+   "spin_err_mean": 130.2,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.212,
+   "e_ratio_mean": 1.0,
+   "loss": 16.694576930330292
+  },
+  {
+   "mu": 0.3,
+   "b": 400.0,
+   "angle_err_mean": 12.395,
+   "angle_err_max": 44.411,
+   "spin_err_mean": 119.5,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 2.117,
+   "e_ratio_mean": 0.999,
+   "loss": 15.299981662657752
+  },
+  {
+   "mu": 0.3,
+   "b": 500.0,
+   "angle_err_mean": 11.694,
+   "angle_err_max": 40.29,
+   "spin_err_mean": 111.6,
+   "spin_pass": 0.259,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.908,
+   "e_ratio_mean": 0.992,
+   "loss": 14.391622362175983
+  },
+  {
+   "mu": 0.3,
+   "b": 700.0,
+   "angle_err_mean": 10.397,
+   "angle_err_max": 34.494,
+   "spin_err_mean": 100.2,
+   "spin_pass": 0.259,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.832,
+   "e_ratio_mean": 0.998,
+   "loss": 12.797020296973683
+  },
+  {
+   "mu": 0.3,
+   "b": 1000.0,
+   "angle_err_mean": 9.499,
+   "angle_err_max": 33.553,
+   "spin_err_mean": 90.3,
+   "spin_pass": 0.296,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 3.444,
+   "e_ratio_mean": 0.991,
+   "loss": 11.635011043963907
+  },
+  {
+   "mu": 0.35,
+   "b": 0.0,
+   "angle_err_mean": 14.114,
+   "angle_err_max": 48.343,
+   "spin_err_mean": 133.5,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.005,
+   "e_ratio_mean": 1.003,
+   "loss": 17.27272622424651
+  },
+  {
+   "mu": 0.35,
+   "b": 50.0,
+   "angle_err_mean": 18.097,
+   "angle_err_max": 63.06,
+   "spin_err_mean": 176.0,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.684,
+   "e_ratio_mean": 1.0,
+   "loss": 22.321020078364104
+  },
+  {
+   "mu": 0.35,
+   "b": 100.0,
+   "angle_err_mean": 16.937,
+   "angle_err_max": 60.19,
+   "spin_err_mean": 164.0,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.733,
+   "e_ratio_mean": 1.001,
+   "loss": 20.89926247210279
+  },
+  {
+   "mu": 0.35,
+   "b": 150.0,
+   "angle_err_mean": 15.845,
+   "angle_err_max": 57.215,
+   "spin_err_mean": 153.1,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.772,
+   "e_ratio_mean": 1.002,
+   "loss": 19.565555460909838
+  },
+  {
+   "mu": 0.35,
+   "b": 200.0,
+   "angle_err_mean": 14.852,
+   "angle_err_max": 54.317,
+   "spin_err_mean": 143.4,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.009,
+   "e_ratio_mean": 1.001,
+   "loss": 18.35330768224611
+  },
+  {
+   "mu": 0.35,
+   "b": 300.0,
+   "angle_err_mean": 13.217,
+   "angle_err_max": 48.761,
+   "spin_err_mean": 127.4,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.42,
+   "e_ratio_mean": 0.999,
+   "loss": 16.34261363321469
+  },
+  {
+   "mu": 0.35,
+   "b": 400.0,
+   "angle_err_mean": 11.889,
+   "angle_err_max": 43.684,
+   "spin_err_mean": 115.0,
+   "spin_pass": 0.259,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 2.27,
+   "e_ratio_mean": 0.999,
+   "loss": 14.711087882798951
+  },
+  {
+   "mu": 0.35,
+   "b": 500.0,
+   "angle_err_mean": 11.062,
+   "angle_err_max": 39.178,
+   "spin_err_mean": 106.1,
+   "spin_pass": 0.296,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 2.123,
+   "e_ratio_mean": 0.99,
+   "loss": 13.65056257767753
+  },
+  {
+   "mu": 0.35,
+   "b": 700.0,
+   "angle_err_mean": 9.521,
+   "angle_err_max": 31.912,
+   "spin_err_mean": 92.5,
+   "spin_pass": 0.333,
+   "angle_pass_1deg": 0.074,
+   "phase_sd_max": 2.558,
+   "e_ratio_mean": 0.995,
+   "loss": 11.757673615583382
+  },
+  {
+   "mu": 0.35,
+   "b": 1000.0,
+   "angle_err_mean": 8.319,
+   "angle_err_max": 27.642,
+   "spin_err_mean": 80.4,
+   "spin_pass": 0.37,
+   "angle_pass_1deg": 0.074,
+   "phase_sd_max": 7.607,
+   "e_ratio_mean": 0.991,
+   "loss": 10.238249488538438
+  },
+  {
+   "mu": 0.45,
+   "b": 0.0,
+   "angle_err_mean": 13.97,
+   "angle_err_max": 47.782,
+   "spin_err_mean": 132.0,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.993,
+   "e_ratio_mean": 1.004,
+   "loss": 17.09288325208368
+  },
+  {
+   "mu": 0.45,
+   "b": 50.0,
+   "angle_err_mean": 18.082,
+   "angle_err_max": 62.994,
+   "spin_err_mean": 175.9,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.684,
+   "e_ratio_mean": 1.0,
+   "loss": 22.30400070802464
+  },
+  {
+   "mu": 0.45,
+   "b": 100.0,
+   "angle_err_mean": 16.898,
+   "angle_err_max": 60.1,
+   "spin_err_mean": 163.6,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.727,
+   "e_ratio_mean": 1.002,
+   "loss": 20.85230204246095
+  },
+  {
+   "mu": 0.45,
+   "b": 150.0,
+   "angle_err_mean": 15.738,
+   "angle_err_max": 57.109,
+   "spin_err_mean": 152.2,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.769,
+   "e_ratio_mean": 1.003,
+   "loss": 19.441243496190424
+  },
+  {
+   "mu": 0.45,
+   "b": 200.0,
+   "angle_err_mean": 14.68,
+   "angle_err_max": 54.062,
+   "spin_err_mean": 141.7,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.132,
+   "e_ratio_mean": 1.001,
+   "loss": 18.15022789064695
+  },
+  {
+   "mu": 0.45,
+   "b": 300.0,
+   "angle_err_mean": 12.696,
+   "angle_err_max": 48.221,
+   "spin_err_mean": 123.5,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.322,
+   "e_ratio_mean": 1.0,
+   "loss": 15.75317420157611
+  },
+  {
+   "mu": 0.45,
+   "b": 400.0,
+   "angle_err_mean": 11.175,
+   "angle_err_max": 42.782,
+   "spin_err_mean": 109.1,
+   "spin_pass": 0.259,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.884,
+   "e_ratio_mean": 0.996,
+   "loss": 13.889786958254582
+  },
+  {
+   "mu": 0.45,
+   "b": 500.0,
+   "angle_err_mean": 10.073,
+   "angle_err_max": 37.778,
+   "spin_err_mean": 97.4,
+   "spin_pass": 0.296,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.853,
+   "e_ratio_mean": 0.989,
+   "loss": 12.500193048743922
+  },
+  {
+   "mu": 0.45,
+   "b": 700.0,
+   "angle_err_mean": 8.278,
+   "angle_err_max": 31.187,
+   "spin_err_mean": 80.6,
+   "spin_pass": 0.37,
+   "angle_pass_1deg": 0.148,
+   "phase_sd_max": 2.808,
+   "e_ratio_mean": 0.983,
+   "loss": 10.27540972267851
+  },
+  {
+   "mu": 0.45,
+   "b": 1000.0,
+   "angle_err_mean": 7.1,
+   "angle_err_max": 23.912,
+   "spin_err_mean": 65.4,
+   "spin_pass": 0.444,
+   "angle_pass_1deg": 0.111,
+   "phase_sd_max": 9.315,
+   "e_ratio_mean": 0.959,
+   "loss": 8.689182018281372
+  },
+  {
+   "mu": 0.6,
+   "b": 0.0,
+   "angle_err_mean": 13.856,
+   "angle_err_max": 47.362,
+   "spin_err_mean": 130.8,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.968,
+   "e_ratio_mean": 1.005,
+   "loss": 16.948981509183817
+  },
+  {
+   "mu": 0.6,
+   "b": 50.0,
+   "angle_err_mean": 18.065,
+   "angle_err_max": 62.945,
+   "spin_err_mean": 175.9,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.682,
+   "e_ratio_mean": 1.0,
+   "loss": 22.285998474797438
+  },
+  {
+   "mu": 0.6,
+   "b": 100.0,
+   "angle_err_mean": 16.86,
+   "angle_err_max": 59.981,
+   "spin_err_mean": 163.3,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.72,
+   "e_ratio_mean": 1.002,
+   "loss": 20.807706096423047
+  },
+  {
+   "mu": 0.6,
+   "b": 150.0,
+   "angle_err_mean": 15.655,
+   "angle_err_max": 56.919,
+   "spin_err_mean": 151.4,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.756,
+   "e_ratio_mean": 1.003,
+   "loss": 19.345053157134373
+  },
+  {
+   "mu": 0.6,
+   "b": 200.0,
+   "angle_err_mean": 14.467,
+   "angle_err_max": 53.846,
+   "spin_err_mean": 140.3,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.79,
+   "e_ratio_mean": 1.004,
+   "loss": 17.91192396301559
+  },
+  {
+   "mu": 0.6,
+   "b": 300.0,
+   "angle_err_mean": 12.312,
+   "angle_err_max": 47.818,
+   "spin_err_mean": 120.3,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.601,
+   "e_ratio_mean": 1.0,
+   "loss": 15.312634231569724
+  },
+  {
+   "mu": 0.6,
+   "b": 400.0,
+   "angle_err_mean": 10.505,
+   "angle_err_max": 42.063,
+   "spin_err_mean": 103.6,
+   "spin_pass": 0.259,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.956,
+   "e_ratio_mean": 0.992,
+   "loss": 13.123816038126575
+  },
+  {
+   "mu": 0.6,
+   "b": 500.0,
+   "angle_err_mean": 8.956,
+   "angle_err_max": 36.732,
+   "spin_err_mean": 89.7,
+   "spin_pass": 0.37,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 3.623,
+   "e_ratio_mean": 0.996,
+   "loss": 11.245750249087461
+  },
+  {
+   "mu": 0.6,
+   "b": 700.0,
+   "angle_err_mean": 6.689,
+   "angle_err_max": 30.614,
+   "spin_err_mean": 68.0,
+   "spin_pass": 0.444,
+   "angle_pass_1deg": 0.148,
+   "phase_sd_max": 7.671,
+   "e_ratio_mean": 0.978,
+   "loss": 8.451456015848697
+  },
+  {
+   "mu": 0.6,
+   "b": 1000.0,
+   "angle_err_mean": 4.992,
+   "angle_err_max": 22.979,
+   "spin_err_mean": 48.2,
+   "spin_pass": 0.556,
+   "angle_pass_1deg": 0.148,
+   "phase_sd_max": 12.517,
+   "e_ratio_mean": 0.954,
+   "loss": 6.238281611966057
+  },
+  {
+   "mu": 0.8,
+   "b": 0.0,
+   "angle_err_mean": 13.778,
+   "angle_err_max": 46.998,
+   "spin_err_mean": 130.0,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.95,
+   "e_ratio_mean": 1.005,
+   "loss": 16.851931166907754
+  },
+  {
+   "mu": 0.8,
+   "b": 50.0,
+   "angle_err_mean": 18.049,
+   "angle_err_max": 62.915,
+   "spin_err_mean": 175.9,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.68,
+   "e_ratio_mean": 1.0,
+   "loss": 22.268985093914306
+  },
+  {
+   "mu": 0.8,
+   "b": 100.0,
+   "angle_err_mean": 16.822,
+   "angle_err_max": 59.864,
+   "spin_err_mean": 163.1,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.717,
+   "e_ratio_mean": 1.002,
+   "loss": 20.765385467999877
+  },
+  {
+   "mu": 0.8,
+   "b": 150.0,
+   "angle_err_mean": 15.597,
+   "angle_err_max": 56.751,
+   "spin_err_mean": 150.9,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.801,
+   "e_ratio_mean": 1.003,
+   "loss": 19.27634821459625
+  },
+  {
+   "mu": 0.8,
+   "b": 200.0,
+   "angle_err_mean": 14.363,
+   "angle_err_max": 53.634,
+   "spin_err_mean": 139.4,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.991,
+   "e_ratio_mean": 1.004,
+   "loss": 17.791559008277027
+  },
+  {
+   "mu": 0.8,
+   "b": 300.0,
+   "angle_err_mean": 12.147,
+   "angle_err_max": 47.47,
+   "spin_err_mean": 119.3,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 1.782,
+   "e_ratio_mean": 1.001,
+   "loss": 15.125417717394875
+  },
+  {
+   "mu": 0.8,
+   "b": 400.0,
+   "angle_err_mean": 10.246,
+   "angle_err_max": 41.6,
+   "spin_err_mean": 102.5,
+   "spin_pass": 0.259,
+   "angle_pass_1deg": 0.111,
+   "phase_sd_max": 3.222,
+   "e_ratio_mean": 0.998,
+   "loss": 12.835096704939462
+  },
+  {
+   "mu": 0.8,
+   "b": 500.0,
+   "angle_err_mean": 9.235,
+   "angle_err_max": 36.389,
+   "spin_err_mean": 90.6,
+   "spin_pass": 0.37,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 3.316,
+   "e_ratio_mean": 0.991,
+   "loss": 11.52114773609395
+  },
+  {
+   "mu": 0.8,
+   "b": 700.0,
+   "angle_err_mean": 7.012,
+   "angle_err_max": 30.21,
+   "spin_err_mean": 70.6,
+   "spin_pass": 0.444,
+   "angle_pass_1deg": 0.148,
+   "phase_sd_max": 4.727,
+   "e_ratio_mean": 0.977,
+   "loss": 8.788871031001737
+  },
+  {
+   "mu": 0.8,
+   "b": 1000.0,
+   "angle_err_mean": 6.003,
+   "angle_err_max": 22.376,
+   "spin_err_mean": 54.4,
+   "spin_pass": 0.519,
+   "angle_pass_1deg": 0.074,
+   "phase_sd_max": 13.347,
+   "e_ratio_mean": 0.954,
+   "loss": 7.320360434619834
+  },
+  {
+   "mu": 1.0,
+   "b": 0.0,
+   "angle_err_mean": 13.736,
+   "angle_err_max": 46.808,
+   "spin_err_mean": 129.6,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.074,
+   "e_ratio_mean": 1.005,
+   "loss": 16.79814550163011
+  },
+  {
+   "mu": 1.0,
+   "b": 50.0,
+   "angle_err_mean": 18.04,
+   "angle_err_max": 62.901,
+   "spin_err_mean": 175.9,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.677,
+   "e_ratio_mean": 1.0,
+   "loss": 22.25944106590848
+  },
+  {
+   "mu": 1.0,
+   "b": 100.0,
+   "angle_err_mean": 16.804,
+   "angle_err_max": 59.799,
+   "spin_err_mean": 163.0,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.719,
+   "e_ratio_mean": 1.002,
+   "loss": 20.744654011858202
+  },
+  {
+   "mu": 1.0,
+   "b": 150.0,
+   "angle_err_mean": 15.56,
+   "angle_err_max": 56.655,
+   "spin_err_mean": 150.7,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.891,
+   "e_ratio_mean": 1.003,
+   "loss": 19.23436001665545
+  },
+  {
+   "mu": 1.0,
+   "b": 200.0,
+   "angle_err_mean": 14.307,
+   "angle_err_max": 53.507,
+   "spin_err_mean": 139.0,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.131,
+   "e_ratio_mean": 1.004,
+   "loss": 17.72738071926223
+  },
+  {
+   "mu": 1.0,
+   "b": 300.0,
+   "angle_err_mean": 12.064,
+   "angle_err_max": 47.285,
+   "spin_err_mean": 118.6,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 1.517,
+   "e_ratio_mean": 1.004,
+   "loss": 15.028775719863278
+  },
+  {
+   "mu": 1.0,
+   "b": 400.0,
+   "angle_err_mean": 10.377,
+   "angle_err_max": 41.292,
+   "spin_err_mean": 102.4,
+   "spin_pass": 0.296,
+   "angle_pass_1deg": 0.074,
+   "phase_sd_max": 2.547,
+   "e_ratio_mean": 0.998,
+   "loss": 12.959367869319927
+  },
+  {
+   "mu": 1.0,
+   "b": 500.0,
+   "angle_err_mean": 9.742,
+   "angle_err_max": 36.203,
+   "spin_err_mean": 91.4,
+   "spin_pass": 0.407,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 3.676,
+   "e_ratio_mean": 0.995,
+   "loss": 12.02742979773187
+  },
+  {
+   "mu": 1.0,
+   "b": 700.0,
+   "angle_err_mean": 8.266,
+   "angle_err_max": 34.021,
+   "spin_err_mean": 74.5,
+   "spin_pass": 0.407,
+   "angle_pass_1deg": 0.111,
+   "phase_sd_max": 3.6,
+   "e_ratio_mean": 0.973,
+   "loss": 10.091151243248175
+  },
+  {
+   "mu": 1.0,
+   "b": 1000.0,
+   "angle_err_mean": 7.917,
+   "angle_err_max": 38.019,
+   "spin_err_mean": 61.4,
+   "spin_pass": 0.444,
+   "angle_pass_1deg": 0.111,
+   "phase_sd_max": 9.615,
+   "e_ratio_mean": 0.955,
+   "loss": 9.33367633078531
+  },
+  {
+   "mu": 1.3,
+   "b": 0.0,
+   "angle_err_mean": 13.699,
+   "angle_err_max": 46.643,
+   "spin_err_mean": 129.3,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.166,
+   "e_ratio_mean": 1.004,
+   "loss": 16.75326801671314
+  },
+  {
+   "mu": 1.3,
+   "b": 50.0,
+   "angle_err_mean": 18.033,
+   "angle_err_max": 62.866,
+   "spin_err_mean": 175.9,
+   "spin_pass": 0.074,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.673,
+   "e_ratio_mean": 1.0,
+   "loss": 22.252018672511625
+  },
+  {
+   "mu": 1.3,
+   "b": 100.0,
+   "angle_err_mean": 16.789,
+   "angle_err_max": 59.743,
+   "spin_err_mean": 162.9,
+   "spin_pass": 0.111,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.725,
+   "e_ratio_mean": 1.001,
+   "loss": 20.72799413256972
+  },
+  {
+   "mu": 1.3,
+   "b": 150.0,
+   "angle_err_mean": 15.528,
+   "angle_err_max": 56.581,
+   "spin_err_mean": 150.5,
+   "spin_pass": 0.148,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 0.911,
+   "e_ratio_mean": 1.003,
+   "loss": 19.198528745333544
+  },
+  {
+   "mu": 1.3,
+   "b": 200.0,
+   "angle_err_mean": 14.259,
+   "angle_err_max": 53.406,
+   "spin_err_mean": 138.7,
+   "spin_pass": 0.185,
+   "angle_pass_1deg": 0.0,
+   "phase_sd_max": 1.243,
+   "e_ratio_mean": 1.003,
+   "loss": 17.672308507133412
+  },
+  {
+   "mu": 1.3,
+   "b": 300.0,
+   "angle_err_mean": 12.017,
+   "angle_err_max": 47.124,
+   "spin_err_mean": 118.2,
+   "spin_pass": 0.222,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 1.722,
+   "e_ratio_mean": 1.004,
+   "loss": 14.971092325130424
+  },
+  {
+   "mu": 1.3,
+   "b": 400.0,
+   "angle_err_mean": 10.658,
+   "angle_err_max": 41.074,
+   "spin_err_mean": 102.6,
+   "spin_pass": 0.296,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 2.563,
+   "e_ratio_mean": 1.002,
+   "loss": 13.237046118610294
+  },
+  {
+   "mu": 1.3,
+   "b": 500.0,
+   "angle_err_mean": 10.027,
+   "angle_err_max": 36.054,
+   "spin_err_mean": 91.5,
+   "spin_pass": 0.407,
+   "angle_pass_1deg": 0.037,
+   "phase_sd_max": 3.921,
+   "e_ratio_mean": 0.996,
+   "loss": 12.306535976543167
+  },
+  {
+   "mu": 1.3,
+   "b": 700.0,
+   "angle_err_mean": 9.917,
+   "angle_err_max": 44.716,
+   "spin_err_mean": 77.7,
+   "spin_pass": 0.333,
+   "angle_pass_1deg": 0.074,
+   "phase_sd_max": 10.981,
+   "e_ratio_mean": 0.983,
+   "loss": 11.782541302267067
+  },
+  {
+   "mu": 1.3,
+   "b": 1000.0,
+   "angle_err_mean": 10.794,
+   "angle_err_max": 67.944,
+   "spin_err_mean": 68.6,
+   "spin_pass": 0.407,
+   "angle_pass_1deg": 0.148,
+   "phase_sd_max": 16.239,
+   "e_ratio_mean": 0.96,
+   "loss": 12.305822382197332
+  }
+ ],
+ "best_train": {
+  "mu": 0.6,
+  "b": 1000.0,
+  "angle_err_mean": 4.992,
+  "angle_err_max": 22.979,
+  "spin_err_mean": 48.2,
+  "spin_pass": 0.556,
+  "angle_pass_1deg": 0.148,
+  "phase_sd_max": 12.517,
+  "e_ratio_mean": 0.954,
+  "loss": 6.238281611966057
+ },
+ "held_out_best": {
+  "mu": 0.6,
+  "b": 1000.0,
+  "angle_err_mean": 5.496,
+  "angle_err_max": 24.282,
+  "spin_err_mean": 61.3,
+  "spin_pass": 0.583,
+  "angle_pass_1deg": 0.208,
+  "phase_sd_max": 11.765,
+  "e_ratio_mean": 0.982,
+  "loss": 6.917174280448079,
+  "rows": [
+   [
+    46.4,
+    43.71,
+    -746.86,
+    -752.55
+   ],
+   [
+    40.12,
+    43.71,
+    -157.67,
+    -152.55
+   ],
+   [
+    20.43,
+    19.12,
+    255.38,
+    228.76
+   ],
+   [
+    15.04,
+    15.84,
+    755.29,
+    752.55
+   ],
+   [
+    99.64,
+    98.94,
+    -656.26,
+    -657.73
+   ],
+   [
+    74.65,
+    98.94,
+    -138.01,
+    -57.73
+   ],
+   [
+    35.07,
+    31.95,
+    240.04,
+    204.85
+   ],
+   [
+    21.43,
+    22.87,
+    669.07,
+    657.73
+   ],
+   [
+    36.02,
+    41.2,
+    -631.14,
+    -612.98
+   ],
+   [
+    34.49,
+    41.2,
+    -66.45,
+    -12.98
+   ],
+   [
+    23.63,
+    23.94,
+    324.72,
+    337.51
+   ],
+   [
+    16.53,
+    15.14,
+    708.5,
+    612.98
+   ],
+   [
+    88.92,
+    96.3,
+    -490.91,
+    -437.49
+   ],
+   [
+    59.77,
+    77.86,
+    -84.29,
+    49.71
+   ],
+   [
+    39.22,
+    38.57,
+    294.87,
+    289.71
+   ],
+   [
+    27.81,
+    23.57,
+    676.36,
+    529.71
+   ],
+   [
+    36.92,
+    38.66,
+    -496.78,
+    -481.27
+   ],
+   [
+    31.62,
+    38.66,
+    1.58,
+    118.73
+   ],
+   [
+    24.19,
+    25.38,
+    393.48,
+    446.27
+   ],
+   [
+    18.89,
+    17.14,
+    773.12,
+    686.27
+   ],
+   [
+    72.21,
+    92.99,
+    -432.46,
+    -239.29
+   ],
+   [
+    53.32,
+    66.53,
+    -37.38,
+    134.56
+   ],
+   [
+    39.32,
+    39.6,
+    348.46,
+    374.56
+   ],
+   [
+    30.79,
+    26.76,
+    733.96,
+    614.56
+   ]
+  ]
+ },
+ "held_out_default_friction": {
+  "mu": 0.6,
+  "b": 0.0,
+  "angle_err_mean": 13.97,
+  "angle_err_max": 49.596,
+  "spin_err_mean": 155.1,
+  "spin_pass": 0.208,
+  "angle_pass_1deg": 0.083,
+  "phase_sd_max": 0.85,
+  "e_ratio_mean": 1.015,
+  "loss": 17.284420545492527,
+  "rows": [
+   [
+    31.01,
+    43.71,
+    -827.19,
+    -752.55
+   ],
+   [
+    26.53,
+    43.71,
+    -266.65,
+    -152.55
+   ],
+   [
+    22.96,
+    19.12,
+    291.33,
+    228.76
+   ],
+   [
+    20.44,
+    15.84,
+    850.74,
+    752.55
+   ],
+   [
+    61.64,
+    98.94,
+    -791.44,
+    -657.73
+   ],
+   [
+    49.34,
+    98.94,
+    -252.52,
+    -57.73
+   ],
+   [
+    39.99,
+    31.95,
+    282.3,
+    204.85
+   ],
+   [
+    33.39,
+    22.87,
+    820.05,
+    657.73
+   ],
+   [
+    30.55,
+    41.2,
+    -748.42,
+    -612.98
+   ],
+   [
+    26.39,
+    41.2,
+    -219.15,
+    -12.98
+   ],
+   [
+    22.93,
+    23.94,
+    307.4,
+    337.51
+   ],
+   [
+    20.52,
+    15.14,
+    834.21,
+    612.98
+   ],
+   [
+    60.64,
+    96.3,
+    -676.85,
+    -437.49
+   ],
+   [
+    48.66,
+    77.86,
+    -188.07,
+    49.71
+   ],
+   [
+    39.33,
+    38.57,
+    296.6,
+    289.71
+   ],
+   [
+    32.91,
+    23.57,
+    782.71,
+    529.71
+   ],
+   [
+    30.34,
+    38.66,
+    -656.77,
+    -481.27
+   ],
+   [
+    26.18,
+    38.66,
+    -155.28,
+    118.73
+   ],
+   [
+    22.7,
+    25.38,
+    342.6,
+    446.27
+   ],
+   [
+    20.23,
+    17.14,
+    840.15,
+    686.27
+   ],
+   [
+    59.97,
+    92.99,
+    -556.29,
+    -239.29
+   ],
+   [
+    47.95,
+    66.53,
+    -110.62,
+    134.56
+   ],
+   [
+    38.61,
+    39.6,
+    334.38,
+    374.56
+   ],
+   [
+    32.28,
+    26.76,
+    779.46,
+    614.56
+   ]
+  ]
+ },
+ "wall_s": 7.1,
+ "gate_G3": {
+  "angle_within_1deg_all": false,
+  "spin_within_band_all": false
+ }
+}

@@ -1,0 +1,4561 @@
+{
+ "task": "P6",
+ "tier": "T3",
+ "phase": "P6",
+ "level": 1,
+ "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+ "rule": "hold-out seeds 900000..900999 (this file: the first 50); training seeds 1000..899999; dev seeds 0..999 never trained on. params = learning.data.randomize.sample(task, seed, level); apply with server_spec() + apply().",
+ "generator": "learning/data/randomize.py",
+ "episodes": [
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900000,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00063,
+     0.00336
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.0265,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 1.303,
+    "lab_xyz": [
+     0.16937,
+     3.95336,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.0702,
+    "cct_k": 6359.9,
+    "fill_scale": 1.1336
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900001,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00437,
+     0.0056
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02513,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -7.201,
+    "lab_xyz": [
+     0.16563,
+     3.9556,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9193,
+    "cct_k": 4443.3,
+    "fill_scale": 1.3901
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900002,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -2e-05,
+     0.00831
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02589,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 8.475,
+    "lab_xyz": [
+     0.16998,
+     3.95831,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7778,
+    "cct_k": 5813.8,
+    "fill_scale": 1.3823
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900003,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00069,
+     -0.0074
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02669,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 6.152,
+    "lab_xyz": [
+     0.16931,
+     3.9426,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7158,
+    "cct_k": 4571.2,
+    "fill_scale": 1.2012
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900004,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00877,
+     -0.00448
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02561,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 1.106,
+    "lab_xyz": [
+     0.16123,
+     3.94552,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8778,
+    "cct_k": 4493.0,
+    "fill_scale": 1.2134
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900005,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00383,
+     9e-05
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02634,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -5.715,
+    "lab_xyz": [
+     0.16617,
+     3.95009,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.855,
+    "cct_k": 4227.9,
+    "fill_scale": 1.4185
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900006,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00208,
+     -0.00317
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02456,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -7.392,
+    "lab_xyz": [
+     0.17208,
+     3.94683,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2502,
+    "cct_k": 6256.5,
+    "fill_scale": 0.8966
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900007,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00252,
+     0.00898
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02521,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 9.796,
+    "lab_xyz": [
+     0.17252,
+     3.95898,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.0255,
+    "cct_k": 5078.3,
+    "fill_scale": 0.9727
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900008,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00492,
+     0.00569
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02522,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -9.008,
+    "lab_xyz": [
+     0.17492,
+     3.95569,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1556,
+    "cct_k": 4165.5,
+    "fill_scale": 1.0206
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900009,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00292,
+     -0.00304
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02541,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 1.608,
+    "lab_xyz": [
+     0.17292,
+     3.94696,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.847,
+    "cct_k": 6308.7,
+    "fill_scale": 1.2049
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900010,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00293,
+     -0.00425
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02596,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 2.213,
+    "lab_xyz": [
+     0.17293,
+     3.94575,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8871,
+    "cct_k": 6417.0,
+    "fill_scale": 0.7035
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900011,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00568,
+     0.00054
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02735,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -0.764,
+    "lab_xyz": [
+     0.17568,
+     3.95054,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3137,
+    "cct_k": 4269.2,
+    "fill_scale": 1.4165
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900012,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00185,
+     -0.00166
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.0272,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -2.66,
+    "lab_xyz": [
+     0.17185,
+     3.94834,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2767,
+    "cct_k": 5014.7,
+    "fill_scale": 1.0844
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900013,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00466,
+     0.00351
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02531,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 5.429,
+    "lab_xyz": [
+     0.16534,
+     3.95351,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9155,
+    "cct_k": 5757.6,
+    "fill_scale": 0.6724
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900014,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00819,
+     -0.00032
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02539,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 1.302,
+    "lab_xyz": [
+     0.16181,
+     3.94968,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1116,
+    "cct_k": 4149.7,
+    "fill_scale": 1.011
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900015,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00682,
+     -0.00972
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02706,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 4.214,
+    "lab_xyz": [
+     0.16318,
+     3.94028,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1838,
+    "cct_k": 4329.8,
+    "fill_scale": 0.7679
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900016,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00452,
+     -0.00191
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02583,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -4.41,
+    "lab_xyz": [
+     0.17452,
+     3.94809,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6857,
+    "cct_k": 6397.7,
+    "fill_scale": 1.2452
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900017,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00436,
+     -0.00414
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02558,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -3.094,
+    "lab_xyz": [
+     0.16564,
+     3.94586,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.681,
+    "cct_k": 4685.8,
+    "fill_scale": 1.2687
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900018,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00207,
+     0.00427
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02543,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -4.343,
+    "lab_xyz": [
+     0.16793,
+     3.95427,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3555,
+    "cct_k": 6399.0,
+    "fill_scale": 0.6779
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900019,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00997,
+     -0.00155
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02705,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 0.387,
+    "lab_xyz": [
+     0.17997,
+     3.94845,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8931,
+    "cct_k": 4726.5,
+    "fill_scale": 1.3546
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900020,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.0019,
+     -0.00987
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02583,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 6.937,
+    "lab_xyz": [
+     0.1681,
+     3.94013,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2192,
+    "cct_k": 5006.8,
+    "fill_scale": 0.9054
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900021,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00042,
+     -0.00549
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02507,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -8.906,
+    "lab_xyz": [
+     0.17042,
+     3.94451,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9368,
+    "cct_k": 6304.6,
+    "fill_scale": 1.3019
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900022,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00223,
+     -0.00751
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02483,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -9.729,
+    "lab_xyz": [
+     0.16777,
+     3.94249,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9842,
+    "cct_k": 6097.9,
+    "fill_scale": 0.5531
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900023,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00785,
+     0.00279
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02676,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -4.961,
+    "lab_xyz": [
+     0.16215,
+     3.95279,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7128,
+    "cct_k": 4040.0,
+    "fill_scale": 0.6056
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900024,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00419,
+     -0.00693
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02469,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -6.633,
+    "lab_xyz": [
+     0.16581,
+     3.94307,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3131,
+    "cct_k": 6159.0,
+    "fill_scale": 1.0344
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900025,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00553,
+     0.0017
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02477,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -5.102,
+    "lab_xyz": [
+     0.16447,
+     3.9517,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1707,
+    "cct_k": 5976.2,
+    "fill_scale": 0.6687
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900026,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00356,
+     -0.00465
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02468,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 0.361,
+    "lab_xyz": [
+     0.17356,
+     3.94535,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1251,
+    "cct_k": 4974.4,
+    "fill_scale": 1.0354
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900027,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00047,
+     -0.00237
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02719,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -7.871,
+    "lab_xyz": [
+     0.16953,
+     3.94763,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7817,
+    "cct_k": 5385.0,
+    "fill_scale": 1.1133
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900028,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00051,
+     -0.00608
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02637,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 2.551,
+    "lab_xyz": [
+     0.17051,
+     3.94392,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2589,
+    "cct_k": 5069.9,
+    "fill_scale": 1.2482
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900029,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00469,
+     -0.00724
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02633,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 5.034,
+    "lab_xyz": [
+     0.16531,
+     3.94276,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2267,
+    "cct_k": 4931.5,
+    "fill_scale": 0.8845
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900030,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00017,
+     -0.00699
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02528,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -1.171,
+    "lab_xyz": [
+     0.16983,
+     3.94301,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2402,
+    "cct_k": 4138.1,
+    "fill_scale": 0.5299
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900031,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00358,
+     -0.00219
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02475,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -3.829,
+    "lab_xyz": [
+     0.17358,
+     3.94781,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9837,
+    "cct_k": 5662.9,
+    "fill_scale": 0.5721
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900032,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00801,
+     0.00646
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02715,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 1.04,
+    "lab_xyz": [
+     0.17801,
+     3.95646,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6686,
+    "cct_k": 4851.1,
+    "fill_scale": 1.0433
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900033,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00988,
+     -0.00127
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.0245,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 7.843,
+    "lab_xyz": [
+     0.16012,
+     3.94873,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8582,
+    "cct_k": 4566.1,
+    "fill_scale": 1.2247
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900034,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00847,
+     -0.00562
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02728,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -3.298,
+    "lab_xyz": [
+     0.16153,
+     3.94438,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3235,
+    "cct_k": 4228.7,
+    "fill_scale": 0.6922
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900035,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00889,
+     0.00699
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02729,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -4.972,
+    "lab_xyz": [
+     0.16111,
+     3.95699,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8829,
+    "cct_k": 4000.7,
+    "fill_scale": 0.5997
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900036,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00175,
+     -0.00082
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02547,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -0.959,
+    "lab_xyz": [
+     0.17175,
+     3.94918,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7612,
+    "cct_k": 6055.8,
+    "fill_scale": 0.7655
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900037,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00893,
+     -0.00362
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02524,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -6.505,
+    "lab_xyz": [
+     0.16107,
+     3.94638,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2114,
+    "cct_k": 5586.5,
+    "fill_scale": 0.5395
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900038,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00346,
+     0.00429
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02695,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -8.114,
+    "lab_xyz": [
+     0.17346,
+     3.95429,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8988,
+    "cct_k": 5489.5,
+    "fill_scale": 0.9282
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900039,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00817,
+     -0.00391
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02573,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -8.04,
+    "lab_xyz": [
+     0.16183,
+     3.94609,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8259,
+    "cct_k": 5761.7,
+    "fill_scale": 0.5576
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900040,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     6e-05,
+     0.00828
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02465,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 6.828,
+    "lab_xyz": [
+     0.17006,
+     3.95828,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.786,
+    "cct_k": 5852.2,
+    "fill_scale": 0.9715
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900041,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00973,
+     -0.00322
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02743,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -9.342,
+    "lab_xyz": [
+     0.16027,
+     3.94678,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8062,
+    "cct_k": 4739.8,
+    "fill_scale": 0.5873
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900042,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00921,
+     0.00509
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02533,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -8.641,
+    "lab_xyz": [
+     0.17921,
+     3.95509,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6092,
+    "cct_k": 6237.9,
+    "fill_scale": 0.6274
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900043,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00403,
+     -0.00495
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02655,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -7.656,
+    "lab_xyz": [
+     0.17403,
+     3.94505,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.726,
+    "cct_k": 4059.1,
+    "fill_scale": 1.496
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900044,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00068,
+     -0.00792
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02665,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -3.236,
+    "lab_xyz": [
+     0.17068,
+     3.94208,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6355,
+    "cct_k": 6094.8,
+    "fill_scale": 1.0154
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900045,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     3e-05,
+     -0.00976
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.0248,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 9.506,
+    "lab_xyz": [
+     0.17003,
+     3.94024,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9996,
+    "cct_k": 4044.5,
+    "fill_scale": 0.7956
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900046,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.00868,
+     -0.00625
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02647,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -8.492,
+    "lab_xyz": [
+     0.17868,
+     3.94375,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2945,
+    "cct_k": 4374.6,
+    "fill_scale": 0.562
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900047,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     0.0006,
+     0.00419
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02532,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": -0.456,
+    "lab_xyz": [
+     0.1706,
+     3.95419,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.999,
+    "cct_k": 4277.7,
+    "fill_scale": 0.8886
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900048,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00357,
+     0.00656
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02463,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 1.093,
+    "lab_xyz": [
+     0.16643,
+     3.95656,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8985,
+    "cct_k": 5785.5,
+    "fill_scale": 1.0087
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P6",
+   "tier": "T3",
+   "phase": "P6",
+   "seed": 900049,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the thermocouple probe, touch it to the white ball in the dish, then put the probe back",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     0.348,
+     3.46
+    ],
+    "yaw_deg": 90.0
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00294,
+     -0.00017
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02645,
+    "static_mu": null,
+    "dynamic_mu": null,
+    "size": "d25",
+    "exit_age_offset_s": 2.996,
+    "lab_xyz": [
+     0.16706,
+     3.94983,
+     1.1245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8377,
+    "cct_k": 6300.6,
+    "fill_scale": 1.0722
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_thermal_tc.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  }
+ ]
+}

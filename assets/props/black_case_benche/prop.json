@@ -1,0 +1,25 @@
+{
+ "id": "black_case_benche",
+ "usd": "assets/props/black_case_benche/black_case_benche.usda",
+ "parts": 5,
+ "triangles": 1312,
+ "bounds_local": [
+  -0.13,
+  -0.11,
+  0.0,
+  0.157,
+  0.11,
+  0.13
+ ],
+ "inventory_size": [
+  0.32,
+  0.23,
+  0.14
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

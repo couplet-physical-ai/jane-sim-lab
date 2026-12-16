@@ -1,0 +1,25 @@
+{
+ "id": "cast_ceramic_piece_on_test_rig",
+ "usd": "assets/props/cast_ceramic_piece_on_test_rig/cast_ceramic_piece_on_test_rig.usda",
+ "parts": 1,
+ "triangles": 704,
+ "bounds_local": [
+  -0.082,
+  -0.078,
+  0.0,
+  0.098,
+  0.078,
+  0.105
+ ],
+ "inventory_size": [
+  0.2,
+  0.165,
+  0.105
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

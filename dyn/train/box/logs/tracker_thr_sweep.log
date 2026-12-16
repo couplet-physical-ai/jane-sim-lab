@@ -1,0 +1,6 @@
+{"thr": 0.5, "detect_rate": 0.9894, "false_pos_rate": 0.1833, "px_err_median": 0.266, "px_err_p90": 0.67}
+{"thr": 0.6, "detect_rate": 0.9861, "false_pos_rate": 0.1629, "px_err_median": 0.266, "px_err_p90": 0.666}
+{"thr": 0.7, "detect_rate": 0.9828, "false_pos_rate": 0.1242, "px_err_median": 0.265, "px_err_p90": 0.663}
+{"thr": 0.8, "detect_rate": 0.9722, "false_pos_rate": 0.0876, "px_err_median": 0.263, "px_err_p90": 0.638}
+{"thr": 0.9, "detect_rate": 0.9112, "false_pos_rate": 0.0204, "px_err_median": 0.254, "px_err_p90": 0.56}
+{"thr": 0.95, "detect_rate": 0.4592, "false_pos_rate": 0.0, "px_err_median": 0.218, "px_err_p90": 0.42}

@@ -1,0 +1,692 @@
+{
+"cabinet_tall_2": {
+"x": -1.875,
+"y": 4.106,
+"z": 0.0,
+"yaw_deg": -90.0
+},
+"cylindrical_vessel_nw_corner": {
+"x": -2.865,
+"y": 3.72,
+"z": 0.0,
+"yaw_deg": 0.0
+},
+"chiller_cw5200": {
+"x": -0.998,
+"y": 3.992,
+"z": 0.0,
+"yaw_deg": -90.0
+},
+"bench_mobile_1": {
+"x": 0.129,
+"y": 4.025,
+"z": 0.0,
+"yaw_deg": -90.0
+},
+"bench_mobile_2": {
+"x": 2.025,
+"y": 4.035,
+"z": 0.0,
+"yaw_deg": -90.0
+},
+"furnace_tube_carbolite": {
+"x": -0.494,
+"y": 4.125,
+"z": 0.858,
+"yaw_deg": 180.0
+},
+"thermal_analyzer_gray": {
+"x": 0.268,
+"y": 3.975,
+"z": 0.858,
+"yaw_deg": -90.0
+},
+"moisture_analyzer_white": {
+"x": 0.73,
+"y": 4.0,
+"z": 0.858,
+"yaw_deg": -90.0
+},
+"handheld_thermometer_meter": {
+"x": 0.185,
+"y": 3.7245,
+"z": 0.859,
+"yaw_deg": -90.0
+},
+"bucket_home_depot_orange": {
+"x": 2.759,
+"y": 3.91,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"bench_scale_ne": {
+"x": 2.645,
+"y": 4.255,
+"z": 0.85,
+"yaw_deg": -90.0
+},
+"stainless_castings_group": {
+"x": 2.02,
+"y": 3.78,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"tool_case_yellow_black": {
+"x": 1.312,
+"y": 4.32,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"cardboard_box_small_benche": {
+"x": 1.687,
+"y": 4.286,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"black_case_benche": {
+"x": 2.461,
+"y": 3.973,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"task_lamp_articulated_benchw": {
+"x": 0.05,
+"y": 4.415,
+"z": 0.859,
+"yaw_deg": 0.0
+},
+"task_lamp_tbar_benche": {
+"x": 1.91,
+"y": 4.415,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"flammables_cabinet": {
+"x": 2.757,
+"y": -0.32,
+"z": 0.0,
+"yaw_deg": 180.0
+},
+"container_white_on_flammable_cabinet": {
+"x": 2.81,
+"y": 0.035,
+"z": 1.119,
+"yaw_deg": 0.0
+},
+"wire_shelf": {
+"x": 2.778,
+"y": 0.945,
+"z": 0.0,
+"yaw_deg": 180.0
+},
+"dark_panels_leaning_east_wall": {
+"x": 2.81,
+"y": 2.575,
+"z": 0.0,
+"yaw_deg": -180.0
+},
+"worktable_east": {
+"x": 2.185,
+"y": 2.21,
+"z": 0.0,
+"yaw_deg": -180.0
+},
+"deep_fryer_white": {
+"x": 2.12,
+"y": 1.893,
+"z": 0.943,
+"yaw_deg": -180.0
+},
+"folded_sheet_stack_on_table": {
+"x": 2.234,
+"y": 2.464,
+"z": 0.943,
+"yaw_deg": 0.0
+},
+"plastic_tubs_on_table": {
+"x": 1.871,
+"y": 2.615,
+"z": 0.943,
+"yaw_deg": 0.0
+},
+"office_chair_under_table": {
+"x": 2.2,
+"y": 2.15,
+"z": 0.001,
+"yaw_deg": 0.0
+},
+"cardboard_box_lower_west": {
+"x": 2.15,
+"y": 3.085,
+"z": 0.001,
+"yaw_deg": 0.0
+},
+"cardboard_box_upper": {
+"x": 2.175,
+"y": 3.1,
+"z": 0.472,
+"yaw_deg": 0.0
+},
+"cardboard_box_stack_east": {
+"x": 2.515,
+"y": 3.155,
+"z": 0.001,
+"yaw_deg": 0.0
+},
+"test_rig": {
+"x": 1.54,
+"y": 1.01,
+"z": 0.0,
+"yaw_deg": -90.0
+},
+"furnace_carbolite": {
+"x": -2.54,
+"y": 1.055,
+"z": 0.865,
+"yaw_deg": 0.0
+},
+"bench_mobile_3": {
+"x": -2.585,
+"y": 0.57,
+"z": 0.0,
+"yaw_deg": 0.0
+},
+"power_unit_black_case": {
+"x": -2.555,
+"y": -0.13,
+"z": 0.866,
+"yaw_deg": -97.0
+},
+"gray_disc_with_rod": {
+"x": -2.263,
+"y": 0.256,
+"z": 0.866,
+"yaw_deg": 0.0
+},
+"steel_fittings_on_bench": {
+"x": -2.36,
+"y": 0.53,
+"z": 0.866,
+"yaw_deg": 0.0
+},
+"cabinet_short_1": {
+"x": -2.756,
+"y": 2.041,
+"z": 0.0,
+"yaw_deg": 0.0
+},
+"cabinet_tall_1": {
+"x": -2.571,
+"y": 3.09,
+"z": 0.0,
+"yaw_deg": 0.0
+},
+"wall_box_white_ne": {
+"x": -2.943,
+"y": 3.692,
+"z": 1.2,
+"yaw_deg": 0.0
+},
+"pail_white_black_lid_sw": {
+"x": -2.8,
+"y": -0.67,
+"z": 0.001,
+"yaw_deg": 0.0
+},
+"pails_stacked_white_black_lid_sw": {
+"x": -2.535,
+"y": -0.49,
+"z": 0.001,
+"yaw_deg": 0.0
+},
+"white_box_sw_corner_floor": {
+"x": -2.975,
+"y": -0.86,
+"z": 0.001,
+"yaw_deg": 0.0
+},
+"table_centre": {
+"x": 0.245,
+"y": 1.821,
+"z": 0.0,
+"yaw_deg": -90.0
+},
+"ceramic_foam_disc": {
+"x": -0.37,
+"y": 1.703,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"blue_bag_on_table": {
+"x": 0.44,
+"y": 1.985,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"boxed_tool_with_grey_case": {
+"x": 0.785,
+"y": 1.82,
+"z": 0.778,
+"yaw_deg": -180.0
+},
+"cardboard_box_tall_upright": {
+"x": 1.153,
+"y": 1.748,
+"z": 0.001,
+"yaw_deg": 90.0
+},
+"denstone_carton_closed": {
+"x": -0.115,
+"y": 2.315,
+"z": 0.0,
+"yaw_deg": 0.0
+},
+"denstone_carton_open": {
+"x": -0.105,
+"y": 2.3,
+"z": 0.345,
+"yaw_deg": 0.0
+},
+"perforated_disc_white": {
+"x": 0.3759,
+"y": -0.8,
+"z": 0.0,
+"yaw_deg": 90.0
+},
+"white_capped_container_a": {
+"x": 1.04,
+"y": -0.763,
+"z": 0.001,
+"yaw_deg": 90.0
+},
+"white_capped_container_b": {
+"x": 1.326,
+"y": -0.745,
+"z": 0.001,
+"yaw_deg": 90.0
+},
+"yellow_object_behind_containers": {
+"x": 1.548,
+"y": -0.818,
+"z": 0.0,
+"yaw_deg": 90.0
+},
+"densetone_bag": {
+"x": -0.333,
+"y": 1.955,
+"z": 0.777,
+"yaw_deg": 0.0
+},
+"densetone_01": {
+"x": -0.247,
+"y": 1.819,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"densetone_02": {
+"x": -0.213,
+"y": 1.814,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"densetone_03": {
+"x": -0.3308,
+"y": 1.7892,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"densetone_04": {
+"x": -0.3139,
+"y": 1.765,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"densetone_05": {
+"x": -0.2836,
+"y": 1.7679,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"densetone_06": {
+"x": -0.2957,
+"y": 1.741,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"densetone_07": {
+"x": -0.236,
+"y": 1.767,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"densetone_08": {
+"x": -0.121,
+"y": 1.815,
+"z": 0.7912,
+"yaw_deg": 0.0
+},
+"door_vestibule": {
+"x": -0.67,
+"y": -2.941,
+"z": -0.035,
+"yaw_deg": -90.0
+},
+"sample_bag_steel_table_centre": {
+"x": 0.021,
+"y": 1.8075,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"sample_bag_tan_stones_table_centre": {
+"x": 0.205,
+"y": 1.681,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"sample_bag_labelled_table_centre": {
+"x": 0.42,
+"y": 1.812,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"finned_tube_coil_table_centre": {
+"x": -0.15,
+"y": 1.725,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"thermocouple_leads_table_centre": {
+"x": 0.216,
+"y": 1.777,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"slag_fragments_table_centre": {
+"x": 0.028,
+"y": 1.9975,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"paper_card_table_centre": {
+"x": -0.055,
+"y": 2.03,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"probe_rods_table_centre": {
+"x": 0.197,
+"y": 1.88,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"sample_trays_table_centre": {
+"x": 0.7475,
+"y": 1.581,
+"z": 0.778,
+"yaw_deg": 0.0
+},
+"black_strap_floor_table_centre": {
+"x": 0.66,
+"y": 1.83,
+"z": 0.0,
+"yaw_deg": 0.0
+},
+"canister_printed_on_sheet_stack": {
+"x": 2.146,
+"y": 2.262,
+"z": 1.069,
+"yaw_deg": 0.0
+},
+"dish_on_sheet_stack": {
+"x": 2.368,
+"y": 2.48,
+"z": 1.069,
+"yaw_deg": 0.0
+},
+"cable_coil_on_worktable_east": {
+"x": 1.877,
+"y": 2.35,
+"z": 0.943,
+"yaw_deg": 0.0
+},
+"camera_on_flammables_cabinet_door": {
+"x": 2.495,
+"y": -0.468,
+"z": 0.02,
+"yaw_deg": 180.0
+},
+"carton_floor_under_wire_shelf": {
+"x": 2.778,
+"y": 0.4425,
+"z": 0.001,
+"yaw_deg": 180.0
+},
+"black_case_floor_under_wire_shelf": {
+"x": 2.778,
+"y": 0.651,
+"z": 0.001,
+"yaw_deg": 180.0
+},
+"carton_hunter_on_wire_shelf_s1": {
+"x": 2.778,
+"y": 1.23,
+"z": 0.263,
+"yaw_deg": 180.0
+},
+"carton_barcode_on_wire_shelf_s2": {
+"x": 2.778,
+"y": 0.905,
+"z": 0.729,
+"yaw_deg": 180.0
+},
+"cable_reel_on_wire_shelf_s2": {
+"x": 2.79,
+"y": 0.905,
+"z": 1.005,
+"yaw_deg": 0.0
+},
+"carton_blue_label_on_wire_shelf_s2": {
+"x": 2.778,
+"y": 1.27,
+"z": 0.729,
+"yaw_deg": 180.0
+},
+"grey_bag_on_wire_shelf_s2": {
+"x": 2.778,
+"y": 1.27,
+"z": 0.98,
+"yaw_deg": 0.0
+},
+"white_tray_on_wire_shelf_s2": {
+"x": 2.778,
+"y": 0.642,
+"z": 0.729,
+"yaw_deg": 180.0
+},
+"clear_bin_on_wire_shelf_s2": {
+"x": 2.778,
+"y": 0.4325,
+"z": 0.729,
+"yaw_deg": 180.0
+},
+"tape_roll_on_wire_shelf_s3": {
+"x": 2.93,
+"y": 0.895,
+"z": 1.361,
+"yaw_deg": 0.0
+},
+"cast_ceramic_piece_on_test_rig": {
+"x": 1.375,
+"y": 0.684,
+"z": 1.209,
+"yaw_deg": 0.0
+},
+"tan_ring_on_test_rig": {
+"x": 1.649,
+"y": 0.727,
+"z": 1.209,
+"yaw_deg": 0.0
+},
+"sample_discs_on_test_rig": {
+"x": 1.635,
+"y": 0.622,
+"z": 1.209,
+"yaw_deg": 0.0
+},
+"paper_sheet_on_test_rig": {
+"x": 1.92,
+"y": 0.668,
+"z": 1.209,
+"yaw_deg": -12.0
+},
+"tc_leads_on_test_rig": {
+"x": 1.33,
+"y": 1.27,
+"z": 1.209,
+"yaw_deg": 0.0
+},
+"rag_on_floor_east": {
+"x": 2.29,
+"y": 0.485,
+"z": 0.0,
+"yaw_deg": 30.0
+},
+"blue_cloth_on_wire_shelf": {
+"x": 2.468,
+"y": 1.435,
+"z": 0.41,
+"yaw_deg": 0.0
+},
+"gas_control_unit_benchw": {
+"x": -0.4,
+"y": 3.7,
+"z": 0.859,
+"yaw_deg": -90.0
+},
+"black_padded_bag_benchw": {
+"x": -0.09,
+"y": 3.825,
+"z": 0.859,
+"yaw_deg": -90.0
+},
+"black_padded_case_benchw": {
+"x": 0.585,
+"y": 3.73,
+"z": 0.859,
+"yaw_deg": -90.0
+},
+"pink_notepad_benchw": {
+"x": 0.74,
+"y": 3.74,
+"z": 0.859,
+"yaw_deg": -90.0
+},
+"small_jar_benchw": {
+"x": 0.53,
+"y": 4.03,
+"z": 0.859,
+"yaw_deg": 0.0
+},
+"keyboard_benche": {
+"x": 1.385,
+"y": 3.975,
+"z": 0.851,
+"yaw_deg": 27.0
+},
+"plastic_bags_benche": {
+"x": 2.075,
+"y": 4.245,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"grey_tray_benche": {
+"x": 2.405,
+"y": 4.255,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"dark_elbow_pebbles_benche": {
+"x": 1.895,
+"y": 3.81,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"chrome_vented_device_benche": {
+"x": 2.455,
+"y": 3.77,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"black_handheld_device_benche": {
+"x": 2.62,
+"y": 3.7,
+"z": 0.851,
+"yaw_deg": 0.0
+},
+"thermocouple_bundle_on_bench_mobile_3": {
+"x": -2.3,
+"y": 0.09,
+"z": 0.78,
+"yaw_deg": 0.0
+},
+"braided_cable_bundle_on_bench_mobile_3": {
+"x": -2.585,
+"y": 0.345,
+"z": 0.62,
+"yaw_deg": 0.0
+},
+"paper_bag_on_bench_mobile_3": {
+"x": -2.45,
+"y": 0.31,
+"z": 0.866,
+"yaw_deg": 33.0
+},
+"uline_rag_bags_on_cabinet_short_1": {
+"x": -2.8,
+"y": 1.875,
+"z": 1.068,
+"yaw_deg": 0.0
+},
+"camo_bag_on_cabinet_short_1": {
+"x": -2.8,
+"y": 2.33,
+"z": 1.068,
+"yaw_deg": 0.0
+},
+"white_cloth_on_cabinet_tall_1": {
+"x": -2.72,
+"y": 2.7,
+"z": 1.83,
+"yaw_deg": -5.0
+},
+"black_cable_loop_sw_corner_floor": {
+"x": -2.996,
+"y": -0.7,
+"z": 0.0,
+"yaw_deg": 0.0
+},
+"alumina_boat_crucible": {
+"x": -2.285,
+"y": -0.041,
+"z": 0.865,
+"yaw_deg": -5.0
+},
+"lab_coat": {
+"x": 2.551,
+"y": 1.44,
+"z": 2.15,
+"yaw_deg": 180.0
+},
+"sample_dish": {
+"x": -2.44,
+"y": 0.13,
+"z": 0.865,
+"yaw_deg": 0.0
+},
+"foam_sample": {
+"x": 1.53,
+"y": 0.74,
+"z": 1.209,
+"yaw_deg": 0.0
+}
+}

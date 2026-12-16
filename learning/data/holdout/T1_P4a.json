@@ -1,0 +1,4960 @@
+{
+ "task": "T1",
+ "phase": "P4a",
+ "level": 1,
+ "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+ "rule": "hold-out seeds 900000..900999 (this file: the first 50); training seeds 1000..899999; dev seeds 0..999 never trained on. params = learning.data.randomize.sample(task, seed, level); apply with server_spec() + apply().",
+ "generator": "learning/data/randomize.py",
+ "episodes": [
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900000,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00424,
+     0.23807
+    ],
+    "yaw_deg": 178.6915
+   },
+   "dish": {
+    "xy": [
+     -2.45133,
+     0.1268
+    ],
+    "yaw_deg": 182.361,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24997,
+     0.36784
+    ],
+    "yaw_deg": -2.564,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01623,
+     0.01774
+    ],
+    "quat_xyzw": [
+     -0.19807,
+     -0.169347,
+     -0.733994,
+     0.62717
+    ],
+    "mass_kg": 0.02585,
+    "static_mu": 0.3864,
+    "dynamic_mu": 0.3555,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1958,
+    "cct_k": 6083.7,
+    "fill_scale": 1.2823
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900001,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99363,
+     0.25063
+    ],
+    "yaw_deg": 178.8068
+   },
+   "dish": {
+    "xy": [
+     -2.44457,
+     0.12777
+    ],
+    "yaw_deg": 167.494,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24089,
+     0.36594
+    ],
+    "yaw_deg": 0.043,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00629,
+     0.00751
+    ],
+    "quat_xyzw": [
+     0.345422,
+     -0.215322,
+     0.906768,
+     -0.109961
+    ],
+    "mass_kg": 0.02746,
+    "static_mu": 0.3454,
+    "dynamic_mu": 0.3178,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8969,
+    "cct_k": 6079.9,
+    "fill_scale": 0.5607
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900002,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99999,
+     0.245
+    ],
+    "yaw_deg": 180.1869
+   },
+   "dish": {
+    "xy": [
+     -2.43916,
+     0.13654
+    ],
+    "yaw_deg": 140.79,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24534,
+     0.36677
+    ],
+    "yaw_deg": -2.169,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01733,
+     0.01311
+    ],
+    "quat_xyzw": [
+     0.00823,
+     -0.077167,
+     -0.648569,
+     0.757189
+    ],
+    "mass_kg": 0.02738,
+    "static_mu": 0.3142,
+    "dynamic_mu": 0.2891,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1296,
+    "cct_k": 4984.6,
+    "fill_scale": 0.7704
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900003,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98513,
+     0.22686
+    ],
+    "yaw_deg": 180.8993
+   },
+   "dish": {
+    "xy": [
+     -2.44973,
+     0.1301
+    ],
+    "yaw_deg": 185.688,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24986,
+     0.36667
+    ],
+    "yaw_deg": -0.919,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01706,
+     -0.00375
+    ],
+    "quat_xyzw": [
+     -0.668199,
+     -0.279114,
+     -0.611523,
+     0.318818
+    ],
+    "mass_kg": 0.02547,
+    "static_mu": 0.3251,
+    "dynamic_mu": 0.2991,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2083,
+    "cct_k": 5912.5,
+    "fill_scale": 0.7493
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900004,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99161,
+     0.23144
+    ],
+    "yaw_deg": 180.6991
+   },
+   "dish": {
+    "xy": [
+     -2.44405,
+     0.13854
+    ],
+    "yaw_deg": 107.998,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24869,
+     0.36813
+    ],
+    "yaw_deg": 0.331,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00082,
+     0.00381
+    ],
+    "quat_xyzw": [
+     0.442112,
+     0.314183,
+     -0.840116,
+     -0.00563
+    ],
+    "mass_kg": 0.02708,
+    "static_mu": 0.3397,
+    "dynamic_mu": 0.3125,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6566,
+    "cct_k": 6181.4,
+    "fill_scale": 0.6144
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900005,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99362,
+     0.22963
+    ],
+    "yaw_deg": 178.6992
+   },
+   "dish": {
+    "xy": [
+     -2.43866,
+     0.12353
+    ],
+    "yaw_deg": 338.244,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23463,
+     0.36964
+    ],
+    "yaw_deg": 2.753,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01397,
+     0.00474
+    ],
+    "quat_xyzw": [
+     -0.553379,
+     0.722275,
+     -0.39681,
+     0.120964
+    ],
+    "mass_kg": 0.02611,
+    "static_mu": 0.4027,
+    "dynamic_mu": 0.3705,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9971,
+    "cct_k": 5287.1,
+    "fill_scale": 0.5519
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900006,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.004,
+     0.23536
+    ],
+    "yaw_deg": 181.2031
+   },
+   "dish": {
+    "xy": [
+     -2.44947,
+     0.12415
+    ],
+    "yaw_deg": 88.615,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.2374,
+     0.36995
+    ],
+    "yaw_deg": 2.857,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01941,
+     0.01138
+    ],
+    "quat_xyzw": [
+     0.631202,
+     0.211737,
+     0.021712,
+     -0.745842
+    ],
+    "mass_kg": 0.02712,
+    "static_mu": 0.3537,
+    "dynamic_mu": 0.3254,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.3924,
+    "cct_k": 5025.4,
+    "fill_scale": 0.7149
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900007,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98901,
+     0.23349
+    ],
+    "yaw_deg": 179.7915
+   },
+   "dish": {
+    "xy": [
+     -2.45064,
+     0.12698
+    ],
+    "yaw_deg": 283.681,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24021,
+     0.37083
+    ],
+    "yaw_deg": 0.434,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00675,
+     0.00868
+    ],
+    "quat_xyzw": [
+     -0.623211,
+     -0.348583,
+     0.160863,
+     -0.681337
+    ],
+    "mass_kg": 0.02728,
+    "static_mu": 0.338,
+    "dynamic_mu": 0.311,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2502,
+    "cct_k": 6466.0,
+    "fill_scale": 1.2705
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900008,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00357,
+     0.24174
+    ],
+    "yaw_deg": 181.4154
+   },
+   "dish": {
+    "xy": [
+     -2.43407,
+     0.12594
+    ],
+    "yaw_deg": 304.021,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23231,
+     0.36844
+    ],
+    "yaw_deg": 1.176,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.0187,
+     0.0093
+    ],
+    "quat_xyzw": [
+     0.823332,
+     -0.03351,
+     0.054972,
+     0.563896
+    ],
+    "mass_kg": 0.02563,
+    "static_mu": 0.3131,
+    "dynamic_mu": 0.2881,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6691,
+    "cct_k": 4544.6,
+    "fill_scale": 0.7792
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900009,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.01432,
+     0.24896
+    ],
+    "yaw_deg": 181.1042
+   },
+   "dish": {
+    "xy": [
+     -2.43877,
+     0.11876
+    ],
+    "yaw_deg": 170.152,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23532,
+     0.36417
+    ],
+    "yaw_deg": 0.299,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01301,
+     -0.00601
+    ],
+    "quat_xyzw": [
+     0.079348,
+     0.085245,
+     0.941105,
+     0.317424
+    ],
+    "mass_kg": 0.02704,
+    "static_mu": 0.3628,
+    "dynamic_mu": 0.3338,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2682,
+    "cct_k": 4048.7,
+    "fill_scale": 1.4929
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900010,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99596,
+     0.23786
+    ],
+    "yaw_deg": 180.8595
+   },
+   "dish": {
+    "xy": [
+     -2.43617,
+     0.1235
+    ],
+    "yaw_deg": 218.386,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24997,
+     0.37077
+    ],
+    "yaw_deg": 1.368,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00435,
+     0.0103
+    ],
+    "quat_xyzw": [
+     0.193518,
+     -0.010538,
+     0.9662,
+     -0.169991
+    ],
+    "mass_kg": 0.02529,
+    "static_mu": 0.3975,
+    "dynamic_mu": 0.3657,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.117,
+    "cct_k": 4870.0,
+    "fill_scale": 1.108
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900011,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98529,
+     0.24746
+    ],
+    "yaw_deg": 178.6765
+   },
+   "dish": {
+    "xy": [
+     -2.43542,
+     0.13056
+    ],
+    "yaw_deg": 0.716,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24926,
+     0.37193
+    ],
+    "yaw_deg": 1.61,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00294,
+     0.02023
+    ],
+    "quat_xyzw": [
+     0.661462,
+     -0.57628,
+     0.475326,
+     -0.066594
+    ],
+    "mass_kg": 0.02657,
+    "static_mu": 0.3561,
+    "dynamic_mu": 0.3276,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.05,
+    "cct_k": 6041.1,
+    "fill_scale": 1.2282
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900012,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99368,
+     0.25328
+    ],
+    "yaw_deg": 179.5887
+   },
+   "dish": {
+    "xy": [
+     -2.44676,
+     0.12586
+    ],
+    "yaw_deg": 218.785,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23179,
+     0.36993
+    ],
+    "yaw_deg": -1.969,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01425,
+     0.01365
+    ],
+    "quat_xyzw": [
+     0.833329,
+     0.51668,
+     0.188656,
+     -0.054894
+    ],
+    "mass_kg": 0.02502,
+    "static_mu": 0.3129,
+    "dynamic_mu": 0.2879,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.3859,
+    "cct_k": 6283.0,
+    "fill_scale": 1.0681
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900013,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00378,
+     0.2267
+    ],
+    "yaw_deg": 179.8705
+   },
+   "dish": {
+    "xy": [
+     -2.43748,
+     0.13968
+    ],
+    "yaw_deg": 145.769,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23285,
+     0.36813
+    ],
+    "yaw_deg": 2.812,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00381,
+     -0.0229
+    ],
+    "quat_xyzw": [
+     0.208957,
+     0.245069,
+     0.653741,
+     0.684764
+    ],
+    "mass_kg": 0.02658,
+    "static_mu": 0.3947,
+    "dynamic_mu": 0.3631,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9135,
+    "cct_k": 5225.4,
+    "fill_scale": 1.4067
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900014,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00809,
+     0.2457
+    ],
+    "yaw_deg": 179.1049
+   },
+   "dish": {
+    "xy": [
+     -2.44271,
+     0.12174
+    ],
+    "yaw_deg": 236.743,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23868,
+     0.36578
+    ],
+    "yaw_deg": -1.818,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.02112,
+     0.00483
+    ],
+    "quat_xyzw": [
+     -0.583538,
+     -0.797818,
+     0.011496,
+     -0.15112
+    ],
+    "mass_kg": 0.02465,
+    "static_mu": 0.4025,
+    "dynamic_mu": 0.3703,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.25,
+    "cct_k": 5394.5,
+    "fill_scale": 0.5106
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900015,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.01305,
+     0.24876
+    ],
+    "yaw_deg": 181.0102
+   },
+   "dish": {
+    "xy": [
+     -2.43353,
+     0.12339
+    ],
+    "yaw_deg": 102.49,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24228,
+     0.36663
+    ],
+    "yaw_deg": 0.353,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01072,
+     0.00771
+    ],
+    "quat_xyzw": [
+     -0.217206,
+     0.377385,
+     -0.275219,
+     -0.857121
+    ],
+    "mass_kg": 0.0254,
+    "static_mu": 0.4072,
+    "dynamic_mu": 0.3746,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7504,
+    "cct_k": 4499.1,
+    "fill_scale": 1.1717
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900016,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.9876,
+     0.23703
+    ],
+    "yaw_deg": 179.4218
+   },
+   "dish": {
+    "xy": [
+     -2.44502,
+     0.13862
+    ],
+    "yaw_deg": 241.91,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23272,
+     0.36435
+    ],
+    "yaw_deg": 0.08,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00074,
+     0.01734
+    ],
+    "quat_xyzw": [
+     0.957091,
+     -0.212286,
+     0.058675,
+     -0.188332
+    ],
+    "mass_kg": 0.0265,
+    "static_mu": 0.3269,
+    "dynamic_mu": 0.3007,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1207,
+    "cct_k": 6206.1,
+    "fill_scale": 1.457
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900017,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99709,
+     0.2315
+    ],
+    "yaw_deg": 178.8123
+   },
+   "dish": {
+    "xy": [
+     -2.44454,
+     0.1221
+    ],
+    "yaw_deg": 328.039,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24776,
+     0.36981
+    ],
+    "yaw_deg": 1.717,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00534,
+     0.01936
+    ],
+    "quat_xyzw": [
+     -0.387544,
+     0.101032,
+     0.787967,
+     -0.467665
+    ],
+    "mass_kg": 0.02499,
+    "static_mu": 0.3446,
+    "dynamic_mu": 0.317,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9877,
+    "cct_k": 6049.9,
+    "fill_scale": 1.1072
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900018,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00563,
+     0.2403
+    ],
+    "yaw_deg": 178.7346
+   },
+   "dish": {
+    "xy": [
+     -2.43214,
+     0.12735
+    ],
+    "yaw_deg": 202.763,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24273,
+     0.36974
+    ],
+    "yaw_deg": 1.859,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01418,
+     0.0149
+    ],
+    "quat_xyzw": [
+     0.499684,
+     0.710574,
+     -0.116392,
+     -0.481511
+    ],
+    "mass_kg": 0.02663,
+    "static_mu": 0.3488,
+    "dynamic_mu": 0.3209,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8366,
+    "cct_k": 6447.6,
+    "fill_scale": 0.8877
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900019,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00375,
+     0.25473
+    ],
+    "yaw_deg": 180.7163
+   },
+   "dish": {
+    "xy": [
+     -2.43804,
+     0.12583
+    ],
+    "yaw_deg": 226.062,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23357,
+     0.37072
+    ],
+    "yaw_deg": 1.417,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01394,
+     -0.00694
+    ],
+    "quat_xyzw": [
+     0.402367,
+     0.623239,
+     -0.668283,
+     0.055429
+    ],
+    "mass_kg": 0.02464,
+    "static_mu": 0.3952,
+    "dynamic_mu": 0.3636,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2993,
+    "cct_k": 5936.2,
+    "fill_scale": 0.8195
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900020,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.01479,
+     0.22901
+    ],
+    "yaw_deg": 179.7716
+   },
+   "dish": {
+    "xy": [
+     -2.45015,
+     0.13441
+    ],
+    "yaw_deg": 353.337,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.2302,
+     0.36928
+    ],
+    "yaw_deg": -2.35,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00979,
+     -0.0048
+    ],
+    "quat_xyzw": [
+     -0.838718,
+     0.299972,
+     -0.284866,
+     -0.354147
+    ],
+    "mass_kg": 0.02633,
+    "static_mu": 0.3674,
+    "dynamic_mu": 0.338,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6931,
+    "cct_k": 4225.9,
+    "fill_scale": 1.4761
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900021,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98906,
+     0.23866
+    ],
+    "yaw_deg": 179.6826
+   },
+   "dish": {
+    "xy": [
+     -2.44925,
+     0.13363
+    ],
+    "yaw_deg": 110.048,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.2355,
+     0.36846
+    ],
+    "yaw_deg": -1.639,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.02037,
+     -0.0032
+    ],
+    "quat_xyzw": [
+     -0.918975,
+     -0.142472,
+     -0.36642,
+     -0.030372
+    ],
+    "mass_kg": 0.02529,
+    "static_mu": 0.4005,
+    "dynamic_mu": 0.3685,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.642,
+    "cct_k": 4024.7,
+    "fill_scale": 0.8108
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900022,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00917,
+     0.24066
+    ],
+    "yaw_deg": 180.7532
+   },
+   "dish": {
+    "xy": [
+     -2.44519,
+     0.13972
+    ],
+    "yaw_deg": 159.418,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.2371,
+     0.36802
+    ],
+    "yaw_deg": -1.823,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01287,
+     -0.01191
+    ],
+    "quat_xyzw": [
+     -0.078764,
+     -0.581499,
+     0.384385,
+     0.712674
+    ],
+    "mass_kg": 0.0257,
+    "static_mu": 0.3202,
+    "dynamic_mu": 0.2946,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8769,
+    "cct_k": 4869.3,
+    "fill_scale": 0.8681
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900023,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98689,
+     0.24292
+    ],
+    "yaw_deg": 180.1925
+   },
+   "dish": {
+    "xy": [
+     -2.44125,
+     0.13954
+    ],
+    "yaw_deg": 318.612,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24776,
+     0.37027
+    ],
+    "yaw_deg": -0.008,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00189,
+     0.02318
+    ],
+    "quat_xyzw": [
+     0.200079,
+     -0.196446,
+     0.013152,
+     0.959794
+    ],
+    "mass_kg": 0.02598,
+    "static_mu": 0.3235,
+    "dynamic_mu": 0.2976,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6292,
+    "cct_k": 4239.7,
+    "fill_scale": 1.0115
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900024,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.991,
+     0.25003
+    ],
+    "yaw_deg": 181.4275
+   },
+   "dish": {
+    "xy": [
+     -2.44163,
+     0.13043
+    ],
+    "yaw_deg": 247.444,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23271,
+     0.36956
+    ],
+    "yaw_deg": 0.138,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.02374,
+     -0.00081
+    ],
+    "quat_xyzw": [
+     0.684264,
+     0.12419,
+     0.578809,
+     -0.42584
+    ],
+    "mass_kg": 0.02602,
+    "static_mu": 0.3146,
+    "dynamic_mu": 0.2894,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0059,
+    "cct_k": 5757.9,
+    "fill_scale": 1.3949
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900025,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98609,
+     0.24554
+    ],
+    "yaw_deg": 181.4756
+   },
+   "dish": {
+    "xy": [
+     -2.43274,
+     0.13868
+    ],
+    "yaw_deg": 293.872,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23922,
+     0.36708
+    ],
+    "yaw_deg": -1.067,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01477,
+     0.01919
+    ],
+    "quat_xyzw": [
+     -0.359792,
+     0.402527,
+     0.300541,
+     0.786255
+    ],
+    "mass_kg": 0.02516,
+    "static_mu": 0.3813,
+    "dynamic_mu": 0.3508,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0022,
+    "cct_k": 5429.8,
+    "fill_scale": 0.5427
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900026,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00959,
+     0.24516
+    ],
+    "yaw_deg": 180.8023
+   },
+   "dish": {
+    "xy": [
+     -2.44516,
+     0.11936
+    ],
+    "yaw_deg": 177.098,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24718,
+     0.37037
+    ],
+    "yaw_deg": 1.555,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00216,
+     0.00606
+    ],
+    "quat_xyzw": [
+     -0.749277,
+     -0.510052,
+     -0.230532,
+     -0.353956
+    ],
+    "mass_kg": 0.02526,
+    "static_mu": 0.3717,
+    "dynamic_mu": 0.342,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0393,
+    "cct_k": 5959.4,
+    "fill_scale": 0.6667
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900027,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99135,
+     0.24424
+    ],
+    "yaw_deg": 180.0409
+   },
+   "dish": {
+    "xy": [
+     -2.44424,
+     0.12886
+    ],
+    "yaw_deg": 63.286,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.2498,
+     0.36729
+    ],
+    "yaw_deg": -1.91,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00985,
+     0.00258
+    ],
+    "quat_xyzw": [
+     -0.443384,
+     -0.488719,
+     0.471342,
+     -0.585151
+    ],
+    "mass_kg": 0.02558,
+    "static_mu": 0.3352,
+    "dynamic_mu": 0.3084,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7483,
+    "cct_k": 6385.1,
+    "fill_scale": 1.3005
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900028,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98557,
+     0.23927
+    ],
+    "yaw_deg": 180.2526
+   },
+   "dish": {
+    "xy": [
+     -2.44087,
+     0.14127
+    ],
+    "yaw_deg": 267.669,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24802,
+     0.3681
+    ],
+    "yaw_deg": 2.556,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00953,
+     0.00402
+    ],
+    "quat_xyzw": [
+     0.611699,
+     0.117482,
+     0.360689,
+     -0.694209
+    ],
+    "mass_kg": 0.02455,
+    "static_mu": 0.339,
+    "dynamic_mu": 0.3119,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2871,
+    "cct_k": 5701.1,
+    "fill_scale": 1.3552
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900029,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00694,
+     0.25181
+    ],
+    "yaw_deg": 180.4503
+   },
+   "dish": {
+    "xy": [
+     -2.44873,
+     0.12705
+    ],
+    "yaw_deg": 95.57,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23087,
+     0.36677
+    ],
+    "yaw_deg": -1.189,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00541,
+     -0.02169
+    ],
+    "quat_xyzw": [
+     -0.322503,
+     -0.293885,
+     -0.685936,
+     0.582335
+    ],
+    "mass_kg": 0.02602,
+    "static_mu": 0.3125,
+    "dynamic_mu": 0.2875,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9622,
+    "cct_k": 4773.0,
+    "fill_scale": 1.3255
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900030,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98581,
+     0.22736
+    ],
+    "yaw_deg": 179.8701
+   },
+   "dish": {
+    "xy": [
+     -2.4316,
+     0.13322
+    ],
+    "yaw_deg": 168.805,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23945,
+     0.3676
+    ],
+    "yaw_deg": -1.093,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00799,
+     -0.00441
+    ],
+    "quat_xyzw": [
+     -0.92909,
+     -0.016475,
+     0.331395,
+     -0.163391
+    ],
+    "mass_kg": 0.02686,
+    "static_mu": 0.3219,
+    "dynamic_mu": 0.2961,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2542,
+    "cct_k": 4154.6,
+    "fill_scale": 1.1502
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900031,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98987,
+     0.2406
+    ],
+    "yaw_deg": 180.4154
+   },
+   "dish": {
+    "xy": [
+     -2.43266,
+     0.13092
+    ],
+    "yaw_deg": 39.915,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24388,
+     0.36656
+    ],
+    "yaw_deg": 2.926,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.02135,
+     0.0015
+    ],
+    "quat_xyzw": [
+     0.138415,
+     0.969856,
+     0.190375,
+     -0.063065
+    ],
+    "mass_kg": 0.02476,
+    "static_mu": 0.4004,
+    "dynamic_mu": 0.3684,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1618,
+    "cct_k": 5497.5,
+    "fill_scale": 1.2339
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900032,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00489,
+     0.22825
+    ],
+    "yaw_deg": 181.0895
+   },
+   "dish": {
+    "xy": [
+     -2.4287,
+     0.12897
+    ],
+    "yaw_deg": 190.291,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.2458,
+     0.36697
+    ],
+    "yaw_deg": 1.568,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01,
+     -0.01677
+    ],
+    "quat_xyzw": [
+     0.263078,
+     -0.475461,
+     -0.82579,
+     -0.150989
+    ],
+    "mass_kg": 0.02593,
+    "static_mu": 0.3573,
+    "dynamic_mu": 0.3287,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7051,
+    "cct_k": 4130.3,
+    "fill_scale": 0.8974
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900033,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00207,
+     0.23629
+    ],
+    "yaw_deg": 181.3978
+   },
+   "dish": {
+    "xy": [
+     -2.44058,
+     0.11829
+    ],
+    "yaw_deg": 250.456,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23134,
+     0.36802
+    ],
+    "yaw_deg": 2.933,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00321,
+     0.02257
+    ],
+    "quat_xyzw": [
+     -0.810183,
+     0.361386,
+     0.321622,
+     0.331003
+    ],
+    "mass_kg": 0.02502,
+    "static_mu": 0.3308,
+    "dynamic_mu": 0.3043,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0406,
+    "cct_k": 5331.2,
+    "fill_scale": 0.9563
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900034,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00309,
+     0.2549
+    ],
+    "yaw_deg": 179.9912
+   },
+   "dish": {
+    "xy": [
+     -2.43015,
+     0.1246
+    ],
+    "yaw_deg": 137.923,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24234,
+     0.36558
+    ],
+    "yaw_deg": -2.515,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00745,
+     0.01995
+    ],
+    "quat_xyzw": [
+     0.184344,
+     0.607029,
+     0.332696,
+     0.697744
+    ],
+    "mass_kg": 0.02504,
+    "static_mu": 0.3132,
+    "dynamic_mu": 0.2881,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.738,
+    "cct_k": 5158.1,
+    "fill_scale": 0.8652
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900035,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00652,
+     0.24884
+    ],
+    "yaw_deg": 178.7318
+   },
+   "dish": {
+    "xy": [
+     -2.44486,
+     0.13264
+    ],
+    "yaw_deg": 334.232,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23995,
+     0.36961
+    ],
+    "yaw_deg": 2.824,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.01485,
+     0.01647
+    ],
+    "quat_xyzw": [
+     -0.165851,
+     0.71142,
+     0.248687,
+     -0.636026
+    ],
+    "mass_kg": 0.02631,
+    "static_mu": 0.3575,
+    "dynamic_mu": 0.3289,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6078,
+    "cct_k": 5214.4,
+    "fill_scale": 0.9269
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900036,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00545,
+     0.22656
+    ],
+    "yaw_deg": 179.997
+   },
+   "dish": {
+    "xy": [
+     -2.43578,
+     0.13189
+    ],
+    "yaw_deg": 81.949,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23186,
+     0.36548
+    ],
+    "yaw_deg": 2.214,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01242,
+     -0.00051
+    ],
+    "quat_xyzw": [
+     0.016459,
+     -0.197583,
+     0.37469,
+     -0.905703
+    ],
+    "mass_kg": 0.02733,
+    "static_mu": 0.3115,
+    "dynamic_mu": 0.2866,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.3126,
+    "cct_k": 5630.6,
+    "fill_scale": 0.5775
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900037,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99377,
+     0.2358
+    ],
+    "yaw_deg": 180.2087
+   },
+   "dish": {
+    "xy": [
+     -2.43907,
+     0.12079
+    ],
+    "yaw_deg": 325.976,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24478,
+     0.36497
+    ],
+    "yaw_deg": -2.525,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00174,
+     0.01817
+    ],
+    "quat_xyzw": [
+     -0.358962,
+     0.380025,
+     0.022371,
+     0.852189
+    ],
+    "mass_kg": 0.02702,
+    "static_mu": 0.3222,
+    "dynamic_mu": 0.2964,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1355,
+    "cct_k": 6096.8,
+    "fill_scale": 1.4256
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900038,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99378,
+     0.2301
+    ],
+    "yaw_deg": 179.7195
+   },
+   "dish": {
+    "xy": [
+     -2.44763,
+     0.12759
+    ],
+    "yaw_deg": 20.616,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24498,
+     0.3707
+    ],
+    "yaw_deg": 0.141,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00043,
+     0.00164
+    ],
+    "quat_xyzw": [
+     0.374229,
+     0.002021,
+     -0.531726,
+     -0.759748
+    ],
+    "mass_kg": 0.02484,
+    "static_mu": 0.3639,
+    "dynamic_mu": 0.3348,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9639,
+    "cct_k": 4563.7,
+    "fill_scale": 0.9425
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900039,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99615,
+     0.23581
+    ],
+    "yaw_deg": 180.3059
+   },
+   "dish": {
+    "xy": [
+     -2.43437,
+     0.12839
+    ],
+    "yaw_deg": 193.008,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23651,
+     0.36826
+    ],
+    "yaw_deg": -2.555,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.0061,
+     0.01384
+    ],
+    "quat_xyzw": [
+     -0.329285,
+     -0.881283,
+     -0.077417,
+     -0.330027
+    ],
+    "mass_kg": 0.02737,
+    "static_mu": 0.3251,
+    "dynamic_mu": 0.2991,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2703,
+    "cct_k": 5042.9,
+    "fill_scale": 0.9674
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900040,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99127,
+     0.23579
+    ],
+    "yaw_deg": 180.0725
+   },
+   "dish": {
+    "xy": [
+     -2.43616,
+     0.13127
+    ],
+    "yaw_deg": 287.596,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23376,
+     0.36765
+    ],
+    "yaw_deg": -0.228,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00493,
+     0.00959
+    ],
+    "quat_xyzw": [
+     -0.197431,
+     0.261147,
+     0.482267,
+     0.812552
+    ],
+    "mass_kg": 0.0249,
+    "static_mu": 0.3948,
+    "dynamic_mu": 0.3632,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0527,
+    "cct_k": 4469.4,
+    "fill_scale": 1.0307
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900041,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.98715,
+     0.2252
+    ],
+    "yaw_deg": 179.3897
+   },
+   "dish": {
+    "xy": [
+     -2.43926,
+     0.13758
+    ],
+    "yaw_deg": 99.391,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23682,
+     0.36476
+    ],
+    "yaw_deg": -2.013,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00623,
+     0.01382
+    ],
+    "quat_xyzw": [
+     -0.576678,
+     -0.727832,
+     0.351128,
+     -0.120049
+    ],
+    "mass_kg": 0.02695,
+    "static_mu": 0.3575,
+    "dynamic_mu": 0.3289,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9159,
+    "cct_k": 6099.1,
+    "fill_scale": 0.8002
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900042,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99392,
+     0.22785
+    ],
+    "yaw_deg": 181.4508
+   },
+   "dish": {
+    "xy": [
+     -2.44814,
+     0.12237
+    ],
+    "yaw_deg": 171.555,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23887,
+     0.36861
+    ],
+    "yaw_deg": 2.042,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00373,
+     -0.00567
+    ],
+    "quat_xyzw": [
+     -0.344292,
+     -0.842641,
+     0.120252,
+     0.396179
+    ],
+    "mass_kg": 0.02591,
+    "static_mu": 0.4027,
+    "dynamic_mu": 0.3705,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.018,
+    "cct_k": 5056.7,
+    "fill_scale": 1.3473
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900043,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99843,
+     0.22685
+    ],
+    "yaw_deg": 180.4866
+   },
+   "dish": {
+    "xy": [
+     -2.44826,
+     0.1324
+    ],
+    "yaw_deg": 130.059,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24083,
+     0.36721
+    ],
+    "yaw_deg": -1.226,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00268,
+     -0.02176
+    ],
+    "quat_xyzw": [
+     0.14827,
+     -0.185061,
+     -0.886858,
+     0.39655
+    ],
+    "mass_kg": 0.02651,
+    "static_mu": 0.3204,
+    "dynamic_mu": 0.2948,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8485,
+    "cct_k": 4856.4,
+    "fill_scale": 0.5155
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900044,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.01394,
+     0.24794
+    ],
+    "yaw_deg": 181.0471
+   },
+   "dish": {
+    "xy": [
+     -2.44244,
+     0.13581
+    ],
+    "yaw_deg": 208.365,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23312,
+     0.36555
+    ],
+    "yaw_deg": -1.177,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01425,
+     -0.00317
+    ],
+    "quat_xyzw": [
+     0.104395,
+     -0.664231,
+     0.611225,
+     -0.417496
+    ],
+    "mass_kg": 0.02477,
+    "static_mu": 0.3219,
+    "dynamic_mu": 0.2961,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6671,
+    "cct_k": 4530.5,
+    "fill_scale": 0.5206
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900045,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.01037,
+     0.2336
+    ],
+    "yaw_deg": 180.8839
+   },
+   "dish": {
+    "xy": [
+     -2.43919,
+     0.12879
+    ],
+    "yaw_deg": 6.163,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23802,
+     0.36945
+    ],
+    "yaw_deg": -1.239,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00309,
+     -0.01097
+    ],
+    "quat_xyzw": [
+     0.297926,
+     -0.735385,
+     0.448201,
+     0.411783
+    ],
+    "mass_kg": 0.02549,
+    "static_mu": 0.3596,
+    "dynamic_mu": 0.3308,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8976,
+    "cct_k": 4739.5,
+    "fill_scale": 1.4649
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900046,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99622,
+     0.24241
+    ],
+    "yaw_deg": 181.3108
+   },
+   "dish": {
+    "xy": [
+     -2.42896,
+     0.13094
+    ],
+    "yaw_deg": 199.644,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23469,
+     0.37033
+    ],
+    "yaw_deg": 1.675,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.02239,
+     0.00427
+    ],
+    "quat_xyzw": [
+     -0.590154,
+     -0.077062,
+     -0.17288,
+     0.784788
+    ],
+    "mass_kg": 0.02589,
+    "static_mu": 0.335,
+    "dynamic_mu": 0.3082,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7283,
+    "cct_k": 6128.4,
+    "fill_scale": 0.5272
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900047,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -1.99743,
+     0.25127
+    ],
+    "yaw_deg": 181.2057
+   },
+   "dish": {
+    "xy": [
+     -2.44578,
+     0.12459
+    ],
+    "yaw_deg": 314.391,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24812,
+     0.37126
+    ],
+    "yaw_deg": -2.46,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.02227,
+     0.00351
+    ],
+    "quat_xyzw": [
+     -0.054726,
+     -0.170862,
+     0.372021,
+     0.91072
+    ],
+    "mass_kg": 0.02626,
+    "static_mu": 0.3278,
+    "dynamic_mu": 0.3016,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7653,
+    "cct_k": 4684.3,
+    "fill_scale": 1.1048
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900048,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00623,
+     0.24739
+    ],
+    "yaw_deg": 179.0237
+   },
+   "dish": {
+    "xy": [
+     -2.44659,
+     0.13404
+    ],
+    "yaw_deg": 312.642,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.24459,
+     0.36711
+    ],
+    "yaw_deg": 1.278,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     0.00616,
+     0.01429
+    ],
+    "quat_xyzw": [
+     0.084705,
+     0.094857,
+     0.459204,
+     -0.879181
+    ],
+    "mass_kg": 0.02708,
+    "static_mu": 0.4088,
+    "dynamic_mu": 0.3761,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.728,
+    "cct_k": 4829.4,
+    "fill_scale": 0.5043
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  },
+  {
+   "task": "T1",
+   "phase": "P4a",
+   "seed": 900049,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Pick up the white ball from the dish, then place the ball in the alumina boat",
+   "start": "anvil_home",
+   "cart": {
+    "xy": [
+     -2.00809,
+     0.22515
+    ],
+    "yaw_deg": 179.3027
+   },
+   "dish": {
+    "xy": [
+     -2.44357,
+     0.13032
+    ],
+    "yaw_deg": 175.772,
+    "z": 0.865
+   },
+   "boat": {
+    "xy": [
+     -2.23166,
+     0.37019
+    ],
+    "yaw_deg": -0.59,
+    "z": 0.865
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01595,
+     0.00393
+    ],
+    "quat_xyzw": [
+     -0.47562,
+     -0.232937,
+     0.104799,
+     0.84175
+    ],
+    "mass_kg": 0.02593,
+    "static_mu": 0.3821,
+    "dynamic_mu": 0.3515,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.287,
+    "cct_k": 4883.1,
+    "fill_scale": 0.5501
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_boat_fill.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8"
+    }
+   }
+  }
+ ]
+}

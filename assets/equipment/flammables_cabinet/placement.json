@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 2.757,
+  "y": -0.32,
+  "z": 0.0,
+  "yaw_deg": 180.0
+ },
+ "mass_kg": 93.84,
+ "note": "front -X lab (doors face west); centre of the scan's front (2.507) and back (3.008) planes, y = centre of the scanned door span (0.24..-0.89); scan mesh is ~2 cm inflated per side vs the 43 x 18 x 44 in catalogue box. Free-standing on its levelling feet (not anchored)."
+}

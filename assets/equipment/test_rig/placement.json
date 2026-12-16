@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 1.54,
+  "y": 1.01,
+  "z": 0.0,
+  "yaw_deg": -90.0
+ },
+ "mass_kg": 45.73,
+ "note": "custom aluminium T-slot test cart; free standing on its 4 levelling feet."
+}

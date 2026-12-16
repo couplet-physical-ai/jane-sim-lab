@@ -1,0 +1,48 @@
+{
+ "n_visible": 1509,
+ "detect_rate": 0.9894,
+ "px_err_median": 0.266,
+ "px_err_p90": 0.67,
+ "px_err_mean": 0.422,
+ "n_absent": 491,
+ "false_pos_rate": 0.1833,
+ "reported_sigma_px_median": 1.227,
+ "by_blur_px": {
+  "0-3": {
+   "n": 664,
+   "detect_rate": 0.991,
+   "px_err_median": 0.264
+  },
+  "3-6": {
+   "n": 524,
+   "detect_rate": 0.9924,
+   "px_err_median": 0.264
+  },
+  "6-9": {
+   "n": 247,
+   "detect_rate": 0.9798,
+   "px_err_median": 0.274
+  },
+  "9-13": {
+   "n": 74,
+   "detect_rate": 0.9865,
+   "px_err_median": 0.328
+  }
+ },
+ "err3d_via_apparatus": {
+  "px_sigma_640": 1.33,
+  "err3d_mm_median": 6.0,
+  "err3d_mm_p90": 10.18
+ },
+ "train_steps": 24096,
+ "train_minutes": 12.0,
+ "params": 119777,
+ "gen_s": 208.5,
+ "input": [
+  9,
+  96,
+  128
+ ],
+ "device": "cuda",
+ "sha256": "e4df159fe63b37d72afa113a482be84618a405cf6318de17c4ae46e4e610d1e6"
+}

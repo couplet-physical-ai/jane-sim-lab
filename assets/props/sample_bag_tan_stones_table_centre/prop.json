@@ -1,0 +1,33 @@
+{
+ "id": "sample_bag_tan_stones_table_centre",
+ "usd": "assets/props/sample_bag_tan_stones_table_centre/sample_bag_tan_stones_table_centre.usda",
+ "parts": 1,
+ "triangles": 8852,
+ "bounds_local": [
+  -0.223,
+  -0.117,
+  0.0,
+  0.223,
+  0.117,
+  0.0949
+ ],
+ "inventory_size": [
+  0.454,
+  0.242,
+  0.1
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   452,
+   439
+  ],
+  "texels_per_m": 700.0,
+  "coverage": 0.516,
+  "matched_of_covered": 1.0
+ }
+}

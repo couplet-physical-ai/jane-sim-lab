@@ -1,0 +1,33 @@
+{
+ "id": "white_capped_container_a",
+ "usd": "assets/props/white_capped_container_a/white_capped_container_a.usda",
+ "parts": 4,
+ "triangles": 1080,
+ "bounds_local": [
+  -0.1375,
+  -0.135,
+  0.0,
+  0.1375,
+  0.135,
+  0.395
+ ],
+ "inventory_size": [
+  0.275,
+  0.27,
+  0.395
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   461,
+   381
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.69,
+  "matched_of_covered": 1.0
+ }
+}

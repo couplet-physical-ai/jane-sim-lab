@@ -1,0 +1,10 @@
+DAGGER {"round": 0, "samples": 102400, "mse": 0.01742, "rollout_credit": 0.0045, "n_attempts": 221}
+DAGGER {"round": 1, "samples": 204800, "mse": 0.0397, "rollout_credit": 0.1713, "n_attempts": 578}
+DAGGER {"round": 2, "samples": 307200, "mse": 0.04206, "rollout_credit": 0.2411, "n_attempts": 560}
+DAGGER {"round": 3, "samples": 409600, "mse": 0.03844, "rollout_credit": 0.2761, "n_attempts": 536}
+DAGGER {"round": 4, "samples": 512000, "mse": 0.04425, "rollout_credit": 0.2756, "n_attempts": 537}
+es iter 1 wall 8s pop_credit 0.023 best_pert 0.250 fit -0.84
+es iter 2 wall 15s pop_credit 0.053 best_pert 0.500 fit -0.46
+es iter 3 wall 23s pop_credit 0.055 best_pert 0.375 fit -0.42
+es iter 4 wall 30s pop_credit 0.062 best_pert 0.625 fit -0.31
+es iter 5 wall 38s pop_credit 0.078 best_pert 0.375 fit -0.12

@@ -1,0 +1,25 @@
+{
+ "id": "bucket_home_depot_orange",
+ "usd": "assets/props/bucket_home_depot_orange/bucket_home_depot_orange.usda",
+ "parts": 6,
+ "triangles": 5240,
+ "bounds_local": [
+  -0.149,
+  -0.1612,
+  0.0,
+  0.1578,
+  0.1612,
+  0.348
+ ],
+ "inventory_size": [
+  0.31,
+  0.325,
+  0.35
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

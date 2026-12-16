@@ -1,0 +1,33 @@
+{
+ "id": "paper_card_table_centre",
+ "usd": "assets/props/paper_card_table_centre/paper_card_table_centre.usda",
+ "parts": 1,
+ "triangles": 16,
+ "bounds_local": [
+  -0.067,
+  -0.073,
+  0.0015,
+  0.085,
+  0.07,
+  0.004
+ ],
+ "inventory_size": [
+  0.194,
+  0.154,
+  0.006
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   165,
+   190
+  ],
+  "texels_per_m": 800.0,
+  "coverage": 0.548,
+  "matched_of_covered": 1.0
+ }
+}

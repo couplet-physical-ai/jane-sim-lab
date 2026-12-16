@@ -1,0 +1,28 @@
+{
+ "trained": {
+  "attempts": 1280,
+  "mean_credit": 0.2656,
+  "runs": 256,
+  "mean_run_score": 0.1387
+ },
+ "zero": {
+  "attempts": 1280,
+  "mean_credit": 0.1133,
+  "runs": 256,
+  "mean_run_score": 0.0566
+ },
+ "expert": {
+  "attempts": 1280,
+  "mean_credit": 0.5914,
+  "runs": 256,
+  "mean_run_score": 0.3963
+ },
+ "warm_start": {
+  "attempts": 1280,
+  "mean_credit": 0.2266,
+  "runs": 256,
+  "mean_run_score": 0.1182
+ },
+ "sha256": "e000696fc768b4bea38d61f01fb80bf5992cbd3035dd283ff7b6c02704ac32ee",
+ "env_steps": 0
+}

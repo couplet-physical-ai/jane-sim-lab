@@ -1,0 +1,3535 @@
+{
+ "summary": {
+  "attempts": 100,
+  "successes": 1,
+  "success_rate": 0.01,
+  "wilson95": [
+   0.0018,
+   0.0545
+  ],
+  "mean_credit": 0.01,
+  "episodes": 20,
+  "run_score_mean": 0.005,
+  "run_score_min": 0.0,
+  "tick_us": {
+   "n": 136776,
+   "p50": 102.1,
+   "p90": 161.4,
+   "p99": 47890.4,
+   "max": 148527.8
+  },
+  "missed_ticks": 0,
+  "overruns": 6601,
+  "budget_us": 1041.7,
+  "profile": "p3-480",
+  "reflex": "py:cupcatch@a6c8c0e",
+  "seeds": [
+   0,
+   99
+  ],
+  "latency_s": 0.02,
+  "mode": "measure"
+ },
+ "attempts": [
+  {
+   "seed": 0,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.193,
+   "spin_rad_s": 6.68,
+   "tau_peak": [
+    16.03,
+    101.24,
+    40.08,
+    14.93,
+    1.58,
+    0.38
+   ],
+   "ticks": {
+    "ticks": 1391,
+    "p50_us": 126.58,
+    "p99_us": 14715.29,
+    "max_us": 79249.3,
+    "budget_us": 1041.7,
+    "overruns": 50,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 573,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 1,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.286,
+   "spin_rad_s": 20.36,
+   "tau_peak": [
+    23.14,
+    118.33,
+    84.37,
+    24.76,
+    1.7,
+    0.62
+   ],
+   "ticks": {
+    "ticks": 1300,
+    "p50_us": 96.37,
+    "p99_us": 15470.55,
+    "max_us": 68556.9,
+    "budget_us": 1041.7,
+    "overruns": 40,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 537,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 2,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.371,
+   "spin_rad_s": 20.05,
+   "tau_peak": [
+    13.54,
+    93.05,
+    41.38,
+    16.1,
+    1.19,
+    0.18
+   ],
+   "ticks": {
+    "ticks": 1358,
+    "p50_us": 109.11,
+    "p99_us": 32084.59,
+    "max_us": 71032.2,
+    "budget_us": 1041.7,
+    "overruns": 44,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 559,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 3,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.831,
+   "spin_rad_s": 7.8,
+   "tau_peak": [
+    2.25,
+    157.32,
+    73.47,
+    12.9,
+    0.13,
+    0.1
+   ],
+   "ticks": {
+    "ticks": 1317,
+    "p50_us": 77.91,
+    "p99_us": 14396.18,
+    "max_us": 74043.4,
+    "budget_us": 1041.7,
+    "overruns": 74,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 542,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 4,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.29,
+   "spin_rad_s": 6.14,
+   "tau_peak": [
+    13.26,
+    145.46,
+    89.14,
+    7.12,
+    0.92,
+    0.19
+   ],
+   "ticks": {
+    "ticks": 1364,
+    "p50_us": 109.77,
+    "p99_us": 40649.0,
+    "max_us": 65025.3,
+    "budget_us": 1041.7,
+    "overruns": 75,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 564,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 5,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.65,
+   "spin_rad_s": 8.74,
+   "tau_peak": [
+    10.17,
+    201.48,
+    87.48,
+    14.09,
+    0.87,
+    0.28
+   ],
+   "ticks": {
+    "ticks": 1359,
+    "p50_us": 81.47,
+    "p99_us": 45660.44,
+    "max_us": 91104.7,
+    "budget_us": 1041.7,
+    "overruns": 81,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 6,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.858,
+   "spin_rad_s": 7.64,
+   "tau_peak": [
+    15.52,
+    160.57,
+    68.11,
+    9.04,
+    1.92,
+    0.69
+   ],
+   "ticks": {
+    "ticks": 1324,
+    "p50_us": 68.61,
+    "p99_us": 42177.4,
+    "max_us": 66698.0,
+    "budget_us": 1041.7,
+    "overruns": 79,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 547,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 7,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.432,
+   "spin_rad_s": 8.3,
+   "tau_peak": [
+    13.09,
+    139.74,
+    77.62,
+    8.42,
+    0.87,
+    0.19
+   ],
+   "ticks": {
+    "ticks": 1286,
+    "p50_us": 72.12,
+    "p99_us": 23442.37,
+    "max_us": 59683.3,
+    "budget_us": 1041.7,
+    "overruns": 54,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 531,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 8,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.889,
+   "spin_rad_s": 0.48,
+   "tau_peak": [
+    43.82,
+    155.39,
+    108.79,
+    8.95,
+    2.79,
+    0.49
+   ],
+   "ticks": {
+    "ticks": 1293,
+    "p50_us": 72.0,
+    "p99_us": 50568.1,
+    "max_us": 67778.3,
+    "budget_us": 1041.7,
+    "overruns": 73,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 537,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 9,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.237,
+   "spin_rad_s": 5.33,
+   "tau_peak": [
+    8.27,
+    167.57,
+    76.95,
+    13.6,
+    1.28,
+    0.88
+   ],
+   "ticks": {
+    "ticks": 1424,
+    "p50_us": 118.44,
+    "p99_us": 15628.81,
+    "max_us": 84237.9,
+    "budget_us": 1041.7,
+    "overruns": 88,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 591,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 10,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.845,
+   "spin_rad_s": 10.47,
+   "tau_peak": [
+    75.16,
+    103.24,
+    47.59,
+    10.17,
+    6.25,
+    1.52
+   ],
+   "ticks": {
+    "ticks": 1384,
+    "p50_us": 101.74,
+    "p99_us": 49138.2,
+    "max_us": 64604.5,
+    "budget_us": 1041.7,
+    "overruns": 91,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 566,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 11,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.881,
+   "spin_rad_s": 14.13,
+   "tau_peak": [
+    58015.22,
+    75066.81,
+    28520.31,
+    18658.03,
+    14611.58,
+    1717.26
+   ],
+   "ticks": {
+    "ticks": 1448,
+    "p50_us": 195.8,
+    "p99_us": 30791.77,
+    "max_us": 61014.3,
+    "budget_us": 1041.7,
+    "overruns": 94,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 12,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.552,
+   "spin_rad_s": 7.93,
+   "tau_peak": [
+    10.31,
+    151.5,
+    81.97,
+    12.18,
+    1.03,
+    0.41
+   ],
+   "ticks": {
+    "ticks": 1359,
+    "p50_us": 112.86,
+    "p99_us": 13124.77,
+    "max_us": 66966.0,
+    "budget_us": 1041.7,
+    "overruns": 43,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 13,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.802,
+   "spin_rad_s": 0.92,
+   "tau_peak": [
+    14.16,
+    128.36,
+    88.38,
+    8.31,
+    1.13,
+    0.3
+   ],
+   "ticks": {
+    "ticks": 1319,
+    "p50_us": 103.05,
+    "p99_us": 14468.19,
+    "max_us": 62911.7,
+    "budget_us": 1041.7,
+    "overruns": 40,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 541,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 14,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.294,
+   "spin_rad_s": 8.06,
+   "tau_peak": [
+    27.54,
+    168.46,
+    80.69,
+    10.29,
+    1.83,
+    0.53
+   ],
+   "ticks": {
+    "ticks": 1385,
+    "p50_us": 103.77,
+    "p99_us": 45931.03,
+    "max_us": 68473.8,
+    "budget_us": 1041.7,
+    "overruns": 84,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 573,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 15,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.278,
+   "spin_rad_s": 1.07,
+   "tau_peak": [
+    19.62,
+    106.17,
+    91.13,
+    21.62,
+    1.61,
+    0.78
+   ],
+   "ticks": {
+    "ticks": 1368,
+    "p50_us": 105.04,
+    "p99_us": 48010.33,
+    "max_us": 66997.3,
+    "budget_us": 1041.7,
+    "overruns": 76,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 16,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.083,
+   "spin_rad_s": 9.11,
+   "tau_peak": [
+    17.76,
+    104.8,
+    77.4,
+    5.9,
+    1.74,
+    0.35
+   ],
+   "ticks": {
+    "ticks": 1300,
+    "p50_us": 77.07,
+    "p99_us": 49332.43,
+    "max_us": 71333.4,
+    "budget_us": 1041.7,
+    "overruns": 43,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 535,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 17,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.017,
+   "spin_rad_s": 9.01,
+   "tau_peak": [
+    6.69,
+    146.41,
+    82.64,
+    9.82,
+    0.62,
+    0.2
+   ],
+   "ticks": {
+    "ticks": 1331,
+    "p50_us": 93.29,
+    "p99_us": 13081.05,
+    "max_us": 61922.0,
+    "budget_us": 1041.7,
+    "overruns": 42,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 546,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 18,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.179,
+   "spin_rad_s": 1.38,
+   "tau_peak": [
+    42.23,
+    112.13,
+    74.69,
+    17.98,
+    3.4,
+    0.9
+   ],
+   "ticks": {
+    "ticks": 1325,
+    "p50_us": 110.97,
+    "p99_us": 15865.6,
+    "max_us": 67929.2,
+    "budget_us": 1041.7,
+    "overruns": 43,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 546,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 19,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.834,
+   "spin_rad_s": 1.77,
+   "tau_peak": [
+    12.77,
+    113.98,
+    42.71,
+    15.76,
+    1.01,
+    0.18
+   ],
+   "ticks": {
+    "ticks": 1466,
+    "p50_us": 125.53,
+    "p99_us": 50006.37,
+    "max_us": 71919.8,
+    "budget_us": 1041.7,
+    "overruns": 72,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 20,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.254,
+   "spin_rad_s": 4.12,
+   "tau_peak": [
+    43.18,
+    140.43,
+    78.95,
+    10.05,
+    3.25,
+    0.85
+   ],
+   "ticks": {
+    "ticks": 1352,
+    "p50_us": 83.86,
+    "p99_us": 48752.71,
+    "max_us": 67416.9,
+    "budget_us": 1041.7,
+    "overruns": 51,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 559,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 21,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.788,
+   "spin_rad_s": 20.07,
+   "tau_peak": [
+    10.92,
+    162.69,
+    80.78,
+    14.34,
+    1.07,
+    0.48
+   ],
+   "ticks": {
+    "ticks": 1357,
+    "p50_us": 85.87,
+    "p99_us": 50504.88,
+    "max_us": 71123.8,
+    "budget_us": 1041.7,
+    "overruns": 53,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 560,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 22,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.7,
+   "spin_rad_s": 7.68,
+   "tau_peak": [
+    947.32,
+    2171.85,
+    1101.57,
+    398.44,
+    459.73,
+    48.59
+   ],
+   "ticks": {
+    "ticks": 1475,
+    "p50_us": 175.15,
+    "p99_us": 57634.03,
+    "max_us": 70358.6,
+    "budget_us": 1041.7,
+    "overruns": 81,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 605,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 23,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.603,
+   "spin_rad_s": 5.18,
+   "tau_peak": [
+    7175.89,
+    13619.37,
+    9301.77,
+    1897.79,
+    768.62,
+    55.2
+   ],
+   "ticks": {
+    "ticks": 1449,
+    "p50_us": 144.46,
+    "p99_us": 58790.82,
+    "max_us": 70386.9,
+    "budget_us": 1041.7,
+    "overruns": 96,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 590,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 24,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.741,
+   "spin_rad_s": 3.53,
+   "tau_peak": [
+    18.27,
+    121.94,
+    80.53,
+    10.86,
+    2.18,
+    0.71
+   ],
+   "ticks": {
+    "ticks": 1314,
+    "p50_us": 88.73,
+    "p99_us": 18283.89,
+    "max_us": 77260.0,
+    "budget_us": 1041.7,
+    "overruns": 41,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 543,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 25,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.989,
+   "spin_rad_s": 10.38,
+   "tau_peak": [
+    41.89,
+    140.61,
+    92.88,
+    15.02,
+    3.15,
+    0.73
+   ],
+   "ticks": {
+    "ticks": 1272,
+    "p50_us": 78.88,
+    "p99_us": 14917.47,
+    "max_us": 65241.0,
+    "budget_us": 1041.7,
+    "overruns": 42,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 525,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 26,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.109,
+   "spin_rad_s": 8.29,
+   "tau_peak": [
+    30.52,
+    170.83,
+    75.61,
+    11.9,
+    2.21,
+    0.59
+   ],
+   "ticks": {
+    "ticks": 1335,
+    "p50_us": 74.5,
+    "p99_us": 48270.13,
+    "max_us": 69663.7,
+    "budget_us": 1041.7,
+    "overruns": 83,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 553,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 27,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.617,
+   "spin_rad_s": 16.94,
+   "tau_peak": [
+    24.22,
+    143.7,
+    81.82,
+    10.05,
+    1.94,
+    0.51
+   ],
+   "ticks": {
+    "ticks": 1296,
+    "p50_us": 80.81,
+    "p99_us": 14564.88,
+    "max_us": 67475.6,
+    "budget_us": 1041.7,
+    "overruns": 42,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 533,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 28,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.393,
+   "spin_rad_s": 10.21,
+   "tau_peak": [
+    49.23,
+    137.55,
+    76.52,
+    8.86,
+    3.35,
+    0.74
+   ],
+   "ticks": {
+    "ticks": 1400,
+    "p50_us": 129.4,
+    "p99_us": 49696.7,
+    "max_us": 71799.0,
+    "budget_us": 1041.7,
+    "overruns": 72,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 583,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 29,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.855,
+   "spin_rad_s": 11.07,
+   "tau_peak": [
+    33.61,
+    109.51,
+    65.48,
+    17.6,
+    2.16,
+    0.52
+   ],
+   "ticks": {
+    "ticks": 1340,
+    "p50_us": 99.63,
+    "p99_us": 51097.98,
+    "max_us": 72513.7,
+    "budget_us": 1041.7,
+    "overruns": 76,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 550,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 30,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.27,
+   "spin_rad_s": 5.2,
+   "tau_peak": [
+    8.7,
+    135.43,
+    82.63,
+    7.55,
+    0.48,
+    0.12
+   ],
+   "ticks": {
+    "ticks": 1279,
+    "p50_us": 87.16,
+    "p99_us": 45298.16,
+    "max_us": 66772.1,
+    "budget_us": 1041.7,
+    "overruns": 73,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 530,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 31,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.072,
+   "spin_rad_s": 6.99,
+   "tau_peak": [
+    3.84,
+    151.68,
+    77.23,
+    11.37,
+    0.23,
+    0.08
+   ],
+   "ticks": {
+    "ticks": 1340,
+    "p50_us": 108.37,
+    "p99_us": 36861.98,
+    "max_us": 67535.4,
+    "budget_us": 1041.7,
+    "overruns": 72,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 552,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 32,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 5.033,
+   "spin_rad_s": 18.4,
+   "tau_peak": [
+    3.9,
+    138.03,
+    49.28,
+    18.18,
+    0.24,
+    0.08
+   ],
+   "ticks": {
+    "ticks": 1424,
+    "p50_us": 91.66,
+    "p99_us": 47151.74,
+    "max_us": 67595.6,
+    "budget_us": 1041.7,
+    "overruns": 79,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 588,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 33,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.306,
+   "spin_rad_s": 7.38,
+   "tau_peak": [
+    9.59,
+    187.62,
+    83.76,
+    12.96,
+    1.79,
+    0.38
+   ],
+   "ticks": {
+    "ticks": 1467,
+    "p50_us": 122.67,
+    "p99_us": 57625.57,
+    "max_us": 69938.0,
+    "budget_us": 1041.7,
+    "overruns": 98,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 606,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 34,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.5,
+   "spin_rad_s": 5.5,
+   "tau_peak": [
+    790.64,
+    575.19,
+    1751.7,
+    953.12,
+    317.57,
+    202.36
+   ],
+   "ticks": {
+    "ticks": 1432,
+    "p50_us": 183.15,
+    "p99_us": 58194.77,
+    "max_us": 69775.9,
+    "budget_us": 1041.7,
+    "overruns": 88,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 592,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 35,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.717,
+   "spin_rad_s": 21.74,
+   "tau_peak": [
+    24.09,
+    116.83,
+    88.29,
+    19.97,
+    1.75,
+    0.45
+   ],
+   "ticks": {
+    "ticks": 1369,
+    "p50_us": 104.5,
+    "p99_us": 54873.48,
+    "max_us": 67476.1,
+    "budget_us": 1041.7,
+    "overruns": 79,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 564,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 36,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.39,
+   "spin_rad_s": 11.63,
+   "tau_peak": [
+    0.96,
+    125.26,
+    44.86,
+    13.45,
+    0.15,
+    0.1
+   ],
+   "ticks": {
+    "ticks": 1394,
+    "p50_us": 76.86,
+    "p99_us": 50367.66,
+    "max_us": 70757.9,
+    "budget_us": 1041.7,
+    "overruns": 64,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 577,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 37,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.223,
+   "spin_rad_s": 3.87,
+   "tau_peak": [
+    16.96,
+    108.81,
+    41.47,
+    13.64,
+    1.63,
+    0.18
+   ],
+   "ticks": {
+    "ticks": 1400,
+    "p50_us": 82.93,
+    "p99_us": 11804.17,
+    "max_us": 67850.1,
+    "budget_us": 1041.7,
+    "overruns": 93,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 579,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 38,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.33,
+   "spin_rad_s": 19.63,
+   "tau_peak": [
+    30.86,
+    184.56,
+    83.89,
+    12.4,
+    2.06,
+    0.65
+   ],
+   "ticks": {
+    "ticks": 1303,
+    "p50_us": 68.27,
+    "p99_us": 13702.56,
+    "max_us": 67827.2,
+    "budget_us": 1041.7,
+    "overruns": 73,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 538,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 39,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.742,
+   "spin_rad_s": 15.66,
+   "tau_peak": [
+    21.18,
+    116.04,
+    88.56,
+    15.71,
+    1.32,
+    0.2
+   ],
+   "ticks": {
+    "ticks": 1363,
+    "p50_us": 116.48,
+    "p99_us": 19042.38,
+    "max_us": 69697.3,
+    "budget_us": 1041.7,
+    "overruns": 45,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 40,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.731,
+   "spin_rad_s": 2.97,
+   "tau_peak": [
+    11.91,
+    138.86,
+    70.43,
+    10.69,
+    1.36,
+    0.49
+   ],
+   "ticks": {
+    "ticks": 1386,
+    "p50_us": 93.96,
+    "p99_us": 57664.18,
+    "max_us": 69275.7,
+    "budget_us": 1041.7,
+    "overruns": 60,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 570,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 41,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.108,
+   "spin_rad_s": 16.22,
+   "tau_peak": [
+    15.09,
+    110.22,
+    91.14,
+    26.55,
+    0.76,
+    0.13
+   ],
+   "ticks": {
+    "ticks": 1343,
+    "p50_us": 117.68,
+    "p99_us": 50024.24,
+    "max_us": 72382.1,
+    "budget_us": 1041.7,
+    "overruns": 79,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 42,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.019,
+   "spin_rad_s": 12.92,
+   "tau_peak": [
+    13.21,
+    109.03,
+    42.67,
+    18.29,
+    1.17,
+    0.25
+   ],
+   "ticks": {
+    "ticks": 1365,
+    "p50_us": 120.64,
+    "p99_us": 27142.92,
+    "max_us": 69793.4,
+    "budget_us": 1041.7,
+    "overruns": 44,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 43,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.861,
+   "spin_rad_s": 0.63,
+   "tau_peak": [
+    1331.12,
+    511.81,
+    297.89,
+    77.38,
+    109.74,
+    20.58
+   ],
+   "ticks": {
+    "ticks": 1458,
+    "p50_us": 144.07,
+    "p99_us": 54454.18,
+    "max_us": 148527.8,
+    "budget_us": 1041.7,
+    "overruns": 100,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 44,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.599,
+   "spin_rad_s": 11.13,
+   "tau_peak": [
+    13.81,
+    104.84,
+    37.74,
+    13.88,
+    1.0,
+    0.2
+   ],
+   "ticks": {
+    "ticks": 1362,
+    "p50_us": 88.33,
+    "p99_us": 31557.52,
+    "max_us": 70392.0,
+    "budget_us": 1041.7,
+    "overruns": 54,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 45,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.436,
+   "spin_rad_s": 1.6,
+   "tau_peak": [
+    19.04,
+    132.85,
+    48.92,
+    18.25,
+    1.47,
+    0.35
+   ],
+   "ticks": {
+    "ticks": 1401,
+    "p50_us": 71.08,
+    "p99_us": 56978.89,
+    "max_us": 68741.7,
+    "budget_us": 1041.7,
+    "overruns": 84,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 575,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 46,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.729,
+   "spin_rad_s": 7.27,
+   "tau_peak": [
+    37.42,
+    145.12,
+    77.89,
+    15.62,
+    2.92,
+    0.79
+   ],
+   "ticks": {
+    "ticks": 1305,
+    "p50_us": 83.48,
+    "p99_us": 12871.78,
+    "max_us": 72103.2,
+    "budget_us": 1041.7,
+    "overruns": 42,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 540,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 47,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.681,
+   "spin_rad_s": 9.98,
+   "tau_peak": [
+    6.22,
+    104.41,
+    39.59,
+    15.0,
+    0.71,
+    0.16
+   ],
+   "ticks": {
+    "ticks": 1424,
+    "p50_us": 125.01,
+    "p99_us": 50115.58,
+    "max_us": 68399.9,
+    "budget_us": 1041.7,
+    "overruns": 56,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 588,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 48,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.21,
+   "spin_rad_s": 11.71,
+   "tau_peak": [
+    41.37,
+    168.76,
+    81.59,
+    9.15,
+    2.81,
+    0.58
+   ],
+   "ticks": {
+    "ticks": 1385,
+    "p50_us": 105.81,
+    "p99_us": 874.26,
+    "max_us": 55278.2,
+    "budget_us": 1041.7,
+    "overruns": 13,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 572,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 49,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.949,
+   "spin_rad_s": 18.47,
+   "tau_peak": [
+    4.67,
+    158.61,
+    80.62,
+    13.15,
+    0.43,
+    0.16
+   ],
+   "ticks": {
+    "ticks": 1338,
+    "p50_us": 68.31,
+    "p99_us": 15452.41,
+    "max_us": 73460.3,
+    "budget_us": 1041.7,
+    "overruns": 58,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 50,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.495,
+   "spin_rad_s": 13.98,
+   "tau_peak": [
+    2.94,
+    125.11,
+    46.58,
+    16.39,
+    0.25,
+    0.11
+   ],
+   "ticks": {
+    "ticks": 1458,
+    "p50_us": 120.89,
+    "p99_us": 57080.41,
+    "max_us": 71697.4,
+    "budget_us": 1041.7,
+    "overruns": 81,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 51,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.997,
+   "spin_rad_s": 6.15,
+   "tau_peak": [
+    4.34,
+    134.62,
+    49.38,
+    16.66,
+    0.49,
+    0.15
+   ],
+   "ticks": {
+    "ticks": 1418,
+    "p50_us": 88.66,
+    "p99_us": 58182.59,
+    "max_us": 72537.1,
+    "budget_us": 1041.7,
+    "overruns": 89,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 585,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 52,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.063,
+   "spin_rad_s": 1.49,
+   "tau_peak": [
+    26.53,
+    135.84,
+    75.89,
+    10.15,
+    2.36,
+    0.68
+   ],
+   "ticks": {
+    "ticks": 1307,
+    "p50_us": 76.49,
+    "p99_us": 14621.77,
+    "max_us": 66334.6,
+    "budget_us": 1041.7,
+    "overruns": 41,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 541,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 53,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.642,
+   "spin_rad_s": 18.71,
+   "tau_peak": [
+    5.1,
+    73.64,
+    33.99,
+    12.71,
+    0.43,
+    0.12
+   ],
+   "ticks": {
+    "ticks": 1349,
+    "p50_us": 109.11,
+    "p99_us": 33627.4,
+    "max_us": 67175.1,
+    "budget_us": 1041.7,
+    "overruns": 39,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 557,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 54,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.94,
+   "spin_rad_s": 16.15,
+   "tau_peak": [
+    64.78,
+    349.43,
+    340.85,
+    50.06,
+    13.88,
+    2.79
+   ],
+   "ticks": {
+    "ticks": 1406,
+    "p50_us": 88.28,
+    "p99_us": 47769.78,
+    "max_us": 67519.6,
+    "budget_us": 1041.7,
+    "overruns": 93,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 581,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 55,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.345,
+   "spin_rad_s": 17.8,
+   "tau_peak": [
+    6.65,
+    144.16,
+    77.77,
+    10.18,
+    0.8,
+    0.22
+   ],
+   "ticks": {
+    "ticks": 1434,
+    "p50_us": 130.46,
+    "p99_us": 48337.3,
+    "max_us": 68039.4,
+    "budget_us": 1041.7,
+    "overruns": 52,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 592,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 56,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.983,
+   "spin_rad_s": 13.51,
+   "tau_peak": [
+    33.02,
+    163.18,
+    92.94,
+    14.4,
+    3.44,
+    1.23
+   ],
+   "ticks": {
+    "ticks": 1357,
+    "p50_us": 88.56,
+    "p99_us": 3773.15,
+    "max_us": 72777.1,
+    "budget_us": 1041.7,
+    "overruns": 15,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 564,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 57,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.404,
+   "spin_rad_s": 11.06,
+   "tau_peak": [
+    12.47,
+    140.42,
+    76.28,
+    9.96,
+    1.03,
+    0.3
+   ],
+   "ticks": {
+    "ticks": 1346,
+    "p50_us": 82.73,
+    "p99_us": 34437.84,
+    "max_us": 69336.1,
+    "budget_us": 1041.7,
+    "overruns": 48,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 58,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.331,
+   "spin_rad_s": 16.24,
+   "tau_peak": [
+    11.22,
+    168.0,
+    81.22,
+    13.77,
+    0.94,
+    0.37
+   ],
+   "ticks": {
+    "ticks": 1457,
+    "p50_us": 120.35,
+    "p99_us": 54980.59,
+    "max_us": 70781.1,
+    "budget_us": 1041.7,
+    "overruns": 94,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 603,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 59,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.215,
+   "spin_rad_s": 9.29,
+   "tau_peak": [
+    5.07,
+    176.54,
+    85.17,
+    10.6,
+    1.0,
+    0.2
+   ],
+   "ticks": {
+    "ticks": 1399,
+    "p50_us": 96.31,
+    "p99_us": 49341.43,
+    "max_us": 72378.6,
+    "budget_us": 1041.7,
+    "overruns": 85,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 576,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 60,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.987,
+   "spin_rad_s": 13.21,
+   "tau_peak": [
+    14.06,
+    158.58,
+    81.24,
+    11.73,
+    1.47,
+    0.57
+   ],
+   "ticks": {
+    "ticks": 1415,
+    "p50_us": 108.94,
+    "p99_us": 16120.62,
+    "max_us": 71720.4,
+    "budget_us": 1041.7,
+    "overruns": 82,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 582,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 61,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.818,
+   "spin_rad_s": 5.36,
+   "tau_peak": [
+    8.07,
+    130.49,
+    74.99,
+    17.22,
+    0.73,
+    0.34
+   ],
+   "ticks": {
+    "ticks": 1341,
+    "p50_us": 113.89,
+    "p99_us": 14571.86,
+    "max_us": 65674.5,
+    "budget_us": 1041.7,
+    "overruns": 45,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 62,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.874,
+   "spin_rad_s": 20.71,
+   "tau_peak": [
+    19.53,
+    175.39,
+    78.87,
+    9.95,
+    1.67,
+    0.49
+   ],
+   "ticks": {
+    "ticks": 1363,
+    "p50_us": 122.53,
+    "p99_us": 52996.69,
+    "max_us": 68892.1,
+    "budget_us": 1041.7,
+    "overruns": 77,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 560,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 63,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.938,
+   "spin_rad_s": 6.47,
+   "tau_peak": [
+    30.36,
+    153.41,
+    68.67,
+    8.75,
+    2.08,
+    0.57
+   ],
+   "ticks": {
+    "ticks": 1338,
+    "p50_us": 78.68,
+    "p99_us": 56576.11,
+    "max_us": 72031.0,
+    "budget_us": 1041.7,
+    "overruns": 81,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 550,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 64,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.389,
+   "spin_rad_s": 15.18,
+   "tau_peak": [
+    13.25,
+    144.1,
+    88.92,
+    15.5,
+    1.01,
+    0.19
+   ],
+   "ticks": {
+    "ticks": 1326,
+    "p50_us": 77.16,
+    "p99_us": 13940.28,
+    "max_us": 66925.5,
+    "budget_us": 1041.7,
+    "overruns": 52,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 544,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 65,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.79,
+   "spin_rad_s": 0.08,
+   "tau_peak": [
+    17.7,
+    122.7,
+    77.01,
+    7.96,
+    1.52,
+    0.42
+   ],
+   "ticks": {
+    "ticks": 1297,
+    "p50_us": 76.98,
+    "p99_us": 45527.58,
+    "max_us": 69620.5,
+    "budget_us": 1041.7,
+    "overruns": 67,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 530,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 66,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.872,
+   "spin_rad_s": 4.44,
+   "tau_peak": [
+    13.15,
+    169.05,
+    76.4,
+    12.04,
+    0.99,
+    0.43
+   ],
+   "ticks": {
+    "ticks": 1399,
+    "p50_us": 104.02,
+    "p99_us": 49949.23,
+    "max_us": 70751.1,
+    "budget_us": 1041.7,
+    "overruns": 89,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 580,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 67,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.261,
+   "spin_rad_s": 1.5,
+   "tau_peak": [
+    5.17,
+    107.48,
+    38.68,
+    15.04,
+    0.54,
+    0.3
+   ],
+   "ticks": {
+    "ticks": 1338,
+    "p50_us": 79.01,
+    "p99_us": 16336.89,
+    "max_us": 65827.9,
+    "budget_us": 1041.7,
+    "overruns": 56,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 554,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 68,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.479,
+   "spin_rad_s": 9.92,
+   "tau_peak": [
+    9.88,
+    124.52,
+    45.4,
+    17.5,
+    0.77,
+    0.16
+   ],
+   "ticks": {
+    "ticks": 1384,
+    "p50_us": 75.55,
+    "p99_us": 47455.56,
+    "max_us": 73046.1,
+    "budget_us": 1041.7,
+    "overruns": 76,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 572,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 69,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.747,
+   "spin_rad_s": 5.24,
+   "tau_peak": [
+    32.61,
+    126.39,
+    71.99,
+    10.54,
+    3.11,
+    0.88
+   ],
+   "ticks": {
+    "ticks": 1316,
+    "p50_us": 87.12,
+    "p99_us": 44012.02,
+    "max_us": 70185.2,
+    "budget_us": 1041.7,
+    "overruns": 49,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 541,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 70,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.618,
+   "spin_rad_s": 3.01,
+   "tau_peak": [
+    31.99,
+    434.94,
+    339.34,
+    162.17,
+    38.04,
+    10.27
+   ],
+   "ticks": {
+    "ticks": 1447,
+    "p50_us": 107.0,
+    "p99_us": 49797.86,
+    "max_us": 71910.0,
+    "budget_us": 1041.7,
+    "overruns": 71,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 597,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 71,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.386,
+   "spin_rad_s": 13.96,
+   "tau_peak": [
+    16.72,
+    128.99,
+    70.88,
+    9.25,
+    1.54,
+    0.5
+   ],
+   "ticks": {
+    "ticks": 1301,
+    "p50_us": 66.75,
+    "p99_us": 17091.36,
+    "max_us": 70054.3,
+    "budget_us": 1041.7,
+    "overruns": 51,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 539,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 72,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.523,
+   "spin_rad_s": 12.03,
+   "tau_peak": [
+    3.12,
+    100.76,
+    69.2,
+    6.39,
+    0.39,
+    0.1
+   ],
+   "ticks": {
+    "ticks": 1342,
+    "p50_us": 101.28,
+    "p99_us": 38045.97,
+    "max_us": 71181.2,
+    "budget_us": 1041.7,
+    "overruns": 45,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 73,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.557,
+   "spin_rad_s": 18.6,
+   "tau_peak": [
+    24.81,
+    128.52,
+    45.86,
+    16.97,
+    1.53,
+    0.21
+   ],
+   "ticks": {
+    "ticks": 1412,
+    "p50_us": 98.56,
+    "p99_us": 45293.92,
+    "max_us": 68381.8,
+    "budget_us": 1041.7,
+    "overruns": 63,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 577,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 74,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.003,
+   "spin_rad_s": 7.32,
+   "tau_peak": [
+    100.44,
+    145.76,
+    57.21,
+    8.35,
+    8.99,
+    2.32
+   ],
+   "ticks": {
+    "ticks": 1375,
+    "p50_us": 97.56,
+    "p99_us": 46008.14,
+    "max_us": 81090.8,
+    "budget_us": 1041.7,
+    "overruns": 89,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 569,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 75,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.715,
+   "spin_rad_s": 9.77,
+   "tau_peak": [
+    3.95,
+    128.16,
+    90.18,
+    11.38,
+    0.51,
+    0.12
+   ],
+   "ticks": {
+    "ticks": 1309,
+    "p50_us": 77.63,
+    "p99_us": 52787.07,
+    "max_us": 93496.8,
+    "budget_us": 1041.7,
+    "overruns": 76,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 544,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 76,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.985,
+   "spin_rad_s": 15.7,
+   "tau_peak": [
+    6.83,
+    124.68,
+    76.79,
+    15.58,
+    0.39,
+    0.27
+   ],
+   "ticks": {
+    "ticks": 1339,
+    "p50_us": 124.84,
+    "p99_us": 20644.78,
+    "max_us": 72305.9,
+    "budget_us": 1041.7,
+    "overruns": 56,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 554,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 77,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.072,
+   "spin_rad_s": 17.97,
+   "tau_peak": [
+    27.74,
+    141.58,
+    73.71,
+    15.11,
+    1.79,
+    0.27
+   ],
+   "ticks": {
+    "ticks": 1351,
+    "p50_us": 109.02,
+    "p99_us": 49328.1,
+    "max_us": 106354.2,
+    "budget_us": 1041.7,
+    "overruns": 86,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 559,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 78,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.096,
+   "spin_rad_s": 16.05,
+   "tau_peak": [
+    3681.52,
+    8024.89,
+    5612.73,
+    1667.08,
+    1438.85,
+    516.08
+   ],
+   "ticks": {
+    "ticks": 1374,
+    "p50_us": 141.41,
+    "p99_us": 57909.97,
+    "max_us": 69616.5,
+    "budget_us": 1041.7,
+    "overruns": 95,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 568,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 79,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.914,
+   "spin_rad_s": 18.28,
+   "tau_peak": [
+    12.76,
+    123.85,
+    88.83,
+    13.26,
+    0.87,
+    0.15
+   ],
+   "ticks": {
+    "ticks": 1335,
+    "p50_us": 97.88,
+    "p99_us": 41607.57,
+    "max_us": 65347.9,
+    "budget_us": 1041.7,
+    "overruns": 46,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 554,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 80,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.311,
+   "spin_rad_s": 14.95,
+   "tau_peak": [
+    7.86,
+    176.05,
+    78.94,
+    11.75,
+    0.46,
+    0.15
+   ],
+   "ticks": {
+    "ticks": 1442,
+    "p50_us": 113.63,
+    "p99_us": 54531.55,
+    "max_us": 79604.0,
+    "budget_us": 1041.7,
+    "overruns": 93,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 592,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 81,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.749,
+   "spin_rad_s": 13.54,
+   "tau_peak": [
+    49.18,
+    148.69,
+    94.46,
+    10.21,
+    3.29,
+    0.66
+   ],
+   "ticks": {
+    "ticks": 1334,
+    "p50_us": 90.47,
+    "p99_us": 45241.4,
+    "max_us": 68543.8,
+    "budget_us": 1041.7,
+    "overruns": 61,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 82,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.952,
+   "spin_rad_s": 3.62,
+   "tau_peak": [
+    9.89,
+    124.6,
+    91.45,
+    26.92,
+    0.78,
+    0.32
+   ],
+   "ticks": {
+    "ticks": 1300,
+    "p50_us": 88.23,
+    "p99_us": 13699.85,
+    "max_us": 70926.3,
+    "budget_us": 1041.7,
+    "overruns": 48,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 538,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 83,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.768,
+   "spin_rad_s": 4.9,
+   "tau_peak": [
+    39.08,
+    142.24,
+    81.77,
+    11.76,
+    3.54,
+    1.05
+   ],
+   "ticks": {
+    "ticks": 1339,
+    "p50_us": 123.9,
+    "p99_us": 14978.92,
+    "max_us": 71697.4,
+    "budget_us": 1041.7,
+    "overruns": 39,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 550,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 84,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": false,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.301,
+   "spin_rad_s": 4.57,
+   "tau_peak": [
+    24119.26,
+    38030.38,
+    40052.63,
+    7970.44,
+    13316.4,
+    2505.68
+   ],
+   "ticks": {
+    "ticks": 1367,
+    "p50_us": 280.44,
+    "p99_us": 63662.75,
+    "max_us": 89280.8,
+    "budget_us": 1041.7,
+    "overruns": 96,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 565,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 85,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.335,
+   "spin_rad_s": 3.0,
+   "tau_peak": [
+    9.83,
+    164.25,
+    79.6,
+    10.82,
+    0.88,
+    0.26
+   ],
+   "ticks": {
+    "ticks": 1422,
+    "p50_us": 129.37,
+    "p99_us": 53184.72,
+    "max_us": 88032.5,
+    "budget_us": 1041.7,
+    "overruns": 82,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 586,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 86,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.562,
+   "spin_rad_s": 14.91,
+   "tau_peak": [
+    3.96,
+    103.45,
+    40.34,
+    15.22,
+    0.37,
+    0.11
+   ],
+   "ticks": {
+    "ticks": 1390,
+    "p50_us": 104.99,
+    "p99_us": 16321.15,
+    "max_us": 65705.7,
+    "budget_us": 1041.7,
+    "overruns": 51,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 574,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 87,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.78,
+   "held_s": 0.0,
+   "speed": 4.112,
+   "spin_rad_s": 17.89,
+   "tau_peak": [
+    285.19,
+    372.88,
+    258.84,
+    53.06,
+    25.47,
+    7.41
+   ],
+   "ticks": {
+    "ticks": 1377,
+    "p50_us": 78.07,
+    "p99_us": 55288.3,
+    "max_us": 70710.5,
+    "budget_us": 1041.7,
+    "overruns": 74,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 567,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 88,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.28,
+   "spin_rad_s": 15.06,
+   "tau_peak": [
+    9.08,
+    127.78,
+    73.33,
+    14.28,
+    0.52,
+    0.12
+   ],
+   "ticks": {
+    "ticks": 1374,
+    "p50_us": 126.74,
+    "p99_us": 56535.67,
+    "max_us": 70031.3,
+    "budget_us": 1041.7,
+    "overruns": 80,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 568,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 89,
+   "task": "r3cup-catch",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.22,
+   "held_s": 1.18,
+   "speed": 4.558,
+   "spin_rad_s": 12.7,
+   "tau_peak": [
+    9.91,
+    100.04,
+    37.19,
+    14.4,
+    0.89,
+    0.13
+   ],
+   "ticks": {
+    "ticks": 1325,
+    "p50_us": 77.37,
+    "p99_us": 35091.86,
+    "max_us": 69918.6,
+    "budget_us": 1041.7,
+    "overruns": 52,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 546,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 90,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.283,
+   "spin_rad_s": 1.35,
+   "tau_peak": [
+    13.77,
+    203.02,
+    87.34,
+    9.69,
+    0.57,
+    0.23
+   ],
+   "ticks": {
+    "ticks": 1406,
+    "p50_us": 64.77,
+    "p99_us": 927.89,
+    "max_us": 96241.2,
+    "budget_us": 1041.7,
+    "overruns": 11,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 582,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 91,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.741,
+   "spin_rad_s": 3.53,
+   "tau_peak": [
+    113.92,
+    130.89,
+    54.43,
+    9.78,
+    7.21,
+    2.0
+   ],
+   "ticks": {
+    "ticks": 1385,
+    "p50_us": 102.47,
+    "p99_us": 49457.05,
+    "max_us": 68916.1,
+    "budget_us": 1041.7,
+    "overruns": 84,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 572,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 92,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.427,
+   "spin_rad_s": 18.55,
+   "tau_peak": [
+    5.55,
+    116.07,
+    74.81,
+    6.7,
+    0.25,
+    0.13
+   ],
+   "ticks": {
+    "ticks": 1413,
+    "p50_us": 106.8,
+    "p99_us": 54385.92,
+    "max_us": 71860.0,
+    "budget_us": 1041.7,
+    "overruns": 89,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 585,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 93,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.735,
+   "spin_rad_s": 0.85,
+   "tau_peak": [
+    24.51,
+    123.05,
+    61.72,
+    8.92,
+    2.16,
+    0.6
+   ],
+   "ticks": {
+    "ticks": 1318,
+    "p50_us": 85.95,
+    "p99_us": 32174.6,
+    "max_us": 79522.0,
+    "budget_us": 1041.7,
+    "overruns": 45,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 542,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 94,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.387,
+   "spin_rad_s": 8.29,
+   "tau_peak": [
+    97.56,
+    137.2,
+    131.77,
+    31.51,
+    21.25,
+    2.24
+   ],
+   "ticks": {
+    "ticks": 1408,
+    "p50_us": 84.56,
+    "p99_us": 47117.8,
+    "max_us": 70354.8,
+    "budget_us": 1041.7,
+    "overruns": 69,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 583,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 95,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.239,
+   "spin_rad_s": 4.13,
+   "tau_peak": [
+    44.26,
+    120.72,
+    63.12,
+    18.68,
+    2.62,
+    0.44
+   ],
+   "ticks": {
+    "ticks": 1344,
+    "p50_us": 107.87,
+    "p99_us": 15613.89,
+    "max_us": 76338.2,
+    "budget_us": 1041.7,
+    "overruns": 74,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 96,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.122,
+   "spin_rad_s": 1.94,
+   "tau_peak": [
+    31.84,
+    115.0,
+    41.74,
+    14.31,
+    2.17,
+    0.38
+   ],
+   "ticks": {
+    "ticks": 1412,
+    "p50_us": 120.94,
+    "p99_us": 15635.3,
+    "max_us": 72689.2,
+    "budget_us": 1041.7,
+    "overruns": 66,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 579,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 97,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.741,
+   "spin_rad_s": 17.99,
+   "tau_peak": [
+    33.06,
+    140.93,
+    79.54,
+    21.32,
+    2.62,
+    0.9
+   ],
+   "ticks": {
+    "ticks": 1307,
+    "p50_us": 90.09,
+    "p99_us": 13507.73,
+    "max_us": 67604.2,
+    "budget_us": 1041.7,
+    "overruns": 41,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 542,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 98,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.531,
+   "spin_rad_s": 7.99,
+   "tau_peak": [
+    9.67,
+    189.0,
+    86.84,
+    11.41,
+    0.68,
+    0.17
+   ],
+   "ticks": {
+    "ticks": 1396,
+    "p50_us": 100.03,
+    "p99_us": 19075.79,
+    "max_us": 65600.2,
+    "budget_us": 1041.7,
+    "overruns": 83,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 573,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  },
+  {
+   "seed": 99,
+   "task": "r3cup-catch",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.968,
+   "spin_rad_s": 12.0,
+   "tau_peak": [
+    4.41,
+    135.19,
+    78.59,
+    9.02,
+    0.26,
+    0.15
+   ],
+   "ticks": {
+    "ticks": 1455,
+    "p50_us": 114.09,
+    "p99_us": 54927.24,
+    "max_us": 69559.1,
+    "budget_us": 1041.7,
+    "overruns": 97,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "py:cupcatch@a6c8c0e",
+   "tracker": {
+    "captured": 602,
+    "overflow": 0
+   },
+   "tick_us_sample": null
+  }
+ ]
+}

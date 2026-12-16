@@ -1,0 +1,25 @@
+{
+ "id": "cardboard_box_small_benche",
+ "usd": "assets/props/cardboard_box_small_benche/cardboard_box_small_benche.usda",
+ "parts": 3,
+ "triangles": 120,
+ "bounds_local": [
+  -0.127,
+  -0.117,
+  0.0,
+  0.127,
+  0.117,
+  0.2198
+ ],
+ "inventory_size": [
+  0.31,
+  0.3,
+  0.22
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

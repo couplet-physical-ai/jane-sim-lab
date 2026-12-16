@@ -1,0 +1,70 @@
+{
+  "cell": {
+    "xy": [
+      -1.78,
+      1.0
+    ],
+    "yaw_deg": 180.0,
+    "lift_height": "max"
+  },
+  "bench_top_z": 0.865,
+  "fixtures": {
+    "sample_dish": {
+      "xy": [
+        -2.44,
+        0.13
+      ],
+      "asset": "assets/equipment/sample_dish/sample_dish.usda",
+      "pose": {
+        "x": -2.44,
+        "y": 0.13,
+        "z": 0.865,
+        "yaw_deg": 0.0
+      }
+    },
+    "alumina_boat_crucible": {
+      "xy": [
+        -2.285,
+        -0.041
+      ],
+      "asset": "assets/equipment/alumina_boat_crucible/alumina_boat_crucible.usda",
+      "variants": {
+        "cover": "off"
+      },
+      "pose": {
+        "x": -2.24,
+        "y": 0.99,
+        "z": 1.225,
+        "yaw_deg": 0.0
+      }
+    }
+  },
+  "scenario": {
+    "out": "lab_furnace_unload_gpu.usda",
+    "cell": {
+      "xy": [
+        -1.78,
+        1.0
+      ],
+      "yaw_deg": 180.0,
+      "lift_height": "max"
+    },
+    "start_q": [
+      0.0,
+      0.3,
+      1.0,
+      0.3,
+      0.0,
+      0.0
+    ],
+    "ball_in": "alumina_boat_crucible",
+    "overrides": {
+      "alumina_boat_crucible": {
+        "x": -2.24,
+        "y": 0.99,
+        "z": 1.225,
+        "yaw_deg": 0.0
+      }
+    }
+  }
+}

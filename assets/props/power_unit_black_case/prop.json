@@ -1,0 +1,25 @@
+{
+ "id": "power_unit_black_case",
+ "usd": "assets/props/power_unit_black_case/power_unit_black_case.usda",
+ "parts": 5,
+ "triangles": 2864,
+ "bounds_local": [
+  -0.159,
+  -0.12,
+  0.0,
+  0.1578,
+  0.12,
+  0.184
+ ],
+ "inventory_size": [
+  0.32,
+  0.24,
+  0.18
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  4.0
+ ],
+ "bake": null
+}

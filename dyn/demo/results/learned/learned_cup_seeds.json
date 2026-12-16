@@ -1,0 +1,6531 @@
+{
+ "per_seed": {
+  "trained": {
+   "0": {
+    "release_p": [
+     2.087,
+     -0.291,
+     0.68
+    ],
+    "v0": [
+     -1.834,
+     0.422,
+     3.775
+    ],
+    "speed": 4.22,
+    "spin_rad_s": 49.2,
+    "t_rel": 0.084,
+    "t_first_touch": 0.9314583333333334,
+    "t_inside": 0.9439583333333335,
+    "t_near": 0.9314583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.699791666666667,
+    "credit": 1.0,
+    "flight_s": 0.848,
+    "stage_max_offset_m": 0.285,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.676,
+     0.062,
+     0.21
+    ],
+    "kind": "success"
+   },
+   "1": {
+    "release_p": [
+     2.038,
+     0.476,
+     0.515
+    ],
+    "v0": [
+     -2.128,
+     -0.491,
+     3.58
+    ],
+    "speed": 4.19,
+    "spin_rad_s": 41.0,
+    "t_rel": 0.155,
+    "t_first_touch": 0.9168750000000001,
+    "t_inside": 0.9272916666666667,
+    "t_near": 0.9168750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6664583333333334,
+    "credit": 1.0,
+    "flight_s": 0.762,
+    "stage_max_offset_m": 0.256,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.555,
+     0.131,
+     0.216
+    ],
+    "kind": "success"
+   },
+   "2": {
+    "release_p": [
+     2.082,
+     0.353,
+     0.428
+    ],
+    "v0": [
+     -1.996,
+     -0.245,
+     4.231
+    ],
+    "speed": 4.68,
+    "spin_rad_s": 9.1,
+    "t_rel": 0.088,
+    "t_first_touch": 0.9502083333333334,
+    "t_inside": 0.9585416666666667,
+    "t_near": 0.9502083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7747916666666668,
+    "credit": 1.0,
+    "flight_s": 0.862,
+    "stage_max_offset_m": 0.246,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.537,
+     0.149,
+     0.219
+    ],
+    "kind": "success"
+   },
+   "3": {
+    "release_p": [
+     2.247,
+     0.08,
+     0.663
+    ],
+    "v0": [
+     -2.035,
+     0.098,
+     3.873
+    ],
+    "speed": 4.38,
+    "spin_rad_s": 60.1,
+    "t_rel": 0.002,
+    "t_first_touch": 0.8606250000000001,
+    "t_inside": null,
+    "t_near": 0.8606250000000001,
+    "t_table": 1.2627083333333335,
+    "t_floor": 2.3085416666666667,
+    "done_t": 2.308125,
+    "credit": 0.0,
+    "flight_s": 0.859,
+    "stage_max_offset_m": 0.333,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.671,
+     0.167,
+     0.215
+    ],
+    "kind": "rim"
+   },
+   "4": {
+    "release_p": [
+     1.877,
+     -0.331,
+     0.686
+    ],
+    "v0": [
+     -1.676,
+     0.224,
+     3.575
+    ],
+    "speed": 3.95,
+    "spin_rad_s": 38.9,
+    "t_rel": 0.097,
+    "t_first_touch": 0.9147916666666668,
+    "t_inside": 0.9231250000000001,
+    "t_near": 0.9147916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.699791666666667,
+    "credit": 1.0,
+    "flight_s": 0.818,
+    "stage_max_offset_m": 0.287,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.619,
+     -0.174,
+     0.205
+    ],
+    "kind": "success"
+   },
+   "5": {
+    "release_p": [
+     2.395,
+     -0.091,
+     0.966
+    ],
+    "v0": [
+     -2.997,
+     -0.101,
+     2.607
+    ],
+    "speed": 3.97,
+    "spin_rad_s": 1.8,
+    "t_rel": 0.193,
+    "t_first_touch": 0.9106250000000001,
+    "t_inside": 0.9189583333333334,
+    "t_near": 0.9106250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7539583333333337,
+    "credit": 1.0,
+    "flight_s": 0.717,
+    "stage_max_offset_m": 0.241,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.437,
+     -0.156,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "6": {
+    "release_p": [
+     1.898,
+     0.2,
+     0.948
+    ],
+    "v0": [
+     -1.791,
+     -0.07,
+     3.544
+    ],
+    "speed": 3.97,
+    "spin_rad_s": 37.9,
+    "t_rel": 0.182,
+    "t_first_touch": 1.0481250000000002,
+    "t_inside": 1.523125,
+    "t_near": 1.0481250000000002,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 3.0602083333333336,
+    "credit": 0.0,
+    "flight_s": 0.866,
+    "stage_max_offset_m": 0.222,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.513,
+     0.163,
+     0.221
+    ],
+    "kind": "inside_not_settled"
+   },
+   "7": {
+    "release_p": [
+     2.315,
+     0.47,
+     0.338
+    ],
+    "v0": [
+     -2.325,
+     -0.648,
+     3.811
+    ],
+    "speed": 4.51,
+    "spin_rad_s": 60.4,
+    "t_rel": 0.164,
+    "t_first_touch": 0.9022916666666667,
+    "t_inside": 0.9127083333333335,
+    "t_near": 0.9022916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5831250000000003,
+    "credit": 1.0,
+    "flight_s": 0.738,
+    "stage_max_offset_m": 0.322,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.71,
+     0.052,
+     0.21
+    ],
+    "kind": "success"
+   },
+   "8": {
+    "release_p": [
+     2.332,
+     0.273,
+     0.558
+    ],
+    "v0": [
+     -2.538,
+     -0.354,
+     3.239
+    ],
+    "speed": 4.13,
+    "spin_rad_s": 59.7,
+    "t_rel": 0.041,
+    "t_first_touch": 0.7606250000000001,
+    "t_inside": 0.9502083333333334,
+    "t_near": 0.7606250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6977083333333334,
+    "credit": 1.0,
+    "flight_s": 0.72,
+    "stage_max_offset_m": 0.282,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.68,
+     0.004,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "9": {
+    "release_p": [
+     2.156,
+     0.063,
+     0.737
+    ],
+    "v0": [
+     -2.714,
+     -0.193,
+     2.102
+    ],
+    "speed": 3.44,
+    "spin_rad_s": 15.4,
+    "t_rel": 0.085,
+    "t_first_touch": 0.6627083333333335,
+    "t_inside": 0.6731250000000001,
+    "t_near": 0.6627083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.468541666666667,
+    "credit": 1.0,
+    "flight_s": 0.578,
+    "stage_max_offset_m": 0.287,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.679,
+     -0.032,
+     0.206
+    ],
+    "kind": "success"
+   },
+   "10": {
+    "release_p": [
+     2.498,
+     -0.011,
+     0.44
+    ],
+    "v0": [
+     -2.661,
+     0.019,
+     3.791
+    ],
+    "speed": 4.63,
+    "spin_rad_s": 48.2,
+    "t_rel": 0.05,
+    "t_first_touch": 0.8439583333333334,
+    "t_inside": 0.8522916666666668,
+    "t_near": 0.8439583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.8602083333333335,
+    "credit": 0.0,
+    "flight_s": 0.794,
+    "stage_max_offset_m": 0.236,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.602,
+     0.055,
+     0.208
+    ],
+    "kind": "bounceout"
+   },
+   "11": {
+    "release_p": [
+     1.838,
+     0.152,
+     0.8
+    ],
+    "v0": [
+     -2.107,
+     -0.292,
+     2.12
+    ],
+    "speed": 3.0,
+    "spin_rad_s": 43.7,
+    "t_rel": 0.089,
+    "t_first_touch": 0.6772916666666667,
+    "t_inside": 0.6877083333333334,
+    "t_near": 0.6772916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5206250000000003,
+    "credit": 1.0,
+    "flight_s": 0.589,
+    "stage_max_offset_m": 0.27,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.663,
+     -0.017,
+     0.209
+    ],
+    "kind": "success"
+   },
+   "12": {
+    "release_p": [
+     2.403,
+     0.387,
+     0.313
+    ],
+    "v0": [
+     -3.195,
+     -0.682,
+     3.113
+    ],
+    "speed": 4.51,
+    "spin_rad_s": 48.9,
+    "t_rel": 0.168,
+    "t_first_touch": 0.7772916666666667,
+    "t_inside": null,
+    "t_near": 0.7772916666666667,
+    "t_table": 1.1772916666666668,
+    "t_floor": 1.979375,
+    "done_t": 1.9789583333333334,
+    "credit": 0.0,
+    "flight_s": 0.609,
+    "stage_max_offset_m": 0.249,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.625,
+     -0.024,
+     0.21
+    ],
+    "kind": "rim"
+   },
+   "13": {
+    "release_p": [
+     2.014,
+     -0.156,
+     0.53
+    ],
+    "v0": [
+     -2.217,
+     0.398,
+     3.021
+    ],
+    "speed": 3.77,
+    "spin_rad_s": 55.5,
+    "t_rel": 0.045,
+    "t_first_touch": 0.7106250000000001,
+    "t_inside": 0.7189583333333334,
+    "t_near": 0.7106250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.474791666666667,
+    "credit": 1.0,
+    "flight_s": 0.665,
+    "stage_max_offset_m": 0.253,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.628,
+     0.091,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "14": {
+    "release_p": [
+     2.113,
+     0.296,
+     0.745
+    ],
+    "v0": [
+     -2.295,
+     -0.156,
+     2.817
+    ],
+    "speed": 3.64,
+    "spin_rad_s": 1.6,
+    "t_rel": 0.199,
+    "t_first_touch": 0.8939583333333334,
+    "t_inside": 0.9106250000000001,
+    "t_near": 0.8939583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6289583333333333,
+    "credit": 1.0,
+    "flight_s": 0.695,
+    "stage_max_offset_m": 0.313,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.643,
+     0.17,
+     0.215
+    ],
+    "kind": "success"
+   },
+   "15": {
+    "release_p": [
+     2.233,
+     -0.019,
+     0.993
+    ],
+    "v0": [
+     -2.856,
+     0.079,
+     2.118
+    ],
+    "speed": 3.56,
+    "spin_rad_s": 44.5,
+    "t_rel": 0.194,
+    "t_first_touch": 0.8481250000000001,
+    "t_inside": null,
+    "t_near": 0.8481250000000001,
+    "t_table": 1.2272916666666667,
+    "t_floor": 1.8022916666666668,
+    "done_t": 1.8018750000000001,
+    "credit": 0.0,
+    "flight_s": 0.654,
+    "stage_max_offset_m": 0.279,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.516,
+     0.017,
+     0.207
+    ],
+    "kind": "rim"
+   },
+   "16": {
+    "release_p": [
+     2.226,
+     -0.127,
+     0.851
+    ],
+    "v0": [
+     -2.235,
+     -0.08,
+     3.386
+    ],
+    "speed": 4.06,
+    "spin_rad_s": 50.5,
+    "t_rel": 0.034,
+    "t_first_touch": 0.8647916666666667,
+    "t_inside": 0.8752083333333335,
+    "t_near": 0.8647916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.345625,
+    "credit": 1.0,
+    "flight_s": 0.83,
+    "stage_max_offset_m": 0.262,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.553,
+     -0.188,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "17": {
+    "release_p": [
+     1.983,
+     0.303,
+     0.411
+    ],
+    "v0": [
+     -1.875,
+     -0.605,
+     3.783
+    ],
+    "speed": 4.27,
+    "spin_rad_s": 18.5,
+    "t_rel": 0.056,
+    "t_first_touch": 0.8252083333333334,
+    "t_inside": 0.8356250000000001,
+    "t_near": 0.8252083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.531041666666667,
+    "credit": 1.0,
+    "flight_s": 0.769,
+    "stage_max_offset_m": 0.301,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.652,
+     -0.115,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "18": {
+    "release_p": [
+     2.242,
+     -0.328,
+     0.353
+    ],
+    "v0": [
+     -2.432,
+     0.732,
+     3.337
+    ],
+    "speed": 4.19,
+    "spin_rad_s": 16.6,
+    "t_rel": 0.083,
+    "t_first_touch": 0.7627083333333334,
+    "t_inside": 0.7731250000000001,
+    "t_near": 0.7627083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7227083333333337,
+    "credit": 1.0,
+    "flight_s": 0.68,
+    "stage_max_offset_m": 0.335,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.709,
+     0.119,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "19": {
+    "release_p": [
+     1.936,
+     -0.232,
+     0.656
+    ],
+    "v0": [
+     -2.531,
+     0.075,
+     2.18
+    ],
+    "speed": 3.34,
+    "spin_rad_s": 12.4,
+    "t_rel": 0.146,
+    "t_first_touch": 0.716875,
+    "t_inside": 0.7272916666666668,
+    "t_near": 0.716875,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.406041666666667,
+    "credit": 1.0,
+    "flight_s": 0.571,
+    "stage_max_offset_m": 0.243,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.568,
+     -0.174,
+     0.199
+    ],
+    "kind": "success"
+   },
+   "20": {
+    "release_p": [
+     2.036,
+     -0.107,
+     0.435
+    ],
+    "v0": [
+     -2.341,
+     -0.029,
+     3.183
+    ],
+    "speed": 3.95,
+    "spin_rad_s": 24.0,
+    "t_rel": 0.115,
+    "t_first_touch": 0.7960416666666668,
+    "t_inside": 0.8064583333333334,
+    "t_near": 0.7960416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.593541666666667,
+    "credit": 1.0,
+    "flight_s": 0.681,
+    "stage_max_offset_m": 0.213,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.561,
+     -0.137,
+     0.201
+    ],
+    "kind": "success"
+   },
+   "21": {
+    "release_p": [
+     2.262,
+     0.219,
+     0.665
+    ],
+    "v0": [
+     -2.381,
+     -0.323,
+     3.265
+    ],
+    "speed": 4.05,
+    "spin_rad_s": 4.9,
+    "t_rel": 0.106,
+    "t_first_touch": 0.8543750000000001,
+    "t_inside": 0.8647916666666667,
+    "t_near": 0.8543750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6081250000000002,
+    "credit": 1.0,
+    "flight_s": 0.749,
+    "stage_max_offset_m": 0.255,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.64,
+     -0.013,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "22": {
+    "release_p": [
+     2.013,
+     -0.204,
+     0.796
+    ],
+    "v0": [
+     -1.847,
+     0.331,
+     3.449
+    ],
+    "speed": 3.93,
+    "spin_rad_s": 39.8,
+    "t_rel": 0.035,
+    "t_first_touch": 0.8481250000000001,
+    "t_inside": 0.8564583333333334,
+    "t_near": 0.8481250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6706250000000002,
+    "credit": 1.0,
+    "flight_s": 0.813,
+    "stage_max_offset_m": 0.254,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.639,
+     0.079,
+     0.213
+    ],
+    "kind": "success"
+   },
+   "23": {
+    "release_p": [
+     1.954,
+     0.208,
+     0.458
+    ],
+    "v0": [
+     -1.936,
+     -0.453,
+     3.508
+    ],
+    "speed": 4.03,
+    "spin_rad_s": 5.0,
+    "t_rel": 0.187,
+    "t_first_touch": 0.9252083333333334,
+    "t_inside": 0.935625,
+    "t_near": 0.9252083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.656041666666667,
+    "credit": 1.0,
+    "flight_s": 0.738,
+    "stage_max_offset_m": 0.288,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.649,
+     -0.094,
+     0.207
+    ],
+    "kind": "success"
+   },
+   "24": {
+    "release_p": [
+     2.023,
+     0.124,
+     0.586
+    ],
+    "v0": [
+     -2.043,
+     -0.011,
+     3.254
+    ],
+    "speed": 3.84,
+    "spin_rad_s": 32.2,
+    "t_rel": 0.063,
+    "t_first_touch": 0.7960416666666668,
+    "t_inside": 0.8043750000000001,
+    "t_near": 0.7960416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2435416666666668,
+    "credit": 1.0,
+    "flight_s": 0.733,
+    "stage_max_offset_m": 0.284,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.659,
+     0.117,
+     0.213
+    ],
+    "kind": "success"
+   },
+   "25": {
+    "release_p": [
+     2.372,
+     0.1,
+     0.332
+    ],
+    "v0": [
+     -2.973,
+     -0.141,
+     3.231
+    ],
+    "speed": 4.39,
+    "spin_rad_s": 12.6,
+    "t_rel": 0.057,
+    "t_first_touch": 0.7043750000000001,
+    "t_inside": 0.716875,
+    "t_near": 0.7043750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.443541666666667,
+    "credit": 1.0,
+    "flight_s": 0.648,
+    "stage_max_offset_m": 0.209,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.593,
+     0.016,
+     0.205
+    ],
+    "kind": "success"
+   },
+   "26": {
+    "release_p": [
+     2.086,
+     -0.12,
+     0.542
+    ],
+    "v0": [
+     -1.895,
+     -0.043,
+     3.895
+    ],
+    "speed": 4.33,
+    "spin_rad_s": 42.9,
+    "t_rel": 0.025,
+    "t_first_touch": 0.8647916666666667,
+    "t_inside": 0.873125,
+    "t_near": 0.8647916666666667,
+    "t_table": 1.316875,
+    "t_floor": 2.254375,
+    "done_t": 2.2539583333333333,
+    "credit": 0.0,
+    "flight_s": 0.84,
+    "stage_max_offset_m": 0.299,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.662,
+     -0.127,
+     0.205
+    ],
+    "kind": "bounceout"
+   },
+   "27": {
+    "release_p": [
+     2.126,
+     0.304,
+     0.859
+    ],
+    "v0": [
+     -2.293,
+     -0.662,
+     2.809
+    ],
+    "speed": 3.69,
+    "spin_rad_s": 49.6,
+    "t_rel": 0.028,
+    "t_first_touch": 0.7585416666666668,
+    "t_inside": null,
+    "t_near": 0.7585416666666668,
+    "t_table": 1.160625,
+    "t_floor": 1.9668750000000002,
+    "done_t": 1.9685416666666669,
+    "credit": 0.0,
+    "flight_s": 0.73,
+    "stage_max_offset_m": 0.274,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.599,
+     -0.14,
+     0.207
+    ],
+    "kind": "rim"
+   },
+   "28": {
+    "release_p": [
+     2.186,
+     -0.282,
+     0.713
+    ],
+    "v0": [
+     -2.28,
+     0.484,
+     3.3
+    ],
+    "speed": 4.04,
+    "spin_rad_s": 13.7,
+    "t_rel": 0.1,
+    "t_first_touch": 0.8627083333333334,
+    "t_inside": 0.8710416666666667,
+    "t_near": 0.8627083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7914583333333334,
+    "credit": 1.0,
+    "flight_s": 0.763,
+    "stage_max_offset_m": 0.19,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.576,
+     0.057,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "29": {
+    "release_p": [
+     2.449,
+     0.425,
+     0.802
+    ],
+    "v0": [
+     -2.553,
+     -0.682,
+     3.065
+    ],
+    "speed": 4.05,
+    "spin_rad_s": 27.0,
+    "t_rel": 0.111,
+    "t_first_touch": 0.8585416666666668,
+    "t_inside": 0.8689583333333334,
+    "t_near": 0.8585416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6539583333333336,
+    "credit": 1.0,
+    "flight_s": 0.747,
+    "stage_max_offset_m": 0.328,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.702,
+     -0.057,
+     0.209
+    ],
+    "kind": "success"
+   },
+   "30": {
+    "release_p": [
+     1.953,
+     -0.449,
+     0.482
+    ],
+    "v0": [
+     -1.826,
+     0.425,
+     4.225
+    ],
+    "speed": 4.62,
+    "spin_rad_s": 55.1,
+    "t_rel": 0.067,
+    "t_first_touch": 0.9210416666666668,
+    "t_inside": 0.9293750000000001,
+    "t_near": 0.9210416666666668,
+    "t_table": 1.4814583333333335,
+    "t_floor": 2.8647916666666666,
+    "done_t": 2.8643750000000003,
+    "credit": 0.0,
+    "flight_s": 0.854,
+    "stage_max_offset_m": 0.149,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.463,
+     -0.101,
+     0.209
+    ],
+    "kind": "bounceout"
+   },
+   "31": {
+    "release_p": [
+     2.484,
+     -0.394,
+     0.55
+    ],
+    "v0": [
+     -2.474,
+     0.346,
+     3.779
+    ],
+    "speed": 4.53,
+    "spin_rad_s": 39.8,
+    "t_rel": 0.029,
+    "t_first_touch": 0.8314583333333334,
+    "t_inside": 0.8397916666666667,
+    "t_near": 0.8314583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6414583333333335,
+    "credit": 1.0,
+    "flight_s": 0.803,
+    "stage_max_offset_m": 0.291,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.657,
+     -0.136,
+     0.202
+    ],
+    "kind": "success"
+   },
+   "32": {
+    "release_p": [
+     2.094,
+     -0.404,
+     0.73
+    ],
+    "v0": [
+     -2.08,
+     0.449,
+     3.167
+    ],
+    "speed": 3.82,
+    "spin_rad_s": 22.6,
+    "t_rel": 0.197,
+    "t_first_touch": 0.9439583333333335,
+    "t_inside": 0.9522916666666668,
+    "t_near": 0.9439583333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.756041666666667,
+    "credit": 1.0,
+    "flight_s": 0.747,
+    "stage_max_offset_m": 0.254,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.638,
+     -0.08,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "33": {
+    "release_p": [
+     1.97,
+     -0.221,
+     0.982
+    ],
+    "v0": [
+     -2.365,
+     0.2,
+     1.888
+    ],
+    "speed": 3.03,
+    "spin_rad_s": 21.6,
+    "t_rel": 0.053,
+    "t_first_touch": 0.6689583333333334,
+    "t_inside": 0.6772916666666667,
+    "t_near": 0.6689583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.1164583333333336,
+    "credit": 1.0,
+    "flight_s": 0.616,
+    "stage_max_offset_m": 0.243,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.608,
+     -0.123,
+     0.202
+    ],
+    "kind": "success"
+   },
+   "34": {
+    "release_p": [
+     2.423,
+     0.107,
+     0.513
+    ],
+    "v0": [
+     -2.479,
+     -0.07,
+     3.58
+    ],
+    "speed": 4.36,
+    "spin_rad_s": 35.6,
+    "t_rel": 0.009,
+    "t_first_touch": 0.7772916666666667,
+    "t_inside": 0.7856250000000001,
+    "t_near": 0.7772916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.499791666666667,
+    "credit": 1.0,
+    "flight_s": 0.769,
+    "stage_max_offset_m": 0.293,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.69,
+     0.031,
+     0.207
+    ],
+    "kind": "success"
+   },
+   "35": {
+    "release_p": [
+     2.15,
+     0.171,
+     0.778
+    ],
+    "v0": [
+     -2.161,
+     -0.234,
+     3.343
+    ],
+    "speed": 3.99,
+    "spin_rad_s": 59.2,
+    "t_rel": 0.086,
+    "t_first_touch": 0.8689583333333334,
+    "t_inside": 0.8772916666666668,
+    "t_near": 0.8689583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5247916666666668,
+    "credit": 1.0,
+    "flight_s": 0.783,
+    "stage_max_offset_m": 0.208,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.585,
+     0.038,
+     0.212
+    ],
+    "kind": "success"
+   },
+   "36": {
+    "release_p": [
+     2.221,
+     -0.39,
+     0.66
+    ],
+    "v0": [
+     -2.753,
+     0.698,
+     2.694
+    ],
+    "speed": 3.92,
+    "spin_rad_s": 44.2,
+    "t_rel": 0.096,
+    "t_first_touch": 0.7543750000000001,
+    "t_inside": 0.7647916666666668,
+    "t_near": 0.7543750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6185416666666668,
+    "credit": 1.0,
+    "flight_s": 0.659,
+    "stage_max_offset_m": 0.167,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.544,
+     0.054,
+     0.209
+    ],
+    "kind": "success"
+   },
+   "37": {
+    "release_p": [
+     2.415,
+     0.487,
+     0.421
+    ],
+    "v0": [
+     -2.341,
+     -0.583,
+     3.951
+    ],
+    "speed": 4.63,
+    "spin_rad_s": 48.7,
+    "t_rel": 0.0,
+    "t_first_touch": 0.8272916666666668,
+    "t_inside": 0.841875,
+    "t_near": 0.8272916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2747916666666668,
+    "credit": 1.0,
+    "flight_s": 0.827,
+    "stage_max_offset_m": 0.334,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.723,
+     0.051,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "38": {
+    "release_p": [
+     2.21,
+     -0.124,
+     0.881
+    ],
+    "v0": [
+     -2.877,
+     0.372,
+     1.998
+    ],
+    "speed": 3.52,
+    "spin_rad_s": 1.5,
+    "t_rel": 0.177,
+    "t_first_touch": 0.7772916666666667,
+    "t_inside": 0.7856250000000001,
+    "t_near": 0.7772916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5768750000000002,
+    "credit": 1.0,
+    "flight_s": 0.601,
+    "stage_max_offset_m": 0.239,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.607,
+     0.08,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "39": {
+    "release_p": [
+     1.833,
+     0.494,
+     0.918
+    ],
+    "v0": [
+     -1.954,
+     -0.619,
+     2.612
+    ],
+    "speed": 3.32,
+    "spin_rad_s": 40.1,
+    "t_rel": 0.16,
+    "t_first_touch": 0.8627083333333334,
+    "t_inside": 0.873125,
+    "t_near": 0.8627083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.658125,
+    "credit": 1.0,
+    "flight_s": 0.702,
+    "stage_max_offset_m": 0.21,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.56,
+     0.113,
+     0.217
+    ],
+    "kind": "success"
+   },
+   "40": {
+    "release_p": [
+     2.361,
+     0.452,
+     0.336
+    ],
+    "v0": [
+     -2.622,
+     -0.899,
+     3.518
+    ],
+    "speed": 4.48,
+    "spin_rad_s": 10.7,
+    "t_rel": 0.019,
+    "t_first_touch": 0.7252083333333335,
+    "t_inside": null,
+    "t_near": 0.7252083333333335,
+    "t_table": 1.2168750000000002,
+    "t_floor": null,
+    "done_t": 2.7435416666666668,
+    "credit": 0.0,
+    "flight_s": 0.706,
+    "stage_max_offset_m": 0.303,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.676,
+     -0.099,
+     0.209
+    ],
+    "kind": "rim"
+   },
+   "41": {
+    "release_p": [
+     2.193,
+     0.387,
+     0.447
+    ],
+    "v0": [
+     -2.139,
+     -0.344,
+     4.05
+    ],
+    "speed": 4.59,
+    "spin_rad_s": 15.1,
+    "t_rel": 0.001,
+    "t_first_touch": 0.8335416666666667,
+    "t_inside": 0.841875,
+    "t_near": 0.8335416666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6102083333333335,
+    "credit": 1.0,
+    "flight_s": 0.832,
+    "stage_max_offset_m": 0.246,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.585,
+     0.137,
+     0.217
+    ],
+    "kind": "success"
+   },
+   "42": {
+    "release_p": [
+     2.098,
+     -0.197,
+     0.748
+    ],
+    "v0": [
+     -2.555,
+     0.432,
+     2.812
+    ],
+    "speed": 3.82,
+    "spin_rad_s": 45.2,
+    "t_rel": 0.103,
+    "t_first_touch": 0.7877083333333335,
+    "t_inside": 0.7960416666666668,
+    "t_near": 0.7877083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6227083333333336,
+    "credit": 1.0,
+    "flight_s": 0.685,
+    "stage_max_offset_m": 0.139,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.458,
+     0.097,
+     0.216
+    ],
+    "kind": "success"
+   },
+   "43": {
+    "release_p": [
+     2.284,
+     -0.316,
+     0.421
+    ],
+    "v0": [
+     -2.317,
+     0.26,
+     3.673
+    ],
+    "speed": 4.35,
+    "spin_rad_s": 18.3,
+    "t_rel": 0.048,
+    "t_first_touch": 0.8085416666666667,
+    "t_inside": 0.8189583333333335,
+    "t_near": 0.8085416666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.256041666666667,
+    "credit": 1.0,
+    "flight_s": 0.761,
+    "stage_max_offset_m": 0.305,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.662,
+     -0.155,
+     0.201
+    ],
+    "kind": "success"
+   },
+   "44": {
+    "release_p": [
+     2.228,
+     -0.111,
+     0.703
+    ],
+    "v0": [
+     -2.882,
+     -0.084,
+     2.302
+    ],
+    "speed": 3.69,
+    "spin_rad_s": 12.8,
+    "t_rel": 0.13,
+    "t_first_touch": 0.7293750000000001,
+    "t_inside": 0.7397916666666667,
+    "t_near": 0.7293750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.418541666666667,
+    "credit": 1.0,
+    "flight_s": 0.599,
+    "stage_max_offset_m": 0.261,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.61,
+     -0.153,
+     0.2
+    ],
+    "kind": "success"
+   },
+   "45": {
+    "release_p": [
+     2.143,
+     0.128,
+     0.353
+    ],
+    "v0": [
+     -2.102,
+     0.077,
+     3.988
+    ],
+    "speed": 4.51,
+    "spin_rad_s": 21.3,
+    "t_rel": 0.099,
+    "t_first_touch": 0.9002083333333334,
+    "t_inside": 0.9106250000000001,
+    "t_near": 0.9002083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.731041666666667,
+    "credit": 1.0,
+    "flight_s": 0.801,
+    "stage_max_offset_m": 0.284,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.624,
+     0.142,
+     0.214
+    ],
+    "kind": "success"
+   },
+   "46": {
+    "release_p": [
+     2.426,
+     -0.114,
+     0.394
+    ],
+    "v0": [
+     -2.358,
+     0.13,
+     4.123
+    ],
+    "speed": 4.75,
+    "spin_rad_s": 34.1,
+    "t_rel": 0.189,
+    "t_first_touch": 1.0252083333333335,
+    "t_inside": 1.0335416666666668,
+    "t_near": 1.0252083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6768750000000003,
+    "credit": 1.0,
+    "flight_s": 0.836,
+    "stage_max_offset_m": 0.293,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.649,
+     -0.01,
+     0.205
+    ],
+    "kind": "success"
+   },
+   "47": {
+    "release_p": [
+     1.905,
+     -0.496,
+     0.333
+    ],
+    "v0": [
+     -1.784,
+     0.587,
+     4.074
+    ],
+    "speed": 4.49,
+    "spin_rad_s": 50.5,
+    "t_rel": 0.132,
+    "t_first_touch": 0.9543750000000001,
+    "t_inside": 0.9627083333333334,
+    "t_near": 0.9543750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.8310416666666667,
+    "credit": 1.0,
+    "flight_s": 0.823,
+    "stage_max_offset_m": 0.192,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.565,
+     -0.093,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "48": {
+    "release_p": [
+     1.841,
+     0.177,
+     0.805
+    ],
+    "v0": [
+     -2.131,
+     -0.275,
+     2.126
+    ],
+    "speed": 3.02,
+    "spin_rad_s": 12.1,
+    "t_rel": 0.05,
+    "t_first_touch": 0.6481250000000001,
+    "t_inside": 0.6585416666666667,
+    "t_near": 0.6481250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.439375,
+    "credit": 1.0,
+    "flight_s": 0.598,
+    "stage_max_offset_m": 0.25,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.647,
+     0.022,
+     0.21
+    ],
+    "kind": "success"
+   },
+   "49": {
+    "release_p": [
+     1.88,
+     -0.34,
+     0.807
+    ],
+    "v0": [
+     -2.147,
+     0.226,
+     2.7
+    ],
+    "speed": 3.46,
+    "spin_rad_s": 37.8,
+    "t_rel": 0.005,
+    "t_first_touch": 0.6981250000000001,
+    "t_inside": 0.7064583333333334,
+    "t_near": 0.6981250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6810416666666668,
+    "credit": 1.0,
+    "flight_s": 0.693,
+    "stage_max_offset_m": 0.193,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.481,
+     -0.165,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "50": {
+    "release_p": [
+     1.973,
+     -0.263,
+     0.665
+    ],
+    "v0": [
+     -1.764,
+     0.416,
+     3.66
+    ],
+    "speed": 4.08,
+    "spin_rad_s": 26.1,
+    "t_rel": 0.163,
+    "t_first_touch": 0.9752083333333335,
+    "t_inside": 0.9835416666666668,
+    "t_near": 0.9752083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7997916666666667,
+    "credit": 1.0,
+    "flight_s": 0.812,
+    "stage_max_offset_m": 0.24,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.631,
+     0.058,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "51": {
+    "release_p": [
+     2.498,
+     -0.149,
+     0.868
+    ],
+    "v0": [
+     -2.567,
+     0.051,
+     3.525
+    ],
+    "speed": 4.36,
+    "spin_rad_s": 16.4,
+    "t_rel": 0.058,
+    "t_first_touch": 0.8960416666666667,
+    "t_inside": 0.9022916666666667,
+    "t_near": 0.8960416666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.901875,
+    "credit": 0.0,
+    "flight_s": 0.838,
+    "stage_max_offset_m": 0.231,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.539,
+     -0.143,
+     0.203
+    ],
+    "kind": "bounceout"
+   },
+   "52": {
+    "release_p": [
+     1.848,
+     -0.146,
+     0.415
+    ],
+    "v0": [
+     -1.817,
+     0.253,
+     3.699
+    ],
+    "speed": 4.13,
+    "spin_rad_s": 4.0,
+    "t_rel": 0.024,
+    "t_first_touch": 0.7856250000000001,
+    "t_inside": 0.7960416666666668,
+    "t_near": 0.7856250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.543541666666667,
+    "credit": 1.0,
+    "flight_s": 0.762,
+    "stage_max_offset_m": 0.186,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.569,
+     0.048,
+     0.213
+    ],
+    "kind": "success"
+   },
+   "53": {
+    "release_p": [
+     1.961,
+     -0.414,
+     0.435
+    ],
+    "v0": [
+     -2.39,
+     0.895,
+     2.636
+    ],
+    "speed": 3.67,
+    "spin_rad_s": 15.6,
+    "t_rel": 0.139,
+    "t_first_touch": 0.7147916666666667,
+    "t_inside": 0.7252083333333335,
+    "t_near": 0.7147916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5539583333333336,
+    "credit": 1.0,
+    "flight_s": 0.576,
+    "stage_max_offset_m": 0.265,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.642,
+     0.071,
+     0.207
+    ],
+    "kind": "success"
+   },
+   "54": {
+    "release_p": [
+     2.321,
+     0.138,
+     0.592
+    ],
+    "v0": [
+     -2.682,
+     -0.332,
+     3.136
+    ],
+    "speed": 4.14,
+    "spin_rad_s": 35.7,
+    "t_rel": 0.011,
+    "t_first_touch": 0.7127083333333334,
+    "t_inside": 0.7210416666666667,
+    "t_near": 0.7127083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.312291666666667,
+    "credit": 1.0,
+    "flight_s": 0.702,
+    "stage_max_offset_m": 0.21,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.578,
+     -0.109,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "55": {
+    "release_p": [
+     1.839,
+     0.199,
+     0.351
+    ],
+    "v0": [
+     -1.994,
+     -0.46,
+     3.153
+    ],
+    "speed": 3.76,
+    "spin_rad_s": 47.6,
+    "t_rel": 0.002,
+    "t_first_touch": 0.6564583333333334,
+    "t_inside": 0.6689583333333334,
+    "t_near": 0.6564583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2477083333333336,
+    "credit": 1.0,
+    "flight_s": 0.654,
+    "stage_max_offset_m": 0.265,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.651,
+     -0.084,
+     0.209
+    ],
+    "kind": "success"
+   },
+   "56": {
+    "release_p": [
+     2.373,
+     0.331,
+     0.312
+    ],
+    "v0": [
+     -3.378,
+     -0.735,
+     3.001
+    ],
+    "speed": 4.58,
+    "spin_rad_s": 3.5,
+    "t_rel": 0.108,
+    "t_first_touch": 0.7022916666666668,
+    "t_inside": 0.7147916666666667,
+    "t_near": 0.7022916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5727083333333334,
+    "credit": 1.0,
+    "flight_s": 0.594,
+    "stage_max_offset_m": 0.198,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.536,
+     -0.073,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "57": {
+    "release_p": [
+     2.204,
+     0.385,
+     0.636
+    ],
+    "v0": [
+     -2.362,
+     -0.758,
+     2.985
+    ],
+    "speed": 3.88,
+    "spin_rad_s": 53.4,
+    "t_rel": 0.102,
+    "t_first_touch": 0.7918750000000001,
+    "t_inside": 0.8127083333333334,
+    "t_near": 0.7918750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4539583333333335,
+    "credit": 1.0,
+    "flight_s": 0.69,
+    "stage_max_offset_m": 0.333,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.702,
+     -0.1,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "58": {
+    "release_p": [
+     2.497,
+     0.014,
+     0.874
+    ],
+    "v0": [
+     -2.888,
+     0.168,
+     3.016
+    ],
+    "speed": 4.18,
+    "spin_rad_s": 21.3,
+    "t_rel": 0.111,
+    "t_first_touch": 0.8668750000000001,
+    "t_inside": 0.8752083333333335,
+    "t_near": 0.8668750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.601875,
+    "credit": 1.0,
+    "flight_s": 0.756,
+    "stage_max_offset_m": 0.215,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.504,
+     0.117,
+     0.214
+    ],
+    "kind": "success"
+   },
+   "59": {
+    "release_p": [
+     1.934,
+     0.144,
+     0.908
+    ],
+    "v0": [
+     -1.802,
+     -0.188,
+     3.403
+    ],
+    "speed": 3.86,
+    "spin_rad_s": 46.6,
+    "t_rel": 0.051,
+    "t_first_touch": 0.8814583333333335,
+    "t_inside": null,
+    "t_near": 0.8814583333333335,
+    "t_table": 1.2939583333333335,
+    "t_floor": 1.8793750000000002,
+    "done_t": 1.8789583333333335,
+    "credit": 0.0,
+    "flight_s": 0.83,
+    "stage_max_offset_m": 0.209,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.582,
+     -0.02,
+     0.212
+    ],
+    "kind": "rim"
+   },
+   "60": {
+    "release_p": [
+     2.274,
+     -0.07,
+     0.828
+    ],
+    "v0": [
+     -3.053,
+     -0.152,
+     2.181
+    ],
+    "speed": 3.76,
+    "spin_rad_s": 46.3,
+    "t_rel": 0.07,
+    "t_first_touch": 0.6939583333333335,
+    "t_inside": 0.7043750000000001,
+    "t_near": 0.6939583333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3622916666666667,
+    "credit": 1.0,
+    "flight_s": 0.624,
+    "stage_max_offset_m": 0.195,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.511,
+     -0.132,
+     0.201
+    ],
+    "kind": "success"
+   },
+   "61": {
+    "release_p": [
+     2.246,
+     0.276,
+     0.494
+    ],
+    "v0": [
+     -2.827,
+     -0.115,
+     3.143
+    ],
+    "speed": 4.23,
+    "spin_rad_s": 16.3,
+    "t_rel": 0.042,
+    "t_first_touch": 0.7189583333333334,
+    "t_inside": 0.7293750000000001,
+    "t_near": 0.7189583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.501875,
+    "credit": 1.0,
+    "flight_s": 0.677,
+    "stage_max_offset_m": 0.245,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.481,
+     0.189,
+     0.217
+    ],
+    "kind": "success"
+   },
+   "62": {
+    "release_p": [
+     1.91,
+     0.413,
+     0.593
+    ],
+    "v0": [
+     -2.554,
+     -0.471,
+     2.751
+    ],
+    "speed": 3.78,
+    "spin_rad_s": 42.8,
+    "t_rel": 0.109,
+    "t_first_touch": 0.7418750000000001,
+    "t_inside": 0.7647916666666668,
+    "t_near": 0.7418750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4581250000000003,
+    "credit": 1.0,
+    "flight_s": 0.633,
+    "stage_max_offset_m": 0.174,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.425,
+     0.114,
+     0.218
+    ],
+    "kind": "success"
+   },
+   "63": {
+    "release_p": [
+     2.471,
+     -0.019,
+     0.541
+    ],
+    "v0": [
+     -2.976,
+     0.116,
+     3.147
+    ],
+    "speed": 4.33,
+    "spin_rad_s": 31.0,
+    "t_rel": 0.124,
+    "t_first_touch": 0.8189583333333335,
+    "t_inside": 0.8272916666666668,
+    "t_near": 0.8189583333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4539583333333335,
+    "credit": 1.0,
+    "flight_s": 0.695,
+    "stage_max_offset_m": 0.245,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.58,
+     0.039,
+     0.205
+    ],
+    "kind": "success"
+   },
+   "64": {
+    "release_p": [
+     2.303,
+     0.135,
+     0.793
+    ],
+    "v0": [
+     -2.087,
+     -0.369,
+     3.637
+    ],
+    "speed": 4.21,
+    "spin_rad_s": 15.9,
+    "t_rel": 0.064,
+    "t_first_touch": 0.904375,
+    "t_inside": 0.9127083333333335,
+    "t_near": 0.904375,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.9539583333333335,
+    "credit": 0.0,
+    "flight_s": 0.841,
+    "stage_max_offset_m": 0.338,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.681,
+     -0.133,
+     0.205
+    ],
+    "kind": "bounceout"
+   },
+   "65": {
+    "release_p": [
+     2.467,
+     -0.475,
+     0.428
+    ],
+    "v0": [
+     -3.098,
+     0.998,
+     3.265
+    ],
+    "speed": 4.61,
+    "spin_rad_s": 47.0,
+    "t_rel": 0.123,
+    "t_first_touch": 0.8064583333333334,
+    "t_inside": null,
+    "t_near": 0.8064583333333334,
+    "t_table": 1.1460416666666668,
+    "t_floor": 1.7210416666666668,
+    "done_t": 1.720625,
+    "credit": 0.0,
+    "flight_s": 0.684,
+    "stage_max_offset_m": 0.314,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.555,
+     0.142,
+     0.212
+    ],
+    "kind": "rim"
+   },
+   "66": {
+    "release_p": [
+     2.005,
+     -0.423,
+     0.83
+    ],
+    "v0": [
+     -1.983,
+     0.443,
+     3.207
+    ],
+    "speed": 3.8,
+    "spin_rad_s": 28.1,
+    "t_rel": 0.196,
+    "t_first_touch": 0.9772916666666668,
+    "t_inside": 0.9856250000000001,
+    "t_near": 0.9772916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.9310416666666668,
+    "credit": 1.0,
+    "flight_s": 0.781,
+    "stage_max_offset_m": 0.216,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.566,
+     -0.094,
+     0.205
+    ],
+    "kind": "success"
+   },
+   "67": {
+    "release_p": [
+     2.17,
+     0.182,
+     0.674
+    ],
+    "v0": [
+     -2.42,
+     -0.02,
+     2.988
+    ],
+    "speed": 3.85,
+    "spin_rad_s": 25.1,
+    "t_rel": 0.103,
+    "t_first_touch": 0.8043750000000001,
+    "t_inside": 0.8147916666666668,
+    "t_near": 0.8043750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3289583333333335,
+    "credit": 1.0,
+    "flight_s": 0.701,
+    "stage_max_offset_m": 0.256,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.6,
+     0.151,
+     0.214
+    ],
+    "kind": "success"
+   },
+   "68": {
+    "release_p": [
+     2.219,
+     -0.05,
+     0.637
+    ],
+    "v0": [
+     -2.074,
+     0.143,
+     3.996
+    ],
+    "speed": 4.5,
+    "spin_rad_s": 30.1,
+    "t_rel": 0.089,
+    "t_first_touch": 0.9606250000000001,
+    "t_inside": 0.9689583333333335,
+    "t_near": 0.9606250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6914583333333333,
+    "credit": 1.0,
+    "flight_s": 0.872,
+    "stage_max_offset_m": 0.212,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.588,
+     0.023,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "69": {
+    "release_p": [
+     2.074,
+     -0.414,
+     0.459
+    ],
+    "v0": [
+     -2.261,
+     0.413,
+     3.564
+    ],
+    "speed": 4.24,
+    "spin_rad_s": 47.6,
+    "t_rel": 0.156,
+    "t_first_touch": 0.9085416666666668,
+    "t_inside": 0.9168750000000001,
+    "t_near": 0.9085416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.8956250000000003,
+    "credit": 0.0,
+    "flight_s": 0.753,
+    "stage_max_offset_m": 0.212,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.493,
+     -0.149,
+     0.202
+    ],
+    "kind": "bounceout"
+   },
+   "70": {
+    "release_p": [
+     2.223,
+     -0.025,
+     0.91
+    ],
+    "v0": [
+     -2.836,
+     0.225,
+     2.181
+    ],
+    "speed": 3.58,
+    "spin_rad_s": 35.0,
+    "t_rel": 0.083,
+    "t_first_touch": 0.7127083333333334,
+    "t_inside": 0.7210416666666667,
+    "t_near": 0.7127083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.445625,
+    "credit": 1.0,
+    "flight_s": 0.63,
+    "stage_max_offset_m": 0.202,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.559,
+     0.116,
+     0.212
+    ],
+    "kind": "success"
+   },
+   "71": {
+    "release_p": [
+     1.875,
+     0.058,
+     0.858
+    ],
+    "v0": [
+     -2.042,
+     0.116,
+     3.143
+    ],
+    "speed": 3.75,
+    "spin_rad_s": 62.5,
+    "t_rel": 0.147,
+    "t_first_touch": 0.9127083333333335,
+    "t_inside": 0.9210416666666668,
+    "t_near": 0.9127083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6477083333333336,
+    "credit": 1.0,
+    "flight_s": 0.765,
+    "stage_max_offset_m": 0.168,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.434,
+     0.103,
+     0.221
+    ],
+    "kind": "success"
+   },
+   "72": {
+    "release_p": [
+     1.895,
+     -0.214,
+     0.679
+    ],
+    "v0": [
+     -1.972,
+     0.449,
+     3.131
+    ],
+    "speed": 3.73,
+    "spin_rad_s": 26.5,
+    "t_rel": 0.138,
+    "t_first_touch": 0.8627083333333334,
+    "t_inside": 0.8710416666666667,
+    "t_near": 0.8627083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6539583333333336,
+    "credit": 1.0,
+    "flight_s": 0.725,
+    "stage_max_offset_m": 0.187,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.554,
+     0.077,
+     0.213
+    ],
+    "kind": "success"
+   },
+   "73": {
+    "release_p": [
+     2.274,
+     0.233,
+     0.665
+    ],
+    "v0": [
+     -2.434,
+     -0.051,
+     2.975
+    ],
+    "speed": 3.84,
+    "spin_rad_s": 16.5,
+    "t_rel": 0.134,
+    "t_first_touch": 0.8314583333333334,
+    "t_inside": 0.8460416666666668,
+    "t_near": 0.8314583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.445625,
+    "credit": 1.0,
+    "flight_s": 0.697,
+    "stage_max_offset_m": 0.356,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.71,
+     0.173,
+     0.212
+    ],
+    "kind": "success"
+   },
+   "74": {
+    "release_p": [
+     1.864,
+     -0.416,
+     0.623
+    ],
+    "v0": [
+     -2.383,
+     0.742,
+     2.65
+    ],
+    "speed": 3.64,
+    "spin_rad_s": 23.9,
+    "t_rel": 0.137,
+    "t_first_touch": 0.7710416666666667,
+    "t_inside": 0.779375,
+    "t_near": 0.7710416666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.637291666666667,
+    "credit": 1.0,
+    "flight_s": 0.634,
+    "stage_max_offset_m": 0.137,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.447,
+     0.061,
+     0.212
+    ],
+    "kind": "success"
+   },
+   "75": {
+    "release_p": [
+     2.317,
+     -0.335,
+     0.765
+    ],
+    "v0": [
+     -2.348,
+     0.643,
+     3.362
+    ],
+    "speed": 4.15,
+    "spin_rad_s": 44.7,
+    "t_rel": 0.173,
+    "t_first_touch": 0.9502083333333334,
+    "t_inside": null,
+    "t_near": 0.9502083333333334,
+    "t_table": 1.354375,
+    "t_floor": 1.9377083333333336,
+    "done_t": 1.9372916666666669,
+    "credit": 0.0,
+    "flight_s": 0.777,
+    "stage_max_offset_m": 0.308,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.624,
+     0.12,
+     0.211
+    ],
+    "kind": "rim"
+   },
+   "76": {
+    "release_p": [
+     2.131,
+     -0.26,
+     0.605
+    ],
+    "v0": [
+     -2.362,
+     0.562,
+     3.151
+    ],
+    "speed": 3.98,
+    "spin_rad_s": 55.0,
+    "t_rel": 0.014,
+    "t_first_touch": 0.7272916666666668,
+    "t_inside": 0.7356250000000001,
+    "t_near": 0.7272916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6435416666666667,
+    "credit": 1.0,
+    "flight_s": 0.713,
+    "stage_max_offset_m": 0.179,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.559,
+     0.068,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "77": {
+    "release_p": [
+     2.404,
+     0.084,
+     0.815
+    ],
+    "v0": [
+     -2.644,
+     0.016,
+     2.616
+    ],
+    "speed": 3.72,
+    "spin_rad_s": 44.3,
+    "t_rel": 0.073,
+    "t_first_touch": 0.7522916666666668,
+    "t_inside": 0.7606250000000001,
+    "t_near": 0.7522916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.508125,
+    "credit": 1.0,
+    "flight_s": 0.679,
+    "stage_max_offset_m": 0.344,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.732,
+     0.056,
+     0.207
+    ],
+    "kind": "success"
+   },
+   "78": {
+    "release_p": [
+     2.458,
+     -0.278,
+     0.554
+    ],
+    "v0": [
+     -2.592,
+     0.313,
+     3.453
+    ],
+    "speed": 4.33,
+    "spin_rad_s": 2.0,
+    "t_rel": 0.11,
+    "t_first_touch": 0.8627083333333334,
+    "t_inside": 0.873125,
+    "t_near": 0.8627083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6289583333333333,
+    "credit": 1.0,
+    "flight_s": 0.752,
+    "stage_max_offset_m": 0.277,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.665,
+     -0.059,
+     0.202
+    ],
+    "kind": "success"
+   },
+   "79": {
+    "release_p": [
+     2.388,
+     0.405,
+     0.971
+    ],
+    "v0": [
+     -3.26,
+     -0.577,
+     1.807
+    ],
+    "speed": 3.77,
+    "spin_rad_s": 11.3,
+    "t_rel": 0.112,
+    "t_first_touch": 0.7064583333333334,
+    "t_inside": 0.7210416666666667,
+    "t_near": 0.7064583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.387291666666667,
+    "credit": 1.0,
+    "flight_s": 0.594,
+    "stage_max_offset_m": 0.234,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.61,
+     0.083,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "80": {
+    "release_p": [
+     2.064,
+     -0.407,
+     0.469
+    ],
+    "v0": [
+     -2.353,
+     0.607,
+     3.075
+    ],
+    "speed": 3.92,
+    "spin_rad_s": 27.0,
+    "t_rel": 0.141,
+    "t_first_touch": 0.7981250000000001,
+    "t_inside": 0.8085416666666667,
+    "t_near": 0.7981250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.476875,
+    "credit": 1.0,
+    "flight_s": 0.657,
+    "stage_max_offset_m": 0.203,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.592,
+     -0.019,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "81": {
+    "release_p": [
+     2.136,
+     -0.102,
+     0.965
+    ],
+    "v0": [
+     -2.616,
+     0.043,
+     2.458
+    ],
+    "speed": 3.59,
+    "spin_rad_s": 1.1,
+    "t_rel": 0.043,
+    "t_first_touch": 0.7356250000000001,
+    "t_inside": 0.7439583333333334,
+    "t_near": 0.7356250000000001,
+    "t_table": 1.1772916666666668,
+    "t_floor": 2.1106249999999998,
+    "done_t": 2.1102083333333335,
+    "credit": 0.0,
+    "flight_s": 0.692,
+    "stage_max_offset_m": 0.163,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.464,
+     -0.085,
+     0.206
+    ],
+    "kind": "bounceout"
+   },
+   "82": {
+    "release_p": [
+     2.31,
+     -0.254,
+     0.54
+    ],
+    "v0": [
+     -2.86,
+     0.648,
+     2.914
+    ],
+    "speed": 4.13,
+    "spin_rad_s": 41.7,
+    "t_rel": 0.199,
+    "t_first_touch": 0.8606250000000001,
+    "t_inside": null,
+    "t_near": 0.8606250000000001,
+    "t_table": 1.2647916666666668,
+    "t_floor": 1.8418750000000002,
+    "done_t": 1.8414583333333334,
+    "credit": 0.0,
+    "flight_s": 0.661,
+    "stage_max_offset_m": 0.249,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.582,
+     0.113,
+     0.21
+    ],
+    "kind": "rim"
+   },
+   "83": {
+    "release_p": [
+     2.239,
+     -0.375,
+     0.751
+    ],
+    "v0": [
+     -2.084,
+     0.418,
+     3.669
+    ],
+    "speed": 4.24,
+    "spin_rad_s": 62.7,
+    "t_rel": 0.046,
+    "t_first_touch": 0.8772916666666668,
+    "t_inside": 0.8835416666666668,
+    "t_near": 0.8772916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.312291666666667,
+    "credit": 1.0,
+    "flight_s": 0.832,
+    "stage_max_offset_m": 0.254,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.617,
+     -0.13,
+     0.204
+    ],
+    "kind": "success"
+   },
+   "84": {
+    "release_p": [
+     2.193,
+     0.015,
+     0.501
+    ],
+    "v0": [
+     -2.841,
+     -0.187,
+     2.935
+    ],
+    "speed": 4.09,
+    "spin_rad_s": 58.4,
+    "t_rel": 0.13,
+    "t_first_touch": 0.7627083333333334,
+    "t_inside": 0.7731250000000001,
+    "t_near": 0.7627083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4893750000000003,
+    "credit": 1.0,
+    "flight_s": 0.633,
+    "stage_max_offset_m": 0.198,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.5,
+     -0.128,
+     0.203
+    ],
+    "kind": "success"
+   },
+   "85": {
+    "release_p": [
+     2.061,
+     0.225,
+     0.577
+    ],
+    "v0": [
+     -2.165,
+     -0.37,
+     3.198
+    ],
+    "speed": 3.88,
+    "spin_rad_s": 51.0,
+    "t_rel": 0.153,
+    "t_first_touch": 0.8814583333333335,
+    "t_inside": 0.9127083333333335,
+    "t_near": 0.8814583333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.751875,
+    "credit": 1.0,
+    "flight_s": 0.728,
+    "stage_max_offset_m": 0.27,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.654,
+     -0.041,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "86": {
+    "release_p": [
+     2.418,
+     -0.453,
+     0.979
+    ],
+    "v0": [
+     -2.467,
+     0.569,
+     3.453
+    ],
+    "speed": 4.28,
+    "spin_rad_s": 54.6,
+    "t_rel": 0.042,
+    "t_first_touch": 0.8793750000000001,
+    "t_inside": 0.8877083333333334,
+    "t_near": 0.8793750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.633125,
+    "credit": 1.0,
+    "flight_s": 0.838,
+    "stage_max_offset_m": 0.162,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.536,
+     0.045,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "87": {
+    "release_p": [
+     1.883,
+     0.034,
+     0.456
+    ],
+    "v0": [
+     -1.575,
+     -0.142,
+     4.05
+    ],
+    "speed": 4.35,
+    "spin_rad_s": 37.4,
+    "t_rel": 0.108,
+    "t_first_touch": 0.9502083333333334,
+    "t_inside": 0.9647916666666667,
+    "t_near": 0.9502083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7977083333333335,
+    "credit": 1.0,
+    "flight_s": 0.842,
+    "stage_max_offset_m": 0.311,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.689,
+     -0.065,
+     0.208
+    ],
+    "kind": "success"
+   },
+   "88": {
+    "release_p": [
+     2.148,
+     -0.321,
+     0.586
+    ],
+    "v0": [
+     -1.997,
+     0.47,
+     3.83
+    ],
+    "speed": 4.34,
+    "spin_rad_s": 47.4,
+    "t_rel": 0.111,
+    "t_first_touch": 0.9481250000000001,
+    "t_inside": 0.9606250000000001,
+    "t_near": 0.9481250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.651875,
+    "credit": 1.0,
+    "flight_s": 0.837,
+    "stage_max_offset_m": 0.258,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.648,
+     0.067,
+     0.21
+    ],
+    "kind": "success"
+   },
+   "89": {
+    "release_p": [
+     1.89,
+     -0.357,
+     0.786
+    ],
+    "v0": [
+     -1.715,
+     0.513,
+     3.388
+    ],
+    "speed": 3.83,
+    "spin_rad_s": 27.7,
+    "t_rel": 0.008,
+    "t_first_touch": 0.8085416666666667,
+    "t_inside": 0.8168750000000001,
+    "t_near": 0.8085416666666667,
+    "t_table": 1.2564583333333335,
+    "t_floor": null,
+    "done_t": 2.843541666666667,
+    "credit": 0.0,
+    "flight_s": 0.8,
+    "stage_max_offset_m": 0.212,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.611,
+     0.003,
+     0.21
+    ],
+    "kind": "bounceout"
+   },
+   "90": {
+    "release_p": [
+     1.85,
+     0.368,
+     0.741
+    ],
+    "v0": [
+     -1.572,
+     -0.634,
+     3.918
+    ],
+    "speed": 4.27,
+    "spin_rad_s": 49.8,
+    "t_rel": 0.013,
+    "t_first_touch": 0.8856250000000001,
+    "t_inside": 0.8939583333333334,
+    "t_near": 0.8856250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5497916666666667,
+    "credit": 1.0,
+    "flight_s": 0.873,
+    "stage_max_offset_m": 0.273,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.567,
+     -0.183,
+     0.213
+    ],
+    "kind": "success"
+   },
+   "91": {
+    "release_p": [
+     1.888,
+     -0.053,
+     0.811
+    ],
+    "v0": [
+     -1.93,
+     0.258,
+     2.884
+    ],
+    "speed": 3.48,
+    "spin_rad_s": 18.5,
+    "t_rel": 0.027,
+    "t_first_touch": 0.7439583333333334,
+    "t_inside": 0.7522916666666668,
+    "t_near": 0.7439583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6393750000000002,
+    "credit": 1.0,
+    "flight_s": 0.717,
+    "stage_max_offset_m": 0.223,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.593,
+     0.109,
+     0.215
+    ],
+    "kind": "success"
+   },
+   "92": {
+    "release_p": [
+     2.098,
+     -0.344,
+     0.794
+    ],
+    "v0": [
+     -2.531,
+     0.452,
+     2.789
+    ],
+    "speed": 3.79,
+    "spin_rad_s": 53.3,
+    "t_rel": 0.157,
+    "t_first_touch": 0.8564583333333334,
+    "t_inside": 0.8668750000000001,
+    "t_near": 0.8564583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.8039583333333336,
+    "credit": 1.0,
+    "flight_s": 0.7,
+    "stage_max_offset_m": 0.165,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.437,
+     -0.082,
+     0.205
+    ],
+    "kind": "success"
+   },
+   "93": {
+    "release_p": [
+     2.362,
+     0.275,
+     0.313
+    ],
+    "v0": [
+     -3.359,
+     -0.389,
+     2.746
+    ],
+    "speed": 4.36,
+    "spin_rad_s": 53.1,
+    "t_rel": 0.142,
+    "t_first_touch": 0.6897916666666667,
+    "t_inside": 0.7147916666666667,
+    "t_near": 0.6897916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.543541666666667,
+    "credit": 1.0,
+    "flight_s": 0.547,
+    "stage_max_offset_m": 0.27,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.658,
+     0.069,
+     0.209
+    ],
+    "kind": "success"
+   },
+   "94": {
+    "release_p": [
+     1.967,
+     0.419,
+     0.639
+    ],
+    "v0": [
+     -2.301,
+     -0.825,
+     2.898
+    ],
+    "speed": 3.79,
+    "spin_rad_s": 50.4,
+    "t_rel": 0.151,
+    "t_first_touch": 0.8147916666666668,
+    "t_inside": 0.8252083333333334,
+    "t_near": 0.8147916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.695625,
+    "credit": 1.0,
+    "flight_s": 0.663,
+    "stage_max_offset_m": 0.215,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.535,
+     -0.103,
+     0.211
+    ],
+    "kind": "success"
+   },
+   "95": {
+    "release_p": [
+     2.311,
+     -0.191,
+     0.321
+    ],
+    "v0": [
+     -2.86,
+     0.038,
+     3.443
+    ],
+    "speed": 4.48,
+    "spin_rad_s": 31.2,
+    "t_rel": 0.145,
+    "t_first_touch": 0.8231250000000001,
+    "t_inside": 0.8335416666666667,
+    "t_near": 0.8231250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6102083333333335,
+    "credit": 1.0,
+    "flight_s": 0.678,
+    "stage_max_offset_m": 0.228,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.502,
+     -0.151,
+     0.2
+    ],
+    "kind": "success"
+   },
+   "96": {
+    "release_p": [
+     2.286,
+     0.183,
+     0.89
+    ],
+    "v0": [
+     -2.945,
+     0.014,
+     2.304
+    ],
+    "speed": 3.74,
+    "spin_rad_s": 54.3,
+    "t_rel": 0.138,
+    "t_first_touch": 0.7752083333333334,
+    "t_inside": 0.8064583333333334,
+    "t_near": 0.7752083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.406041666666667,
+    "credit": 1.0,
+    "flight_s": 0.638,
+    "stage_max_offset_m": 0.25,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.54,
+     0.189,
+     0.216
+    ],
+    "kind": "success"
+   },
+   "97": {
+    "release_p": [
+     1.857,
+     -0.212,
+     0.339
+    ],
+    "v0": [
+     -1.594,
+     0.314,
+     4.437
+    ],
+    "speed": 4.73,
+    "spin_rad_s": 27.0,
+    "t_rel": 0.079,
+    "t_first_touch": 0.9606250000000001,
+    "t_inside": 0.9689583333333335,
+    "t_near": 0.9606250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7039583333333335,
+    "credit": 1.0,
+    "flight_s": 0.882,
+    "stage_max_offset_m": 0.217,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.604,
+     0.073,
+     0.214
+    ],
+    "kind": "success"
+   },
+   "98": {
+    "release_p": [
+     2.417,
+     -0.276,
+     0.5
+    ],
+    "v0": [
+     -2.33,
+     0.143,
+     3.819
+    ],
+    "speed": 4.48,
+    "spin_rad_s": 0.7,
+    "t_rel": 0.16,
+    "t_first_touch": 0.966875,
+    "t_inside": 0.9752083333333335,
+    "t_near": 0.966875,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.668541666666667,
+    "credit": 1.0,
+    "flight_s": 0.807,
+    "stage_max_offset_m": 0.34,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.693,
+     -0.159,
+     0.201
+    ],
+    "kind": "success"
+   },
+   "99": {
+    "release_p": [
+     2.358,
+     -0.464,
+     0.544
+    ],
+    "v0": [
+     -2.717,
+     0.367,
+     3.172
+    ],
+    "speed": 4.19,
+    "spin_rad_s": 61.4,
+    "t_rel": 0.181,
+    "t_first_touch": 0.8814583333333335,
+    "t_inside": null,
+    "t_near": 0.8814583333333335,
+    "t_table": 1.3106250000000002,
+    "t_floor": 2.4522916666666665,
+    "done_t": 2.4518750000000002,
+    "credit": 0.0,
+    "flight_s": 0.701,
+    "stage_max_offset_m": 0.296,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.578,
+     -0.235,
+     0.198
+    ],
+    "kind": "rim"
+   }
+  },
+  "expert": {
+   "0": {
+    "release_p": [
+     2.087,
+     -0.291,
+     0.68
+    ],
+    "v0": [
+     -1.834,
+     0.422,
+     3.775
+    ],
+    "speed": 4.22,
+    "spin_rad_s": 49.2,
+    "t_rel": 0.084,
+    "t_first_touch": 0.9272916666666667,
+    "t_inside": null,
+    "t_near": 0.9272916666666667,
+    "t_table": 1.3418750000000002,
+    "t_floor": 2.5189583333333334,
+    "done_t": 2.5185416666666667,
+    "credit": 0.0,
+    "flight_s": 0.844,
+    "stage_max_offset_m": 0.263,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.66,
+     0.036,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "1": {
+    "release_p": [
+     2.038,
+     0.476,
+     0.515
+    ],
+    "v0": [
+     -2.128,
+     -0.491,
+     3.58
+    ],
+    "speed": 4.19,
+    "spin_rad_s": 41.0,
+    "t_rel": 0.155,
+    "t_first_touch": 0.9127083333333335,
+    "t_inside": 0.9231250000000001,
+    "t_near": 0.9127083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5477083333333335,
+    "credit": 1.0,
+    "flight_s": 0.758,
+    "stage_max_offset_m": 0.178,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.525,
+     0.126,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "2": {
+    "release_p": [
+     2.082,
+     0.353,
+     0.428
+    ],
+    "v0": [
+     -1.996,
+     -0.245,
+     4.231
+    ],
+    "speed": 4.68,
+    "spin_rad_s": 9.1,
+    "t_rel": 0.088,
+    "t_first_touch": 0.9460416666666668,
+    "t_inside": 0.9543750000000001,
+    "t_near": 0.9460416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.406041666666667,
+    "credit": 1.0,
+    "flight_s": 0.858,
+    "stage_max_offset_m": 0.193,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.507,
+     0.16,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "3": {
+    "release_p": [
+     2.247,
+     0.08,
+     0.663
+    ],
+    "v0": [
+     -2.035,
+     0.098,
+     3.873
+    ],
+    "speed": 4.38,
+    "spin_rad_s": 60.1,
+    "t_rel": 0.002,
+    "t_first_touch": 0.8564583333333334,
+    "t_inside": null,
+    "t_near": 0.8564583333333334,
+    "t_table": 1.2814583333333334,
+    "t_floor": 2.3897916666666665,
+    "done_t": 2.3914583333333335,
+    "credit": 0.0,
+    "flight_s": 0.855,
+    "stage_max_offset_m": 0.297,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.653,
+     0.156,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "4": {
+    "release_p": [
+     1.877,
+     -0.331,
+     0.686
+    ],
+    "v0": [
+     -1.676,
+     0.224,
+     3.575
+    ],
+    "speed": 3.95,
+    "spin_rad_s": 38.9,
+    "t_rel": 0.097,
+    "t_first_touch": 0.9085416666666668,
+    "t_inside": 0.9189583333333334,
+    "t_near": 0.9085416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.324791666666667,
+    "credit": 1.0,
+    "flight_s": 0.812,
+    "stage_max_offset_m": 0.27,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.616,
+     -0.162,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "5": {
+    "release_p": [
+     2.395,
+     -0.091,
+     0.966
+    ],
+    "v0": [
+     -2.997,
+     -0.101,
+     2.607
+    ],
+    "speed": 3.97,
+    "spin_rad_s": 1.8,
+    "t_rel": 0.193,
+    "t_first_touch": 0.904375,
+    "t_inside": 0.9127083333333335,
+    "t_near": 0.904375,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4518750000000002,
+    "credit": 1.0,
+    "flight_s": 0.711,
+    "stage_max_offset_m": 0.16,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.427,
+     -0.157,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "6": {
+    "release_p": [
+     1.898,
+     0.2,
+     0.948
+    ],
+    "v0": [
+     -1.791,
+     -0.07,
+     3.544
+    ],
+    "speed": 3.97,
+    "spin_rad_s": 37.9,
+    "t_rel": 0.182,
+    "t_first_touch": 1.0460416666666668,
+    "t_inside": 1.0793750000000002,
+    "t_near": 1.0460416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5518750000000003,
+    "credit": 1.0,
+    "flight_s": 0.864,
+    "stage_max_offset_m": 0.159,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.47,
+     0.142,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "7": {
+    "release_p": [
+     2.315,
+     0.47,
+     0.338
+    ],
+    "v0": [
+     -2.325,
+     -0.648,
+     3.811
+    ],
+    "speed": 4.51,
+    "spin_rad_s": 60.4,
+    "t_rel": 0.164,
+    "t_first_touch": 0.8981250000000001,
+    "t_inside": 0.9085416666666668,
+    "t_near": 0.8981250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5414583333333334,
+    "credit": 1.0,
+    "flight_s": 0.734,
+    "stage_max_offset_m": 0.293,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.693,
+     0.017,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "8": {
+    "release_p": [
+     2.332,
+     0.273,
+     0.558
+    ],
+    "v0": [
+     -2.538,
+     -0.354,
+     3.239
+    ],
+    "speed": 4.13,
+    "spin_rad_s": 59.7,
+    "t_rel": 0.041,
+    "t_first_touch": 0.7543750000000001,
+    "t_inside": null,
+    "t_near": 0.7543750000000001,
+    "t_table": 1.1210416666666667,
+    "t_floor": 1.7064583333333334,
+    "done_t": 1.7060416666666667,
+    "credit": 0.0,
+    "flight_s": 0.714,
+    "stage_max_offset_m": 0.247,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.643,
+     0.038,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "9": {
+    "release_p": [
+     2.156,
+     0.063,
+     0.737
+    ],
+    "v0": [
+     -2.714,
+     -0.193,
+     2.102
+    ],
+    "speed": 3.44,
+    "spin_rad_s": 15.4,
+    "t_rel": 0.085,
+    "t_first_touch": 0.654375,
+    "t_inside": 0.6647916666666668,
+    "t_near": 0.654375,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 1.9643750000000002,
+    "credit": 1.0,
+    "flight_s": 0.57,
+    "stage_max_offset_m": 0.28,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.676,
+     -0.042,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "10": {
+    "release_p": [
+     2.498,
+     -0.011,
+     0.44
+    ],
+    "v0": [
+     -2.661,
+     0.019,
+     3.791
+    ],
+    "speed": 4.63,
+    "spin_rad_s": 48.2,
+    "t_rel": 0.05,
+    "t_first_touch": 0.8377083333333334,
+    "t_inside": 1.2793750000000002,
+    "t_near": 0.8377083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.620625,
+    "credit": 1.0,
+    "flight_s": 0.787,
+    "stage_max_offset_m": 0.192,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.592,
+     0.001,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "11": {
+    "release_p": [
+     1.838,
+     0.152,
+     0.8
+    ],
+    "v0": [
+     -2.107,
+     -0.292,
+     2.12
+    ],
+    "speed": 3.0,
+    "spin_rad_s": 43.7,
+    "t_rel": 0.089,
+    "t_first_touch": 0.6710416666666668,
+    "t_inside": 0.6814583333333334,
+    "t_near": 0.6710416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.133125,
+    "credit": 1.0,
+    "flight_s": 0.582,
+    "stage_max_offset_m": 0.241,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.64,
+     -0.014,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "12": {
+    "release_p": [
+     2.403,
+     0.387,
+     0.313
+    ],
+    "v0": [
+     -3.195,
+     -0.682,
+     3.113
+    ],
+    "speed": 4.51,
+    "spin_rad_s": 48.9,
+    "t_rel": 0.168,
+    "t_first_touch": 0.7689583333333334,
+    "t_inside": null,
+    "t_near": 0.7689583333333334,
+    "t_table": 1.1106250000000002,
+    "t_floor": 1.6897916666666668,
+    "done_t": 1.689375,
+    "credit": 0.0,
+    "flight_s": 0.601,
+    "stage_max_offset_m": 0.174,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.574,
+     -0.003,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "13": {
+    "release_p": [
+     2.014,
+     -0.156,
+     0.53
+    ],
+    "v0": [
+     -2.217,
+     0.398,
+     3.021
+    ],
+    "speed": 3.77,
+    "spin_rad_s": 55.5,
+    "t_rel": 0.045,
+    "t_first_touch": 0.7043750000000001,
+    "t_inside": 0.7147916666666667,
+    "t_near": 0.7043750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2310416666666666,
+    "credit": 1.0,
+    "flight_s": 0.659,
+    "stage_max_offset_m": 0.243,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.624,
+     0.093,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "14": {
+    "release_p": [
+     2.113,
+     0.296,
+     0.745
+    ],
+    "v0": [
+     -2.295,
+     -0.156,
+     2.817
+    ],
+    "speed": 3.64,
+    "spin_rad_s": 1.6,
+    "t_rel": 0.199,
+    "t_first_touch": 0.8897916666666668,
+    "t_inside": 0.8981250000000001,
+    "t_near": 0.8897916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.689375,
+    "credit": 1.0,
+    "flight_s": 0.691,
+    "stage_max_offset_m": 0.289,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.614,
+     0.194,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "15": {
+    "release_p": [
+     2.233,
+     -0.019,
+     0.993
+    ],
+    "v0": [
+     -2.856,
+     0.079,
+     2.118
+    ],
+    "speed": 3.56,
+    "spin_rad_s": 44.5,
+    "t_rel": 0.194,
+    "t_first_touch": 0.8439583333333334,
+    "t_inside": null,
+    "t_near": 0.8439583333333334,
+    "t_table": 1.2085416666666668,
+    "t_floor": 1.7835416666666668,
+    "done_t": 1.783125,
+    "credit": 0.0,
+    "flight_s": 0.65,
+    "stage_max_offset_m": 0.111,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.506,
+     0.029,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "16": {
+    "release_p": [
+     2.226,
+     -0.127,
+     0.851
+    ],
+    "v0": [
+     -2.235,
+     -0.08,
+     3.386
+    ],
+    "speed": 4.06,
+    "spin_rad_s": 50.5,
+    "t_rel": 0.034,
+    "t_first_touch": 0.8585416666666668,
+    "t_inside": 0.8668750000000001,
+    "t_near": 0.8585416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.508125,
+    "credit": 1.0,
+    "flight_s": 0.824,
+    "stage_max_offset_m": 0.24,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.551,
+     -0.186,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "17": {
+    "release_p": [
+     1.983,
+     0.303,
+     0.411
+    ],
+    "v0": [
+     -1.875,
+     -0.605,
+     3.783
+    ],
+    "speed": 4.27,
+    "spin_rad_s": 18.5,
+    "t_rel": 0.056,
+    "t_first_touch": 0.8210416666666668,
+    "t_inside": 0.8293750000000001,
+    "t_near": 0.8210416666666668,
+    "t_table": null,
+    "t_floor": 1.633541666666667,
+    "done_t": 1.6331250000000002,
+    "credit": 0.0,
+    "flight_s": 0.765,
+    "stage_max_offset_m": 0.273,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.639,
+     -0.131,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "18": {
+    "release_p": [
+     2.242,
+     -0.328,
+     0.353
+    ],
+    "v0": [
+     -2.432,
+     0.732,
+     3.337
+    ],
+    "speed": 4.19,
+    "spin_rad_s": 16.6,
+    "t_rel": 0.083,
+    "t_first_touch": 0.7564583333333335,
+    "t_inside": 0.7668750000000001,
+    "t_near": 0.7564583333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3935416666666667,
+    "credit": 1.0,
+    "flight_s": 0.674,
+    "stage_max_offset_m": 0.344,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.718,
+     0.131,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "19": {
+    "release_p": [
+     1.936,
+     -0.232,
+     0.656
+    ],
+    "v0": [
+     -2.531,
+     0.075,
+     2.18
+    ],
+    "speed": 3.34,
+    "spin_rad_s": 12.4,
+    "t_rel": 0.146,
+    "t_first_touch": 0.7064583333333334,
+    "t_inside": 0.7189583333333334,
+    "t_near": 0.7064583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3977083333333336,
+    "credit": 1.0,
+    "flight_s": 0.56,
+    "stage_max_offset_m": 0.258,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.573,
+     -0.191,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "20": {
+    "release_p": [
+     2.036,
+     -0.107,
+     0.435
+    ],
+    "v0": [
+     -2.341,
+     -0.029,
+     3.183
+    ],
+    "speed": 3.95,
+    "spin_rad_s": 24.0,
+    "t_rel": 0.115,
+    "t_first_touch": 0.7877083333333335,
+    "t_inside": 0.7981250000000001,
+    "t_near": 0.7877083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4289583333333336,
+    "credit": 1.0,
+    "flight_s": 0.672,
+    "stage_max_offset_m": 0.205,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.561,
+     -0.126,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "21": {
+    "release_p": [
+     2.262,
+     0.219,
+     0.665
+    ],
+    "v0": [
+     -2.381,
+     -0.323,
+     3.265
+    ],
+    "speed": 4.05,
+    "spin_rad_s": 4.9,
+    "t_rel": 0.106,
+    "t_first_touch": 0.8502083333333335,
+    "t_inside": 0.8585416666666668,
+    "t_near": 0.8502083333333335,
+    "t_table": 1.5356250000000002,
+    "t_floor": null,
+    "done_t": 2.9039583333333336,
+    "credit": 0.0,
+    "flight_s": 0.744,
+    "stage_max_offset_m": 0.213,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.613,
+     -0.004,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "22": {
+    "release_p": [
+     2.013,
+     -0.204,
+     0.796
+    ],
+    "v0": [
+     -1.847,
+     0.331,
+     3.449
+    ],
+    "speed": 3.93,
+    "spin_rad_s": 39.8,
+    "t_rel": 0.035,
+    "t_first_touch": 0.8439583333333334,
+    "t_inside": null,
+    "t_near": 0.8439583333333334,
+    "t_table": 1.191875,
+    "t_floor": 1.996041666666667,
+    "done_t": 1.9956250000000002,
+    "credit": 0.0,
+    "flight_s": 0.809,
+    "stage_max_offset_m": 0.224,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.619,
+     0.045,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "23": {
+    "release_p": [
+     1.954,
+     0.208,
+     0.458
+    ],
+    "v0": [
+     -1.936,
+     -0.453,
+     3.508
+    ],
+    "speed": 4.03,
+    "spin_rad_s": 5.0,
+    "t_rel": 0.187,
+    "t_first_touch": 0.9189583333333334,
+    "t_inside": 0.9272916666666667,
+    "t_near": 0.9189583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.6977083333333334,
+    "credit": 1.0,
+    "flight_s": 0.732,
+    "stage_max_offset_m": 0.245,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.622,
+     -0.104,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "24": {
+    "release_p": [
+     2.023,
+     0.124,
+     0.586
+    ],
+    "v0": [
+     -2.043,
+     -0.011,
+     3.254
+    ],
+    "speed": 3.84,
+    "spin_rad_s": 32.2,
+    "t_rel": 0.063,
+    "t_first_touch": 0.7918750000000001,
+    "t_inside": 0.8002083333333334,
+    "t_near": 0.7918750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.383125,
+    "credit": 1.0,
+    "flight_s": 0.729,
+    "stage_max_offset_m": 0.26,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.633,
+     0.116,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "25": {
+    "release_p": [
+     2.372,
+     0.1,
+     0.332
+    ],
+    "v0": [
+     -2.973,
+     -0.141,
+     3.231
+    ],
+    "speed": 4.39,
+    "spin_rad_s": 12.6,
+    "t_rel": 0.057,
+    "t_first_touch": 0.6960416666666668,
+    "t_inside": 0.7085416666666667,
+    "t_near": 0.6960416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.276875,
+    "credit": 1.0,
+    "flight_s": 0.639,
+    "stage_max_offset_m": 0.186,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.585,
+     0.016,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "26": {
+    "release_p": [
+     2.086,
+     -0.12,
+     0.542
+    ],
+    "v0": [
+     -1.895,
+     -0.043,
+     3.895
+    ],
+    "speed": 4.33,
+    "spin_rad_s": 42.9,
+    "t_rel": 0.025,
+    "t_first_touch": 0.8585416666666668,
+    "t_inside": 0.8856250000000001,
+    "t_near": 0.8585416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3852083333333334,
+    "credit": 1.0,
+    "flight_s": 0.834,
+    "stage_max_offset_m": 0.283,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.638,
+     -0.153,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "27": {
+    "release_p": [
+     2.126,
+     0.304,
+     0.859
+    ],
+    "v0": [
+     -2.293,
+     -0.662,
+     2.809
+    ],
+    "speed": 3.69,
+    "spin_rad_s": 49.6,
+    "t_rel": 0.028,
+    "t_first_touch": 0.7522916666666668,
+    "t_inside": 0.7710416666666667,
+    "t_near": 0.7522916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4414583333333333,
+    "credit": 1.0,
+    "flight_s": 0.724,
+    "stage_max_offset_m": 0.231,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.582,
+     -0.142,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "28": {
+    "release_p": [
+     2.186,
+     -0.282,
+     0.713
+    ],
+    "v0": [
+     -2.28,
+     0.484,
+     3.3
+    ],
+    "speed": 4.04,
+    "spin_rad_s": 13.7,
+    "t_rel": 0.1,
+    "t_first_touch": 0.8564583333333334,
+    "t_inside": 0.8668750000000001,
+    "t_near": 0.8564583333333334,
+    "t_table": 1.5481250000000002,
+    "t_floor": null,
+    "done_t": 2.901875,
+    "credit": 0.0,
+    "flight_s": 0.756,
+    "stage_max_offset_m": 0.187,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.576,
+     0.06,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "29": {
+    "release_p": [
+     2.449,
+     0.425,
+     0.802
+    ],
+    "v0": [
+     -2.553,
+     -0.682,
+     3.065
+    ],
+    "speed": 4.05,
+    "spin_rad_s": 27.0,
+    "t_rel": 0.111,
+    "t_first_touch": 0.8543750000000001,
+    "t_inside": 0.8647916666666667,
+    "t_near": 0.8543750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.308125,
+    "credit": 1.0,
+    "flight_s": 0.743,
+    "stage_max_offset_m": 0.29,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.686,
+     -0.045,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "30": {
+    "release_p": [
+     1.953,
+     -0.449,
+     0.482
+    ],
+    "v0": [
+     -1.826,
+     0.425,
+     4.225
+    ],
+    "speed": 4.62,
+    "spin_rad_s": 55.1,
+    "t_rel": 0.067,
+    "t_first_touch": 0.9168750000000001,
+    "t_inside": 0.9252083333333334,
+    "t_near": 0.9168750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.589375,
+    "credit": 1.0,
+    "flight_s": 0.85,
+    "stage_max_offset_m": 0.145,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.494,
+     -0.109,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "31": {
+    "release_p": [
+     2.484,
+     -0.394,
+     0.55
+    ],
+    "v0": [
+     -2.474,
+     0.346,
+     3.779
+    ],
+    "speed": 4.53,
+    "spin_rad_s": 39.8,
+    "t_rel": 0.029,
+    "t_first_touch": 0.8252083333333334,
+    "t_inside": 0.8335416666666667,
+    "t_near": 0.8252083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5039583333333333,
+    "credit": 1.0,
+    "flight_s": 0.796,
+    "stage_max_offset_m": 0.291,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.656,
+     -0.138,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "32": {
+    "release_p": [
+     2.094,
+     -0.404,
+     0.73
+    ],
+    "v0": [
+     -2.08,
+     0.449,
+     3.167
+    ],
+    "speed": 3.82,
+    "spin_rad_s": 22.6,
+    "t_rel": 0.197,
+    "t_first_touch": 0.9377083333333335,
+    "t_inside": 0.9460416666666668,
+    "t_near": 0.9377083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.7289583333333334,
+    "credit": 1.0,
+    "flight_s": 0.741,
+    "stage_max_offset_m": 0.261,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.645,
+     -0.092,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "33": {
+    "release_p": [
+     1.97,
+     -0.221,
+     0.982
+    ],
+    "v0": [
+     -2.365,
+     0.2,
+     1.888
+    ],
+    "speed": 3.03,
+    "spin_rad_s": 21.6,
+    "t_rel": 0.053,
+    "t_first_touch": 0.6606250000000001,
+    "t_inside": 0.6710416666666668,
+    "t_near": 0.6606250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3331250000000003,
+    "credit": 1.0,
+    "flight_s": 0.608,
+    "stage_max_offset_m": 0.224,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.598,
+     -0.104,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "34": {
+    "release_p": [
+     2.423,
+     0.107,
+     0.513
+    ],
+    "v0": [
+     -2.479,
+     -0.07,
+     3.58
+    ],
+    "speed": 4.36,
+    "spin_rad_s": 35.6,
+    "t_rel": 0.009,
+    "t_first_touch": 0.7710416666666667,
+    "t_inside": 0.7939583333333334,
+    "t_near": 0.7710416666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2102083333333336,
+    "credit": 1.0,
+    "flight_s": 0.762,
+    "stage_max_offset_m": 0.286,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.68,
+     0.058,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "35": {
+    "release_p": [
+     2.15,
+     0.171,
+     0.778
+    ],
+    "v0": [
+     -2.161,
+     -0.234,
+     3.343
+    ],
+    "speed": 3.99,
+    "spin_rad_s": 59.2,
+    "t_rel": 0.086,
+    "t_first_touch": 0.8647916666666667,
+    "t_inside": null,
+    "t_near": 0.8647916666666667,
+    "t_table": 1.291875,
+    "t_floor": 2.1147916666666666,
+    "done_t": 2.1143750000000003,
+    "credit": 0.0,
+    "flight_s": 0.779,
+    "stage_max_offset_m": 0.166,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.565,
+     -0.002,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "36": {
+    "release_p": [
+     2.221,
+     -0.39,
+     0.66
+    ],
+    "v0": [
+     -2.753,
+     0.698,
+     2.694
+    ],
+    "speed": 3.92,
+    "spin_rad_s": 44.2,
+    "t_rel": 0.096,
+    "t_first_touch": 0.748125,
+    "t_inside": 0.7585416666666668,
+    "t_near": 0.748125,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3789583333333333,
+    "credit": 1.0,
+    "flight_s": 0.653,
+    "stage_max_offset_m": 0.162,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.558,
+     0.031,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "37": {
+    "release_p": [
+     2.415,
+     0.487,
+     0.421
+    ],
+    "v0": [
+     -2.341,
+     -0.583,
+     3.951
+    ],
+    "speed": 4.63,
+    "spin_rad_s": 48.7,
+    "t_rel": 0.0,
+    "t_first_touch": 0.8231250000000001,
+    "t_inside": 0.8314583333333334,
+    "t_near": 0.8231250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5247916666666668,
+    "credit": 1.0,
+    "flight_s": 0.823,
+    "stage_max_offset_m": 0.288,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.682,
+     0.056,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "38": {
+    "release_p": [
+     2.21,
+     -0.124,
+     0.881
+    ],
+    "v0": [
+     -2.877,
+     0.372,
+     1.998
+    ],
+    "speed": 3.52,
+    "spin_rad_s": 1.5,
+    "t_rel": 0.177,
+    "t_first_touch": 0.7710416666666667,
+    "t_inside": 0.779375,
+    "t_near": 0.7710416666666667,
+    "t_table": null,
+    "t_floor": 1.5918750000000002,
+    "done_t": 1.5914583333333334,
+    "credit": 0.0,
+    "flight_s": 0.594,
+    "stage_max_offset_m": 0.203,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.584,
+     0.086,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "39": {
+    "release_p": [
+     1.833,
+     0.494,
+     0.918
+    ],
+    "v0": [
+     -1.954,
+     -0.619,
+     2.612
+    ],
+    "speed": 3.32,
+    "spin_rad_s": 40.1,
+    "t_rel": 0.16,
+    "t_first_touch": 0.8606250000000001,
+    "t_inside": 0.9835416666666668,
+    "t_near": 0.8606250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2164583333333336,
+    "credit": 1.0,
+    "flight_s": 0.7,
+    "stage_max_offset_m": 0.165,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.542,
+     0.084,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "40": {
+    "release_p": [
+     2.361,
+     0.452,
+     0.336
+    ],
+    "v0": [
+     -2.622,
+     -0.899,
+     3.518
+    ],
+    "speed": 4.48,
+    "spin_rad_s": 10.7,
+    "t_rel": 0.019,
+    "t_first_touch": 0.7189583333333334,
+    "t_inside": 0.7293750000000001,
+    "t_near": 0.7189583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.220625,
+    "credit": 1.0,
+    "flight_s": 0.7,
+    "stage_max_offset_m": 0.292,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.66,
+     -0.131,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "41": {
+    "release_p": [
+     2.193,
+     0.387,
+     0.447
+    ],
+    "v0": [
+     -2.139,
+     -0.344,
+     4.05
+    ],
+    "speed": 4.59,
+    "spin_rad_s": 15.1,
+    "t_rel": 0.001,
+    "t_first_touch": 0.8314583333333334,
+    "t_inside": 0.8397916666666667,
+    "t_near": 0.8314583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2914583333333334,
+    "credit": 1.0,
+    "flight_s": 0.83,
+    "stage_max_offset_m": 0.203,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.561,
+     0.124,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "42": {
+    "release_p": [
+     2.098,
+     -0.197,
+     0.748
+    ],
+    "v0": [
+     -2.555,
+     0.432,
+     2.812
+    ],
+    "speed": 3.82,
+    "spin_rad_s": 45.2,
+    "t_rel": 0.103,
+    "t_first_touch": 0.7835416666666668,
+    "t_inside": 0.7918750000000001,
+    "t_near": 0.7835416666666668,
+    "t_table": 1.3418750000000002,
+    "t_floor": 1.9585416666666668,
+    "done_t": 1.9581250000000001,
+    "credit": 0.0,
+    "flight_s": 0.68,
+    "stage_max_offset_m": 0.097,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.451,
+     0.082,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "43": {
+    "release_p": [
+     2.284,
+     -0.316,
+     0.421
+    ],
+    "v0": [
+     -2.317,
+     0.26,
+     3.673
+    ],
+    "speed": 4.35,
+    "spin_rad_s": 18.3,
+    "t_rel": 0.048,
+    "t_first_touch": 0.8002083333333334,
+    "t_inside": 0.810625,
+    "t_near": 0.8002083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.570625,
+    "credit": 1.0,
+    "flight_s": 0.752,
+    "stage_max_offset_m": 0.304,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.672,
+     -0.134,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "44": {
+    "release_p": [
+     2.228,
+     -0.111,
+     0.703
+    ],
+    "v0": [
+     -2.882,
+     -0.084,
+     2.302
+    ],
+    "speed": 3.69,
+    "spin_rad_s": 12.8,
+    "t_rel": 0.13,
+    "t_first_touch": 0.7210416666666667,
+    "t_inside": 0.7314583333333334,
+    "t_near": 0.7210416666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.558125,
+    "credit": 1.0,
+    "flight_s": 0.591,
+    "stage_max_offset_m": 0.264,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.611,
+     -0.158,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "45": {
+    "release_p": [
+     2.143,
+     0.128,
+     0.353
+    ],
+    "v0": [
+     -2.102,
+     0.077,
+     3.988
+    ],
+    "speed": 4.51,
+    "spin_rad_s": 21.3,
+    "t_rel": 0.099,
+    "t_first_touch": 0.8960416666666667,
+    "t_inside": 0.904375,
+    "t_near": 0.8960416666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5143750000000002,
+    "credit": 1.0,
+    "flight_s": 0.797,
+    "stage_max_offset_m": 0.271,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.597,
+     0.185,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "46": {
+    "release_p": [
+     2.426,
+     -0.114,
+     0.394
+    ],
+    "v0": [
+     -2.358,
+     0.13,
+     4.123
+    ],
+    "speed": 4.75,
+    "spin_rad_s": 34.1,
+    "t_rel": 0.189,
+    "t_first_touch": 1.0189583333333334,
+    "t_inside": 1.0272916666666667,
+    "t_near": 1.0189583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.814375,
+    "credit": 1.0,
+    "flight_s": 0.83,
+    "stage_max_offset_m": 0.246,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.645,
+     -0.016,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "47": {
+    "release_p": [
+     1.905,
+     -0.496,
+     0.333
+    ],
+    "v0": [
+     -1.784,
+     0.587,
+     4.074
+    ],
+    "speed": 4.49,
+    "spin_rad_s": 50.5,
+    "t_rel": 0.132,
+    "t_first_touch": 0.9481250000000001,
+    "t_inside": 0.9564583333333334,
+    "t_near": 0.9481250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2956250000000002,
+    "credit": 1.0,
+    "flight_s": 0.817,
+    "stage_max_offset_m": 0.175,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.566,
+     -0.054,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "48": {
+    "release_p": [
+     1.841,
+     0.177,
+     0.805
+    ],
+    "v0": [
+     -2.131,
+     -0.275,
+     2.126
+    ],
+    "speed": 3.02,
+    "spin_rad_s": 12.1,
+    "t_rel": 0.05,
+    "t_first_touch": 0.6418750000000001,
+    "t_inside": 0.6522916666666667,
+    "t_near": 0.6418750000000001,
+    "t_table": 1.2272916666666667,
+    "t_floor": 2.273125,
+    "done_t": 2.2727083333333336,
+    "credit": 0.0,
+    "flight_s": 0.592,
+    "stage_max_offset_m": 0.23,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.629,
+     0.021,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "49": {
+    "release_p": [
+     1.88,
+     -0.34,
+     0.807
+    ],
+    "v0": [
+     -2.147,
+     0.226,
+     2.7
+    ],
+    "speed": 3.46,
+    "spin_rad_s": 37.8,
+    "t_rel": 0.005,
+    "t_first_touch": 0.6918750000000001,
+    "t_inside": 0.7064583333333334,
+    "t_near": 0.6918750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3727083333333336,
+    "credit": 1.0,
+    "flight_s": 0.687,
+    "stage_max_offset_m": 0.211,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.482,
+     -0.194,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "50": {
+    "release_p": [
+     1.973,
+     -0.263,
+     0.665
+    ],
+    "v0": [
+     -1.764,
+     0.416,
+     3.66
+    ],
+    "speed": 4.08,
+    "spin_rad_s": 26.1,
+    "t_rel": 0.163,
+    "t_first_touch": 0.9710416666666668,
+    "t_inside": 0.9793750000000001,
+    "t_near": 0.9710416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4539583333333335,
+    "credit": 1.0,
+    "flight_s": 0.808,
+    "stage_max_offset_m": 0.242,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.636,
+     0.052,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "51": {
+    "release_p": [
+     2.498,
+     -0.149,
+     0.868
+    ],
+    "v0": [
+     -2.567,
+     0.051,
+     3.525
+    ],
+    "speed": 4.36,
+    "spin_rad_s": 16.4,
+    "t_rel": 0.058,
+    "t_first_touch": 0.8897916666666668,
+    "t_inside": 0.8981250000000001,
+    "t_near": 0.8897916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4977083333333336,
+    "credit": 1.0,
+    "flight_s": 0.832,
+    "stage_max_offset_m": 0.176,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.537,
+     -0.109,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "52": {
+    "release_p": [
+     1.848,
+     -0.146,
+     0.415
+    ],
+    "v0": [
+     -1.817,
+     0.253,
+     3.699
+    ],
+    "speed": 4.13,
+    "spin_rad_s": 4.0,
+    "t_rel": 0.024,
+    "t_first_touch": 0.7814583333333334,
+    "t_inside": 0.7918750000000001,
+    "t_near": 0.7814583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.124791666666667,
+    "credit": 1.0,
+    "flight_s": 0.757,
+    "stage_max_offset_m": 0.161,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.557,
+     0.033,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "53": {
+    "release_p": [
+     1.961,
+     -0.414,
+     0.435
+    ],
+    "v0": [
+     -2.39,
+     0.895,
+     2.636
+    ],
+    "speed": 3.67,
+    "spin_rad_s": 15.6,
+    "t_rel": 0.139,
+    "t_first_touch": 0.7064583333333334,
+    "t_inside": 0.7189583333333334,
+    "t_near": 0.7064583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.1393750000000002,
+    "credit": 1.0,
+    "flight_s": 0.568,
+    "stage_max_offset_m": 0.276,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.667,
+     0.071,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "54": {
+    "release_p": [
+     2.321,
+     0.138,
+     0.592
+    ],
+    "v0": [
+     -2.682,
+     -0.332,
+     3.136
+    ],
+    "speed": 4.14,
+    "spin_rad_s": 35.7,
+    "t_rel": 0.011,
+    "t_first_touch": 0.7043750000000001,
+    "t_inside": 0.716875,
+    "t_near": 0.7043750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.439375,
+    "credit": 1.0,
+    "flight_s": 0.693,
+    "stage_max_offset_m": 0.182,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.563,
+     -0.079,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "55": {
+    "release_p": [
+     1.839,
+     0.199,
+     0.351
+    ],
+    "v0": [
+     -1.994,
+     -0.46,
+     3.153
+    ],
+    "speed": 3.76,
+    "spin_rad_s": 47.6,
+    "t_rel": 0.002,
+    "t_first_touch": 0.6502083333333334,
+    "t_inside": 0.6627083333333335,
+    "t_near": 0.6502083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.0518750000000003,
+    "credit": 1.0,
+    "flight_s": 0.648,
+    "stage_max_offset_m": 0.241,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.627,
+     -0.08,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "56": {
+    "release_p": [
+     2.373,
+     0.331,
+     0.312
+    ],
+    "v0": [
+     -3.378,
+     -0.735,
+     3.001
+    ],
+    "speed": 4.58,
+    "spin_rad_s": 3.5,
+    "t_rel": 0.108,
+    "t_first_touch": 0.6939583333333335,
+    "t_inside": 0.7064583333333334,
+    "t_near": 0.6939583333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.183125,
+    "credit": 1.0,
+    "flight_s": 0.586,
+    "stage_max_offset_m": 0.138,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.517,
+     -0.073,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "57": {
+    "release_p": [
+     2.204,
+     0.385,
+     0.636
+    ],
+    "v0": [
+     -2.362,
+     -0.758,
+     2.985
+    ],
+    "speed": 3.88,
+    "spin_rad_s": 53.4,
+    "t_rel": 0.102,
+    "t_first_touch": 0.7856250000000001,
+    "t_inside": 0.7981250000000001,
+    "t_near": 0.7856250000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2477083333333336,
+    "credit": 1.0,
+    "flight_s": 0.684,
+    "stage_max_offset_m": 0.298,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.679,
+     -0.104,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "58": {
+    "release_p": [
+     2.497,
+     0.014,
+     0.874
+    ],
+    "v0": [
+     -2.888,
+     0.168,
+     3.016
+    ],
+    "speed": 4.18,
+    "spin_rad_s": 21.3,
+    "t_rel": 0.111,
+    "t_first_touch": 0.8627083333333334,
+    "t_inside": 0.8772916666666668,
+    "t_near": 0.8627083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.595625,
+    "credit": 1.0,
+    "flight_s": 0.751,
+    "stage_max_offset_m": 0.159,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.489,
+     0.131,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "59": {
+    "release_p": [
+     1.934,
+     0.144,
+     0.908
+    ],
+    "v0": [
+     -1.802,
+     -0.188,
+     3.403
+    ],
+    "speed": 3.86,
+    "spin_rad_s": 46.6,
+    "t_rel": 0.051,
+    "t_first_touch": 0.8772916666666668,
+    "t_inside": 0.8856250000000001,
+    "t_near": 0.8772916666666668,
+    "t_table": 1.5564583333333335,
+    "t_floor": 2.910625,
+    "done_t": 2.8935416666666667,
+    "credit": 0.0,
+    "flight_s": 0.826,
+    "stage_max_offset_m": 0.15,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.55,
+     -0.0,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "60": {
+    "release_p": [
+     2.274,
+     -0.07,
+     0.828
+    ],
+    "v0": [
+     -3.053,
+     -0.152,
+     2.181
+    ],
+    "speed": 3.76,
+    "spin_rad_s": 46.3,
+    "t_rel": 0.07,
+    "t_first_touch": 0.685625,
+    "t_inside": null,
+    "t_near": 0.685625,
+    "t_table": 1.010625,
+    "t_floor": 1.5835416666666668,
+    "done_t": 1.5831250000000001,
+    "credit": 0.0,
+    "flight_s": 0.616,
+    "stage_max_offset_m": 0.203,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.527,
+     -0.158,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "61": {
+    "release_p": [
+     2.246,
+     0.276,
+     0.494
+    ],
+    "v0": [
+     -2.827,
+     -0.115,
+     3.143
+    ],
+    "speed": 4.23,
+    "spin_rad_s": 16.3,
+    "t_rel": 0.042,
+    "t_first_touch": 0.7147916666666667,
+    "t_inside": 0.7252083333333335,
+    "t_near": 0.7147916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.281041666666667,
+    "credit": 1.0,
+    "flight_s": 0.673,
+    "stage_max_offset_m": 0.211,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.458,
+     0.203,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "62": {
+    "release_p": [
+     1.91,
+     0.413,
+     0.593
+    ],
+    "v0": [
+     -2.554,
+     -0.471,
+     2.751
+    ],
+    "speed": 3.78,
+    "spin_rad_s": 42.8,
+    "t_rel": 0.109,
+    "t_first_touch": 0.7377083333333334,
+    "t_inside": null,
+    "t_near": 0.7377083333333334,
+    "t_table": 1.1314583333333335,
+    "t_floor": 1.710625,
+    "done_t": 1.7102083333333336,
+    "credit": 0.0,
+    "flight_s": 0.629,
+    "stage_max_offset_m": 0.134,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.372,
+     0.13,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "63": {
+    "release_p": [
+     2.471,
+     -0.019,
+     0.541
+    ],
+    "v0": [
+     -2.976,
+     0.116,
+     3.147
+    ],
+    "speed": 4.33,
+    "spin_rad_s": 31.0,
+    "t_rel": 0.124,
+    "t_first_touch": 0.810625,
+    "t_inside": 0.8231250000000001,
+    "t_near": 0.810625,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3039583333333336,
+    "credit": 1.0,
+    "flight_s": 0.686,
+    "stage_max_offset_m": 0.178,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.569,
+     0.057,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "64": {
+    "release_p": [
+     2.303,
+     0.135,
+     0.793
+    ],
+    "v0": [
+     -2.087,
+     -0.369,
+     3.637
+    ],
+    "speed": 4.21,
+    "spin_rad_s": 15.9,
+    "t_rel": 0.064,
+    "t_first_touch": 0.9002083333333334,
+    "t_inside": 0.9064583333333335,
+    "t_near": 0.9002083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3539583333333334,
+    "credit": 1.0,
+    "flight_s": 0.836,
+    "stage_max_offset_m": 0.324,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.687,
+     -0.152,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "65": {
+    "release_p": [
+     2.467,
+     -0.475,
+     0.428
+    ],
+    "v0": [
+     -3.098,
+     0.998,
+     3.265
+    ],
+    "speed": 4.61,
+    "spin_rad_s": 47.0,
+    "t_rel": 0.123,
+    "t_first_touch": 0.8022916666666667,
+    "t_inside": null,
+    "t_near": 0.8022916666666667,
+    "t_table": 1.1564583333333334,
+    "t_floor": 1.7356250000000002,
+    "done_t": 1.7352083333333335,
+    "credit": 0.0,
+    "flight_s": 0.68,
+    "stage_max_offset_m": 0.2,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.537,
+     0.146,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "66": {
+    "release_p": [
+     2.005,
+     -0.423,
+     0.83
+    ],
+    "v0": [
+     -1.983,
+     0.443,
+     3.207
+    ],
+    "speed": 3.8,
+    "spin_rad_s": 28.1,
+    "t_rel": 0.196,
+    "t_first_touch": 0.9710416666666668,
+    "t_inside": 0.9814583333333334,
+    "t_near": 0.9710416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5227083333333336,
+    "credit": 1.0,
+    "flight_s": 0.775,
+    "stage_max_offset_m": 0.191,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.562,
+     -0.101,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "67": {
+    "release_p": [
+     2.17,
+     0.182,
+     0.674
+    ],
+    "v0": [
+     -2.42,
+     -0.02,
+     2.988
+    ],
+    "speed": 3.85,
+    "spin_rad_s": 25.1,
+    "t_rel": 0.103,
+    "t_first_touch": 0.8002083333333334,
+    "t_inside": 0.810625,
+    "t_near": 0.8002083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.2122916666666668,
+    "credit": 1.0,
+    "flight_s": 0.697,
+    "stage_max_offset_m": 0.25,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.584,
+     0.169,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "68": {
+    "release_p": [
+     2.219,
+     -0.05,
+     0.637
+    ],
+    "v0": [
+     -2.074,
+     0.143,
+     3.996
+    ],
+    "speed": 4.5,
+    "spin_rad_s": 30.1,
+    "t_rel": 0.089,
+    "t_first_touch": 0.9564583333333334,
+    "t_inside": null,
+    "t_near": 0.9564583333333334,
+    "t_table": 1.2877083333333335,
+    "t_floor": 1.8647916666666668,
+    "done_t": 1.8643750000000001,
+    "credit": 0.0,
+    "flight_s": 0.868,
+    "stage_max_offset_m": 0.184,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.573,
+     0.064,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "69": {
+    "release_p": [
+     2.074,
+     -0.414,
+     0.459
+    ],
+    "v0": [
+     -2.261,
+     0.413,
+     3.564
+    ],
+    "speed": 4.24,
+    "spin_rad_s": 47.6,
+    "t_rel": 0.156,
+    "t_first_touch": 0.9002083333333334,
+    "t_inside": 0.9106250000000001,
+    "t_near": 0.9002083333333334,
+    "t_table": 1.539791666666667,
+    "t_floor": 2.1814583333333335,
+    "done_t": 2.1810416666666668,
+    "credit": 0.0,
+    "flight_s": 0.744,
+    "stage_max_offset_m": 0.167,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.508,
+     -0.127,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "70": {
+    "release_p": [
+     2.223,
+     -0.025,
+     0.91
+    ],
+    "v0": [
+     -2.836,
+     0.225,
+     2.181
+    ],
+    "speed": 3.58,
+    "spin_rad_s": 35.0,
+    "t_rel": 0.083,
+    "t_first_touch": 0.7085416666666667,
+    "t_inside": 0.716875,
+    "t_near": 0.7085416666666667,
+    "t_table": 1.3460416666666668,
+    "t_floor": 2.598125,
+    "done_t": 2.5977083333333333,
+    "credit": 0.0,
+    "flight_s": 0.626,
+    "stage_max_offset_m": 0.173,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.534,
+     0.109,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "71": {
+    "release_p": [
+     1.875,
+     0.058,
+     0.858
+    ],
+    "v0": [
+     -2.042,
+     0.116,
+     3.143
+    ],
+    "speed": 3.75,
+    "spin_rad_s": 62.5,
+    "t_rel": 0.147,
+    "t_first_touch": 0.9106250000000001,
+    "t_inside": null,
+    "t_near": 0.9106250000000001,
+    "t_table": 1.354375,
+    "t_floor": 2.604375,
+    "done_t": 2.6039583333333334,
+    "credit": 0.0,
+    "flight_s": 0.763,
+    "stage_max_offset_m": 0.143,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.407,
+     0.143,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "72": {
+    "release_p": [
+     1.895,
+     -0.214,
+     0.679
+    ],
+    "v0": [
+     -1.972,
+     0.449,
+     3.131
+    ],
+    "speed": 3.73,
+    "spin_rad_s": 26.5,
+    "t_rel": 0.138,
+    "t_first_touch": 0.8585416666666668,
+    "t_inside": 0.8668750000000001,
+    "t_near": 0.8585416666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.433125,
+    "credit": 1.0,
+    "flight_s": 0.721,
+    "stage_max_offset_m": 0.178,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.552,
+     0.092,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "73": {
+    "release_p": [
+     2.274,
+     0.233,
+     0.665
+    ],
+    "v0": [
+     -2.434,
+     -0.051,
+     2.975
+    ],
+    "speed": 3.84,
+    "spin_rad_s": 16.5,
+    "t_rel": 0.134,
+    "t_first_touch": 0.8272916666666668,
+    "t_inside": 0.8377083333333334,
+    "t_near": 0.8272916666666668,
+    "t_table": null,
+    "t_floor": 1.5460416666666668,
+    "done_t": 1.545625,
+    "credit": 0.0,
+    "flight_s": 0.693,
+    "stage_max_offset_m": 0.352,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.69,
+     0.2,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "74": {
+    "release_p": [
+     1.864,
+     -0.416,
+     0.623
+    ],
+    "v0": [
+     -2.383,
+     0.742,
+     2.65
+    ],
+    "speed": 3.64,
+    "spin_rad_s": 23.9,
+    "t_rel": 0.137,
+    "t_first_touch": 0.7647916666666668,
+    "t_inside": 0.7752083333333334,
+    "t_near": 0.7647916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3414583333333336,
+    "credit": 1.0,
+    "flight_s": 0.628,
+    "stage_max_offset_m": 0.053,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.446,
+     0.024,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "75": {
+    "release_p": [
+     2.317,
+     -0.335,
+     0.765
+    ],
+    "v0": [
+     -2.348,
+     0.643,
+     3.362
+    ],
+    "speed": 4.15,
+    "spin_rad_s": 44.7,
+    "t_rel": 0.173,
+    "t_first_touch": 0.9460416666666668,
+    "t_inside": null,
+    "t_near": 0.9460416666666668,
+    "t_table": 1.3460416666666668,
+    "t_floor": 1.9231250000000002,
+    "done_t": 1.9227083333333335,
+    "credit": 0.0,
+    "flight_s": 0.773,
+    "stage_max_offset_m": 0.251,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.614,
+     0.13,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "76": {
+    "release_p": [
+     2.131,
+     -0.26,
+     0.605
+    ],
+    "v0": [
+     -2.362,
+     0.562,
+     3.151
+    ],
+    "speed": 3.98,
+    "spin_rad_s": 55.0,
+    "t_rel": 0.014,
+    "t_first_touch": 0.7210416666666667,
+    "t_inside": null,
+    "t_near": 0.7210416666666667,
+    "t_table": 1.1189583333333335,
+    "t_floor": 1.7043750000000002,
+    "done_t": 1.7039583333333335,
+    "credit": 0.0,
+    "flight_s": 0.707,
+    "stage_max_offset_m": 0.201,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.565,
+     0.114,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "77": {
+    "release_p": [
+     2.404,
+     0.084,
+     0.815
+    ],
+    "v0": [
+     -2.644,
+     0.016,
+     2.616
+    ],
+    "speed": 3.72,
+    "spin_rad_s": 44.3,
+    "t_rel": 0.073,
+    "t_first_touch": 0.7460416666666667,
+    "t_inside": null,
+    "t_near": 0.7460416666666667,
+    "t_table": 1.1106250000000002,
+    "t_floor": 1.6939583333333335,
+    "done_t": 1.6935416666666667,
+    "credit": 0.0,
+    "flight_s": 0.673,
+    "stage_max_offset_m": 0.335,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.721,
+     0.095,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "78": {
+    "release_p": [
+     2.458,
+     -0.278,
+     0.554
+    ],
+    "v0": [
+     -2.592,
+     0.313,
+     3.453
+    ],
+    "speed": 4.33,
+    "spin_rad_s": 2.0,
+    "t_rel": 0.11,
+    "t_first_touch": 0.8564583333333334,
+    "t_inside": 0.8647916666666667,
+    "t_near": 0.8564583333333334,
+    "t_table": 1.5460416666666668,
+    "t_floor": null,
+    "done_t": 2.9102083333333337,
+    "credit": 0.0,
+    "flight_s": 0.746,
+    "stage_max_offset_m": 0.269,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.661,
+     -0.062,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "79": {
+    "release_p": [
+     2.388,
+     0.405,
+     0.971
+    ],
+    "v0": [
+     -3.26,
+     -0.577,
+     1.807
+    ],
+    "speed": 3.77,
+    "spin_rad_s": 11.3,
+    "t_rel": 0.112,
+    "t_first_touch": 0.7022916666666668,
+    "t_inside": 0.7106250000000001,
+    "t_near": 0.7022916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.324791666666667,
+    "credit": 1.0,
+    "flight_s": 0.59,
+    "stage_max_offset_m": 0.192,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.572,
+     0.083,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "80": {
+    "release_p": [
+     2.064,
+     -0.407,
+     0.469
+    ],
+    "v0": [
+     -2.353,
+     0.607,
+     3.075
+    ],
+    "speed": 3.92,
+    "spin_rad_s": 27.0,
+    "t_rel": 0.141,
+    "t_first_touch": 0.7897916666666668,
+    "t_inside": 0.8002083333333334,
+    "t_near": 0.7897916666666668,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.495625,
+    "credit": 1.0,
+    "flight_s": 0.649,
+    "stage_max_offset_m": 0.207,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.605,
+     -0.031,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "81": {
+    "release_p": [
+     2.136,
+     -0.102,
+     0.965
+    ],
+    "v0": [
+     -2.616,
+     0.043,
+     2.458
+    ],
+    "speed": 3.59,
+    "spin_rad_s": 1.1,
+    "t_rel": 0.043,
+    "t_first_touch": 0.7293750000000001,
+    "t_inside": 0.7397916666666667,
+    "t_near": 0.7293750000000001,
+    "t_table": 1.448125,
+    "t_floor": null,
+    "done_t": 2.745625,
+    "credit": 0.0,
+    "flight_s": 0.686,
+    "stage_max_offset_m": 0.089,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.448,
+     -0.075,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "82": {
+    "release_p": [
+     2.31,
+     -0.254,
+     0.54
+    ],
+    "v0": [
+     -2.86,
+     0.648,
+     2.914
+    ],
+    "speed": 4.13,
+    "spin_rad_s": 41.7,
+    "t_rel": 0.199,
+    "t_first_touch": 0.8543750000000001,
+    "t_inside": 0.8647916666666667,
+    "t_near": 0.8543750000000001,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3539583333333334,
+    "credit": 1.0,
+    "flight_s": 0.655,
+    "stage_max_offset_m": 0.224,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.575,
+     0.139,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "83": {
+    "release_p": [
+     2.239,
+     -0.375,
+     0.751
+    ],
+    "v0": [
+     -2.084,
+     0.418,
+     3.669
+    ],
+    "speed": 4.24,
+    "spin_rad_s": 62.7,
+    "t_rel": 0.046,
+    "t_first_touch": 0.8710416666666667,
+    "t_inside": null,
+    "t_near": 0.8710416666666667,
+    "t_table": 1.2877083333333335,
+    "t_floor": 1.8793750000000002,
+    "done_t": 1.8810416666666667,
+    "credit": 0.0,
+    "flight_s": 0.826,
+    "stage_max_offset_m": 0.241,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.635,
+     -0.051,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "84": {
+    "release_p": [
+     2.193,
+     0.015,
+     0.501
+    ],
+    "v0": [
+     -2.841,
+     -0.187,
+     2.935
+    ],
+    "speed": 4.09,
+    "spin_rad_s": 58.4,
+    "t_rel": 0.13,
+    "t_first_touch": 0.7543750000000001,
+    "t_inside": null,
+    "t_near": 0.7543750000000001,
+    "t_table": 1.0918750000000002,
+    "t_floor": 1.666875,
+    "done_t": 1.6664583333333334,
+    "credit": 0.0,
+    "flight_s": 0.624,
+    "stage_max_offset_m": 0.126,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.48,
+     -0.096,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "85": {
+    "release_p": [
+     2.061,
+     0.225,
+     0.577
+    ],
+    "v0": [
+     -2.165,
+     -0.37,
+     3.198
+    ],
+    "speed": 3.88,
+    "spin_rad_s": 51.0,
+    "t_rel": 0.153,
+    "t_first_touch": 0.8752083333333335,
+    "t_inside": 0.8877083333333334,
+    "t_near": 0.8752083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3914583333333335,
+    "credit": 1.0,
+    "flight_s": 0.722,
+    "stage_max_offset_m": 0.22,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.619,
+     -0.021,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "86": {
+    "release_p": [
+     2.418,
+     -0.453,
+     0.979
+    ],
+    "v0": [
+     -2.467,
+     0.569,
+     3.453
+    ],
+    "speed": 4.28,
+    "spin_rad_s": 54.6,
+    "t_rel": 0.042,
+    "t_first_touch": 0.8752083333333335,
+    "t_inside": null,
+    "t_near": 0.8752083333333335,
+    "t_table": 1.3252083333333335,
+    "t_floor": 1.9231250000000002,
+    "done_t": 1.9227083333333335,
+    "credit": 0.0,
+    "flight_s": 0.834,
+    "stage_max_offset_m": 0.103,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.502,
+     -0.012,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "87": {
+    "release_p": [
+     1.883,
+     0.034,
+     0.456
+    ],
+    "v0": [
+     -1.575,
+     -0.142,
+     4.05
+    ],
+    "speed": 4.35,
+    "spin_rad_s": 37.4,
+    "t_rel": 0.108,
+    "t_first_touch": 0.9439583333333335,
+    "t_inside": 0.9793750000000001,
+    "t_near": 0.9439583333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5539583333333336,
+    "credit": 1.0,
+    "flight_s": 0.836,
+    "stage_max_offset_m": 0.279,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.668,
+     -0.076,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "88": {
+    "release_p": [
+     2.148,
+     -0.321,
+     0.586
+    ],
+    "v0": [
+     -1.997,
+     0.47,
+     3.83
+    ],
+    "speed": 4.34,
+    "spin_rad_s": 47.4,
+    "t_rel": 0.111,
+    "t_first_touch": 0.9439583333333335,
+    "t_inside": null,
+    "t_near": 0.9439583333333335,
+    "t_table": 1.348125,
+    "t_floor": 2.4002083333333335,
+    "done_t": 2.3997916666666668,
+    "credit": 0.0,
+    "flight_s": 0.833,
+    "stage_max_offset_m": 0.229,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.625,
+     0.037,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "89": {
+    "release_p": [
+     1.89,
+     -0.357,
+     0.786
+    ],
+    "v0": [
+     -1.715,
+     0.513,
+     3.388
+    ],
+    "speed": 3.83,
+    "spin_rad_s": 27.7,
+    "t_rel": 0.008,
+    "t_first_touch": 0.8022916666666667,
+    "t_inside": 0.8147916666666668,
+    "t_near": 0.8022916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.558125,
+    "credit": 1.0,
+    "flight_s": 0.794,
+    "stage_max_offset_m": 0.217,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.615,
+     0.024,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "90": {
+    "release_p": [
+     1.85,
+     0.368,
+     0.741
+    ],
+    "v0": [
+     -1.572,
+     -0.634,
+     3.918
+    ],
+    "speed": 4.27,
+    "spin_rad_s": 49.8,
+    "t_rel": 0.013,
+    "t_first_touch": 0.8814583333333335,
+    "t_inside": null,
+    "t_near": 0.8814583333333335,
+    "t_table": 1.2960416666666668,
+    "t_floor": 2.125208333333333,
+    "done_t": 2.124791666666667,
+    "credit": 0.0,
+    "flight_s": 0.868,
+    "stage_max_offset_m": 0.229,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.579,
+     -0.143,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "91": {
+    "release_p": [
+     1.888,
+     -0.053,
+     0.811
+    ],
+    "v0": [
+     -1.93,
+     0.258,
+     2.884
+    ],
+    "speed": 3.48,
+    "spin_rad_s": 18.5,
+    "t_rel": 0.027,
+    "t_first_touch": 0.7397916666666667,
+    "t_inside": 0.7502083333333334,
+    "t_near": 0.7397916666666667,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3727083333333336,
+    "credit": 1.0,
+    "flight_s": 0.713,
+    "stage_max_offset_m": 0.217,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.579,
+     0.122,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "92": {
+    "release_p": [
+     2.098,
+     -0.344,
+     0.794
+    ],
+    "v0": [
+     -2.531,
+     0.452,
+     2.789
+    ],
+    "speed": 3.79,
+    "spin_rad_s": 53.3,
+    "t_rel": 0.157,
+    "t_first_touch": 0.8502083333333335,
+    "t_inside": 0.8689583333333334,
+    "t_near": 0.8502083333333335,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.5664583333333333,
+    "credit": 1.0,
+    "flight_s": 0.694,
+    "stage_max_offset_m": 0.065,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.444,
+     -0.047,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "93": {
+    "release_p": [
+     2.362,
+     0.275,
+     0.313
+    ],
+    "v0": [
+     -3.359,
+     -0.389,
+     2.746
+    ],
+    "speed": 4.36,
+    "spin_rad_s": 53.1,
+    "t_rel": 0.142,
+    "t_first_touch": 0.6814583333333334,
+    "t_inside": 0.6960416666666668,
+    "t_near": 0.6814583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4039583333333336,
+    "credit": 1.0,
+    "flight_s": 0.539,
+    "stage_max_offset_m": 0.253,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.641,
+     0.076,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "94": {
+    "release_p": [
+     1.967,
+     0.419,
+     0.639
+    ],
+    "v0": [
+     -2.301,
+     -0.825,
+     2.898
+    ],
+    "speed": 3.79,
+    "spin_rad_s": 50.4,
+    "t_rel": 0.151,
+    "t_first_touch": 0.810625,
+    "t_inside": 0.8189583333333335,
+    "t_near": 0.810625,
+    "t_table": 1.3022916666666668,
+    "t_floor": null,
+    "done_t": 2.8164583333333337,
+    "credit": 0.0,
+    "flight_s": 0.659,
+    "stage_max_offset_m": 0.151,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.51,
+     -0.103,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "95": {
+    "release_p": [
+     2.311,
+     -0.191,
+     0.321
+    ],
+    "v0": [
+     -2.86,
+     0.038,
+     3.443
+    ],
+    "speed": 4.48,
+    "spin_rad_s": 31.2,
+    "t_rel": 0.145,
+    "t_first_touch": 0.8127083333333334,
+    "t_inside": 0.8231250000000001,
+    "t_near": 0.8127083333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.3310416666666667,
+    "credit": 1.0,
+    "flight_s": 0.668,
+    "stage_max_offset_m": 0.199,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.507,
+     -0.167,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "96": {
+    "release_p": [
+     2.286,
+     0.183,
+     0.89
+    ],
+    "v0": [
+     -2.945,
+     0.014,
+     2.304
+    ],
+    "speed": 3.74,
+    "spin_rad_s": 54.3,
+    "t_rel": 0.138,
+    "t_first_touch": 0.7710416666666667,
+    "t_inside": null,
+    "t_near": 0.7710416666666667,
+    "t_table": 1.2210416666666668,
+    "t_floor": 1.8168750000000002,
+    "done_t": 1.8185416666666667,
+    "credit": 0.0,
+    "flight_s": 0.634,
+    "stage_max_offset_m": 0.221,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.51,
+     0.191,
+     0.23
+    ],
+    "kind": "rim"
+   },
+   "97": {
+    "release_p": [
+     1.857,
+     -0.212,
+     0.339
+    ],
+    "v0": [
+     -1.594,
+     0.314,
+     4.437
+    ],
+    "speed": 4.73,
+    "spin_rad_s": 27.0,
+    "t_rel": 0.079,
+    "t_first_touch": 0.9564583333333334,
+    "t_inside": 0.9772916666666668,
+    "t_near": 0.9564583333333334,
+    "t_table": null,
+    "t_floor": null,
+    "done_t": 2.4893750000000003,
+    "credit": 1.0,
+    "flight_s": 0.878,
+    "stage_max_offset_m": 0.178,
+    "ever_inside": true,
+    "inside_at_end": true,
+    "cup_at_first": [
+     0.573,
+     0.041,
+     0.23
+    ],
+    "kind": "success"
+   },
+   "98": {
+    "release_p": [
+     2.417,
+     -0.276,
+     0.5
+    ],
+    "v0": [
+     -2.33,
+     0.143,
+     3.819
+    ],
+    "speed": 4.48,
+    "spin_rad_s": 0.7,
+    "t_rel": 0.16,
+    "t_first_touch": 0.9585416666666667,
+    "t_inside": 0.966875,
+    "t_near": 0.9585416666666667,
+    "t_table": null,
+    "t_floor": 1.758541666666667,
+    "done_t": 1.7581250000000002,
+    "credit": 0.0,
+    "flight_s": 0.799,
+    "stage_max_offset_m": 0.345,
+    "ever_inside": true,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.7,
+     -0.17,
+     0.23
+    ],
+    "kind": "bounceout"
+   },
+   "99": {
+    "release_p": [
+     2.358,
+     -0.464,
+     0.544
+    ],
+    "v0": [
+     -2.717,
+     0.367,
+     3.172
+    ],
+    "speed": 4.19,
+    "spin_rad_s": 61.4,
+    "t_rel": 0.181,
+    "t_first_touch": 0.873125,
+    "t_inside": null,
+    "t_near": 0.873125,
+    "t_table": 1.2814583333333334,
+    "t_floor": 2.1189583333333335,
+    "done_t": 2.1185416666666668,
+    "credit": 0.0,
+    "flight_s": 0.692,
+    "stage_max_offset_m": 0.303,
+    "ever_inside": false,
+    "inside_at_end": false,
+    "cup_at_first": [
+     0.602,
+     -0.226,
+     0.23
+    ],
+    "kind": "rim"
+   }
+  }
+ },
+ "four_way": {
+  "both": [
+   1,
+   2,
+   4,
+   5,
+   7,
+   9,
+   11,
+   13,
+   14,
+   16,
+   18,
+   19,
+   20,
+   23,
+   24,
+   25,
+   29,
+   31,
+   32,
+   33,
+   34,
+   36,
+   37,
+   39,
+   41,
+   43,
+   44,
+   45,
+   46,
+   47,
+   49,
+   50,
+   52,
+   53,
+   54,
+   55,
+   56,
+   57,
+   58,
+   61,
+   63,
+   66,
+   67,
+   72,
+   74,
+   79,
+   80,
+   85,
+   87,
+   91,
+   92,
+   93,
+   95,
+   97
+  ],
+  "learned_only": [
+   0,
+   8,
+   17,
+   21,
+   22,
+   28,
+   35,
+   38,
+   42,
+   48,
+   60,
+   62,
+   68,
+   70,
+   71,
+   73,
+   76,
+   77,
+   78,
+   83,
+   84,
+   86,
+   88,
+   90,
+   94,
+   96,
+   98
+  ],
+  "expert_only": [
+   6,
+   10,
+   26,
+   27,
+   30,
+   40,
+   51,
+   64,
+   82,
+   89
+  ],
+  "neither": [
+   3,
+   12,
+   15,
+   59,
+   65,
+   69,
+   75,
+   81,
+   99
+  ]
+ },
+ "kinds": {
+  "trained": {
+   "success": 81,
+   "rim": 10,
+   "inside_not_settled": 1,
+   "bounceout": 8
+  },
+  "expert": {
+   "rim": 22,
+   "success": 64,
+   "bounceout": 14
+  }
+ }
+}

@@ -1,0 +1,59 @@
+# Station 'carton' (materials-testing loop P1, lab_autonomy.carton): take a Denstone 57 ball from the open carton,
+# inspect it on the other arm's wrist camera (RGB-D sphere fit, turned with the wrist roll), put it in the sample dish.
+# Stage: robots/tools/build_lab_stage.py --scenario carton (seeded: carton_s<k>). Lab frame = stage frame.
+# Station priors are what a deployment teaches the robot (rough locations, m); the ball layer, the carton rim, the
+# dish floor and free spot and the ball's size come from perception. Ground truth only scores (LAB_DEBUG_GT=1).
+task: carton_pick_inspect
+stage: robots/stages/lab_carton.usda
+cell:
+  # robots/tools/carton_cell_check.py: east of the carton, north of table_centre, facing WNW, lift at max (scenarios/carton.py)
+  pose: {x: 0.42, y: 2.30, yaw_deg: 165.0, lift_height: max}
+densetone:
+  prop: densetone            # no such prop at this station: the ball is one of the carton's own free top-layer balls
+  diameter: 0.028            # Denstone 57, 1 in (measured; the carton's ball_size d25): the grasp/fit prior
+  mass: 0.026
+  mu: 0.43
+carton:
+  machine: denstone_carton_open   # lab-equip asset (machine.list id); its balls/b_###/aff_grasp frames = GT only
+  balls_prefix: /World/Props/denstone_carton_open/balls  # free top-layer balls: out of the static lab map (perceived instead)
+  center: [-0.105, 2.300]    # taught station prior (lab xy)
+  base_z: 0.345              # carton bottom face (it stands on the closed carton)
+  inner: [0.436, 0.346]      # opening (x, y)
+  wall_top_z: 0.645
+  pitch: 0.0315              # top-layer grid pitch (d25), README "The pick layer"
+  layer_z: 0.3913            # prior for the ball-centre height (perceived)
+  # GPU grasp (2026-11-13): the blade tips span hand x 12-24 mm and their leading edge slants back toward the palm, so
+  # with the ball at PAD_X = 15 mm the blade sat 3 mm off the diagonal gap's middle: 0.65 mm to the neighbours, and the
+  # tips had to stay 3.5 mm above the equator (edge pinch ~15 deg up, the CPU seed-2 drop on the lift). With the ball at
+  # pad_x 18.5 mm (the blade tips' middle + 0.5: the closed ball sits ~0.7 mm short of the aim; the lead's GPU gate aim)
+  # the blade is centred in the gap: tips 2 mm above the equator (contact ~8 deg up) AND 1.8 mm to the neighbours
+  # (offline: CartonPick.grasp_candidates over carton_cell_check.nominal_layer; pad_x 15 mm needs tips >= 3.5 mm up,
+  # 0 balls at 2 mm)
+  tip_above_centre: 0.002    # fingertips 2 mm above the ball's equator
+  pad_x: 0.0185              # ball centre along the hand x in the grasp (also the wrist-camera re-centre's aim)
+  finger_clear: 0.0012       # m: required clearance of the finger hulls (open + closed) to every perceived neighbour
+  housing_clear: 0.008       # m: gripper housing mesh (116 x 135 mm) to the inner wall faces
+  open_extra: 0.002          # per finger: opening beyond the ball's half-width at the tips for the descent
+  grip_inside: 0.0025        # gripper target this far inside the ball's half-width at the pads (Anvil law: ~10-17 N)
+  two_stage: true            # light touch, raise the ball out of its pocket, then the full squeeze in the air (GPU)
+  touch_inside: 0.0008       # light-touch target inside the half-width (~3 N)
+  lift_off: 0.003            # m the lightly held ball is raised before the full squeeze
+  recentre: true             # wrist-camera ball-in-hand re-centre at the hover (and a check at grasp height)
+  recentre_max: 0.004        # m: largest accepted re-centre shift (more = a wrong fit: keep the plan)
+  recentre_bottom: 0.003     # m: side-step at grasp height only if the ball is off by more (small GPU side-steps overshot ~2x)
+  close_stop: 0.0007         # fingers stop this far inside the sphere (faceted collider, inradius 0.95 r)
+  tilts_deg: [15, 0, -15]    # hand tilt about the closing axis (housing away from a near wall)
+  look_height: 0.30          # wrist camera above the ball layer for the close look
+place:
+  station: table_centre (the one free 150 mm spot near the carton, east of the labelled sample bag)
+  fixture: sample_dish       # lab-equip: Corning PYREX 3160-152 Petri dish 150 x 20 mm (ID 146)
+  center: [0.490, 1.638]     # taught prior; the dish itself is perceived (floor, walls, free spot)
+  surface_z: 0.777
+  half_size: 0.10
+inspect:
+  # where the picking arm holds the ball for the inspection (bench frame, m) and the camera stand-off
+  hold_bench: [0.40, 0.0, 0.10]
+  cam_dist: 0.20             # the eye's own fingertips reach ~9 cm past its wrist camera
+  chip_depth: 0.001          # a flat spot / chip = a >= 3 mm patch lying > 1.0 mm inside the per-view sphere fit
+  rolls_deg: [0, 60, 120, 180, 240, 300]   # wrist-roll steps (joint 6, direction that stays inside +-2 pi), one RGB-D frame each
+retries: 2

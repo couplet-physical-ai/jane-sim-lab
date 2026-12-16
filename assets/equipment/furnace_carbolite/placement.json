@@ -1,0 +1,3 @@
+{"pose": {"x": -2.540, "y": 1.055, "z": 0.865, "yaw_deg": 0.0},
+ "mass_kg": 165.0,
+ "note": "Carbolite Gero CWF 13/65 standing on bench_mobile_3 (top z 0.865), door/front facing +x (room). Rests by friction, no mount. Back 7 mm off the west wall interior plane (x -3.019); catalogue depth 945 mm puts the front 2 cm proud of the scan's door face. Width centred on the scan (y 0.665..1.445)."}

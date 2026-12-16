@@ -1,0 +1,25 @@
+{
+ "id": "sample_discs_on_test_rig",
+ "usd": "assets/props/sample_discs_on_test_rig/sample_discs_on_test_rig.usda",
+ "parts": 3,
+ "triangles": 1088,
+ "bounds_local": [
+  -0.155,
+  -0.045,
+  0.0,
+  0.15,
+  0.045,
+  0.014
+ ],
+ "inventory_size": [
+  0.31,
+  0.092,
+  0.018
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

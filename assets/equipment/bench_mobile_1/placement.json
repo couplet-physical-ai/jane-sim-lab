@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 0.129,
+  "y": 4.025,
+  "z": 0.0,
+  "yaw_deg": -90.0
+ },
+ "note": "inventory pose; top 72 x 30-1/8 in centred on the scanned body x -0.78..1.04, top front edge y 3.642 (scan -y face 3.648), back edge 4.41 (wall 4.45). Free-standing on its 4 casters, brakes authored engaged.",
+ "mass_kg": 133.356
+}

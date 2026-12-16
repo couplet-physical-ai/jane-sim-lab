@@ -1,0 +1,11 @@
+{
+ "pose": {
+  "x": 2.645,
+  "y": 4.255,
+  "z": 0.85,
+  "yaw_deg": -90.0
+ },
+ "mass_kg": 5.349,
+ "note": "Sartorius Entris II BCA1203I-1S on bench_mobile_2's top (z 0.852), front (display) toward lab -y; scan footprint centre (2.645, 4.255). Rests by friction, no mount. The glass draft shield is not in the scan (LiDAR does not see glass): its height (0.345 m) comes from the catalogue; check clearance to the wall shelf/lamp above.",
+ "z_note": "z = bench_mobile_2 top collider under the asset (0.850); was 0.852 (a 2 mm placement drop at t=0, seen in the composed GPU settle 2026-11-12)"
+}

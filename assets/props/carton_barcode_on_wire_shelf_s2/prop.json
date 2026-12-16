@@ -1,0 +1,25 @@
+{
+ "id": "carton_barcode_on_wire_shelf_s2",
+ "usd": "assets/props/carton_barcode_on_wire_shelf_s2/carton_barcode_on_wire_shelf_s2.usda",
+ "parts": 4,
+ "triangles": 132,
+ "bounds_local": [
+  -0.1785,
+  -0.145,
+  0.0,
+  0.1801,
+  0.145,
+  0.2738
+ ],
+ "inventory_size": [
+  0.355,
+  0.29,
+  0.275
+ ],
+ "exceeds_envelope_mm": [
+  3.6,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

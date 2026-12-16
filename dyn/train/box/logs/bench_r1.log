@@ -1,0 +1,9 @@
+W1201 18:50:33.404069  113746 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+{"n": 4, "policy_steps": 150, "ball_pos_dev_m_max": 1.999741722769066e-06, "ball_pos_dev_m_median": 1.2276992421289545e-06, "first_step_dev_over_1mm": null, "credits_cpu": [], "credits_mjx": [], "wall_s_both": 15.8}
+{"n_envs": 256, "compile_s": 5.5, "env_steps_per_s": 8544, "physics_steps_per_s": 170882}
+{"n_envs": 1024, "compile_s": 5.3, "env_steps_per_s": 34765, "physics_steps_per_s": 695305}
+{"n_envs": 4096, "compile_s": 5.8, "env_steps_per_s": 112720, "physics_steps_per_s": 2254395}
+{"n_envs": 8192, "compile_s": 5.9, "env_steps_per_s": 170272, "physics_steps_per_s": 3405431}
+RESULT {"family": "r1-trap", "jax_devices": ["cuda:0"], "equivalence": {"n": 4, "policy_steps": 150, "ball_pos_dev_m_max": 1.999741722769066e-06, "ball_pos_dev_m_median": 1.2276992421289545e-06, "first_step_dev_over_1mm": null, "credits_cpu": [], "credits_mjx": [], "wall_s_both": 15.8}, "throughput": [{"n_envs": 256, "compile_s": 5.5, "env_steps_per_s": 8544, "physics_steps_per_s": 170882}, {"n_envs": 1024, "compile_s": 5.3, "env_steps_per_s": 34765, "physics_steps_per_s": 695305}, {"n_envs": 4096, "compile_s": 5.8, "env_steps_per_s": 112720, "physics_steps_per_s": 2254395}, {"n_envs": 8192, "compile_s": 5.9, "env_steps_per_s": 170272, "physics_steps_per_s": 3405431}]}

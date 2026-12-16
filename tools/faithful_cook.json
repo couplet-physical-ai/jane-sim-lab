@@ -1,0 +1,2361 @@
+{
+ "what": "convexHull colliders of the composed lab stage whose as-is cooked volume is > 1 % short; tools/faithful_cook.py write applies it",
+ "rule": "x100 about the centroid; if still > 1.0 % short, the smallest split depth (<= 3) within 0.5 %",
+ "measured_with": {
+  "kit": "110.4.0+feature.386251.187cf21b.gl",
+  "stage": "scenes/stage/physical_ai_lab_stage.usda"
+ },
+ "convex_hulls": 225,
+ "losing_gt_threshold": 180,
+ "sources": 65,
+ "xformOpOrder_in_other_layer": [],
+ "fix": [
+  {
+   "layer": "assets/equipment/cabinet_tall_2/cabinet_tall_2.usda",
+   "spec": "/cabinet_tall_2/handle/collision/hub",
+   "example_path": "/World/Lab/Equipment/cabinet_tall_2/handle/collision/hub",
+   "n_points": 60,
+   "asis_pct": -3.327352436635043,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -8.61721518235047e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "c126e554e25561dd1993df94cd1cde54f1763203b6cc61a888730ae89dfcf457",
+   "authored_volume": 8.552986228434932e-06
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/holder/collision/seat",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/holder/collision/seat",
+   "n_points": 60,
+   "asis_pct": -1.456826706910276,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -6.152148375327482e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "d90f132950c106224df6ab5d7c5edfbbd42fe9d9c43d57db55825d02bdf61dc8",
+   "authored_volume": 2.5132739847384687e-05
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/holder/collision/post_r",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/holder/collision/post_r",
+   "n_points": 60,
+   "asis_pct": -7.170659708112335,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.0236418498483084e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "8b7bb738cf67cb37b42fa2adcef99056c376228a322fcaf96191f687d4443639",
+   "authored_volume": 1.2346458233515863e-05
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/holder/collision/post_l",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/holder/collision/post_l",
+   "n_points": 60,
+   "asis_pct": -7.170659708112335,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.0236418498483084e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "8b7bb738cf67cb37b42fa2adcef99056c376228a322fcaf96191f687d4443639",
+   "authored_volume": 1.2346458233515863e-05
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/holder/collision/pivot_pedestal",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/holder/collision/pivot_pedestal",
+   "n_points": 60,
+   "asis_pct": -7.451509071891537,
+   "x100_pcts": [
+    0.0,
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": 7.09163696678319e-07,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "bdc1be1ee15c26eb2cab62950fd9aefafe67537ae20d6d2c7c1ca3f61fa3970c",
+   "authored_volume": 1.6398513364161086e-06
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/holder/collision/stop_pin_in",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/holder/collision/stop_pin_in",
+   "n_points": 60,
+   "asis_pct": -24.435977629502602,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.71653585883175e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "5fcc4e1585f8d5b165e865198b743b6556d634eab59ac4dc8bdf918e62074533",
+   "authored_volume": 5.280867068618173e-07
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/holder/collision/stop_pin_out",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/holder/collision/stop_pin_out",
+   "n_points": 60,
+   "asis_pct": -24.435977629502602,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.71653585883175e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "5fcc4e1585f8d5b165e865198b743b6556d634eab59ac4dc8bdf918e62074533",
+   "authored_volume": 5.280867068618173e-07
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/sensor_arm/collision/hub",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/sensor_arm/collision/hub",
+   "n_points": 60,
+   "asis_pct": -12.269402675481894,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -7.5398971067220125e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "3ac17978f64d1436cb1094a8689f6481be227dee051232325ed3e60363167b17",
+   "authored_volume": 3.617543870770338e-07
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/sensor_arm/collision/hub_cap",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/sensor_arm/collision/hub_cap",
+   "n_points": 60,
+   "asis_pct": -7.98106575419285,
+   "x100_pcts": [
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -6.118751665779705e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "71b977e8b7980616ff7d4e13cf687331bcfa8208d00b7c0cc0f6cb8fb51a93e8",
+   "authored_volume": 9.621127239620062e-08
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/sensor_arm/collision/lever_knob",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/sensor_arm/collision/lever_knob",
+   "n_points": 60,
+   "asis_pct": -12.132110765648425,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -8.547755490775326e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "41db27598eecce98f6f329eb378c812775cf0bd6fa32225ab64b97442b26f285",
+   "authored_volume": 2.2619467700549845e-07
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/sensor/collision/sensor_disc",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/sensor/collision/sensor_disc",
+   "n_points": 64,
+   "asis_pct": -12.129143202679034,
+   "x100_pcts": [
+    0.3061
+   ],
+   "depth": 0,
+   "after_pct": 0.30608208358176264,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "4d76130c57789a9b5b5c851255a4dc9bf52fd87fd0145981cf4b5fed86dba278",
+   "authored_volume": 3.2431817044413544e-07
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/head/collision/pad",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/head/collision/pad",
+   "n_points": 60,
+   "asis_pct": -2.0310697958396773,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -2.0190276888633753e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "1a755c0050e9c38c2813786e349872a2d4ce3ed05932792650798e8937fa71ec",
+   "authored_volume": 1.8849555470705728e-06
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/head/collision/rod",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/head/collision/rod",
+   "n_points": 60,
+   "asis_pct": -7.451505011000649,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -9.092137543726231e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "32f286e61dc0a2b0d53fac3b566c7d401c359b820a38aec774671535b3a6d49b",
+   "authored_volume": 8.046307634124072e-06
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/head/collision/weight",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/head/collision/weight",
+   "n_points": 60,
+   "asis_pct": -1.359702335248193,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.4946449146346274e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "3c8b86cf59bb0de7a2f094ad92d62ddfaebe4d855db7a8fcd981fea57b3ed4c0",
+   "authored_volume": 2.0106193282309066e-05
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/head/collision/knob",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/head/collision/knob",
+   "n_points": 60,
+   "asis_pct": -2.2738733035564,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.532436238870501e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "a13d24b58cc84108ce3b79579132efffb272018f330e1e2f4ff3b4adfd22e0fd",
+   "authored_volume": 9.817476579135035e-06
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/head/collision/rod_collar",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/head/collision/rod_collar",
+   "n_points": 60,
+   "asis_pct": -2.1767490328351276,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.7650961257359564e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "783db6aeb9fdb14616d3d096234428211e93e128359caa08a5979472a2e645ab",
+   "authored_volume": 2.035752136259649e-06
+  },
+  {
+   "layer": "assets/equipment/moisture_analyzer_white/moisture_analyzer_white.usda",
+   "spec": "/moisture_analyzer_white/pan/collision/stem",
+   "example_path": "/World/Lab/Equipment/moisture_analyzer_white/pan/collision/stem",
+   "n_points": 60,
+   "asis_pct": -6.716248466948579,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -6.118751665779705e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "61ee687c58b34a3b438ad249c07858b9ec245b877bc0ccf36382f1c93a5844e6",
+   "authored_volume": 3.07876071667842e-06
+  },
+  {
+   "layer": "assets/equipment/moisture_analyzer_white/moisture_analyzer_white.usda",
+   "spec": "/moisture_analyzer_white/pan/collision/collar",
+   "example_path": "/World/Lab/Equipment/moisture_analyzer_white/pan/collision/collar",
+   "n_points": 60,
+   "asis_pct": -1.4568299713067536,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.4946449164440094e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "7229854b3078d965f7dd20060ae8a1c74e5bbb435abeca7b92fd75ba68ac61cb",
+   "authored_volume": 2.5132741602886333e-06
+  },
+  {
+   "layer": "assets/equipment/handheld_tc_probe/handheld_tc_probe.usda",
+   "spec": "/handheld_tc_probe/probe/collision/collar",
+   "example_path": "/World/Lab/Equipment/handheld_thermometer_meter/probe/collision/collar",
+   "n_points": 60,
+   "asis_pct": -2.3224374571979367,
+   "x100_pcts": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "depth": 0,
+   "after_pct": 7.878331060672579e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "f4baf4ad0c9703c93ca0f96caf56d6199360eace45a512ccd24c67cfc9ae9f6c",
+   "authored_volume": 1.3618804423727883e-06
+  },
+  {
+   "layer": "assets/equipment/handheld_tc_probe/handheld_tc_probe.usda",
+   "spec": "/handheld_tc_probe/probe/collision/handle",
+   "example_path": "/World/Lab/Equipment/handheld_thermometer_meter/probe/collision/handle",
+   "n_points": 60,
+   "asis_pct": -6.764799652174508,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -4.490994917500224e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "241d6b911ed123d95d59cd63cbd7c22c7391c95383f63e1692b725a417f08b21",
+   "authored_volume": 1.7671459202210105e-05
+  },
+  {
+   "layer": "assets/equipment/handheld_tc_probe/handheld_tc_probe.usda",
+   "spec": "/handheld_tc_probe/probe/collision/shaft",
+   "example_path": "/World/Lab/Equipment/handheld_thermometer_meter/probe/collision/shaft",
+   "n_points": 60,
+   "asis_pct": -25.04410715560488,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.247484872799333e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "b7587f9b3db3df5aa6856408919dc9f21746647b4988cc0de7065adf1a623d7f",
+   "authored_volume": 7.238229834741162e-07
+  },
+  {
+   "layer": "assets/equipment/handheld_tc_probe/handheld_tc_probe.usda",
+   "spec": "/handheld_tc_probe/probe/collision/tip",
+   "example_path": "/World/Lab/Equipment/handheld_thermometer_meter/probe/collision/tip",
+   "n_points": 60,
+   "asis_pct": -8.26190784985686,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -4.788602979839647e-07,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "41355639562e9394ac2a743bd476f11ebd2d8b3b20b170e2dd467d10c71cb935",
+   "authored_volume": 8.482300058549631e-08
+  },
+  {
+   "layer": "assets/equipment/bench_scale_ne/bench_scale_ne.usda",
+   "spec": "/bench_scale_ne/pan/collision/stem",
+   "example_path": "/World/Lab/Equipment/bench_scale_ne/pan/collision/stem",
+   "n_points": 60,
+   "asis_pct": -6.764804687421744,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -4.740538987654078e-07,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "3ea407292643d5c73a044e4242df00b4b2afc7b53ec774702f120d915a7bf09e",
+   "authored_volume": 2.9248226521713035e-06
+  },
+  {
+   "layer": "assets/equipment/bench_scale_ne/bench_scale_ne.usda",
+   "spec": "/bench_scale_ne/pan/collision/collar",
+   "example_path": "/World/Lab/Equipment/bench_scale_ne/pan/collision/collar",
+   "n_points": 60,
+   "asis_pct": -1.505385107908118,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -9.061015573329537e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "8b493cd9b117f82731c93af346bb9bcce282715b34734087c350b9930b061473",
+   "authored_volume": 3.041061793711943e-06
+  },
+  {
+   "layer": "assets/props/task_lamp_articulated_benchw/task_lamp_articulated_benchw.usda",
+   "spec": "/task_lamp_articulated_benchw/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/task_lamp_articulated_benchw/collision/cyl0",
+   "n_points": 48,
+   "asis_pct": -1.9876611549458518,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.020800172329102e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "dc6900d818bb53c35b6e32603ec4b8a158978700d8bf738e74911e29a124a564",
+   "authored_volume": 0.0013292946579873336
+  },
+  {
+   "layer": "assets/props/task_lamp_tbar_benche/task_lamp_tbar_benche.usda",
+   "spec": "/task_lamp_tbar_benche/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/task_lamp_tbar_benche/collision/cyl0",
+   "n_points": 48,
+   "asis_pct": -1.9876480934633147,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -4.914384573681115e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "d9b983f939be1e1c9a346f1fb105709b7283bc340fa35971aca9eba4e207eb46",
+   "authored_volume": 0.0005534586070150085
+  },
+  {
+   "layer": "assets/equipment/flammables_cabinet/flammables_cabinet.usda",
+   "spec": "/flammables_cabinet/body/collision/foot_pad_0",
+   "example_path": "/World/Lab/Equipment/flammables_cabinet/body/collision/foot_pad_0",
+   "n_points": 60,
+   "asis_pct": -1.6025120815559295,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.0999780561498596e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "680854a4b3e45ebf78e800f6b805c241f2e4e0ec72effec49a63488f5ca1deba",
+   "authored_volume": 9.072920054053645e-06
+  },
+  {
+   "layer": "assets/equipment/flammables_cabinet/flammables_cabinet.usda",
+   "spec": "/flammables_cabinet/body/collision/foot_pad_1",
+   "example_path": "/World/Lab/Equipment/flammables_cabinet/body/collision/foot_pad_1",
+   "n_points": 60,
+   "asis_pct": -1.6025120815559295,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.0999780561498596e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "680854a4b3e45ebf78e800f6b805c241f2e4e0ec72effec49a63488f5ca1deba",
+   "authored_volume": 9.072920054053645e-06
+  },
+  {
+   "layer": "assets/equipment/flammables_cabinet/flammables_cabinet.usda",
+   "spec": "/flammables_cabinet/body/collision/foot_pad_2",
+   "example_path": "/World/Lab/Equipment/flammables_cabinet/body/collision/foot_pad_2",
+   "n_points": 60,
+   "asis_pct": -1.6025120815559295,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.0999780561498596e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "680854a4b3e45ebf78e800f6b805c241f2e4e0ec72effec49a63488f5ca1deba",
+   "authored_volume": 9.072920054053645e-06
+  },
+  {
+   "layer": "assets/equipment/flammables_cabinet/flammables_cabinet.usda",
+   "spec": "/flammables_cabinet/body/collision/foot_pad_3",
+   "example_path": "/World/Lab/Equipment/flammables_cabinet/body/collision/foot_pad_3",
+   "n_points": 60,
+   "asis_pct": -1.6025120815559295,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.0999780561498596e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "680854a4b3e45ebf78e800f6b805c241f2e4e0ec72effec49a63488f5ca1deba",
+   "authored_volume": 9.072920054053645e-06
+  },
+  {
+   "layer": "assets/props/container_white_on_flammable_cabinet/container_white_on_flammable_cabinet.usda",
+   "spec": "/container_white_on_flammable_cabinet/collision/hull0",
+   "example_path": "/World/Lab/Equipment/container_white_on_flammable_cabinet/collision/hull0",
+   "n_points": 682,
+   "asis_pct": -9.419130813822234,
+   "x100_pcts": [
+    -9.4191,
+    -4.6116,
+    -2.3739,
+    -0.9248
+   ],
+   "depth": 3,
+   "after_pct": -0.9247511161368929,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "9682922b104f78ada8bf5ab8f8de8443fb0355939ff30219b3443b24d67ae331",
+   "authored_volume": 0.016172043351263262,
+   "pieces": [
+    {
+     "sha256": "ab930ee4a1a1a15e33295be7d59355210bac37bdc1483a39981d5a9fdd54cece",
+     "centroid": [
+      -0.0034223472161976163,
+      -0.09912851806306332,
+      0.05124426454236731
+     ]
+    },
+    {
+     "sha256": "e17f3c90384817adc3eed0396b201a8f8fe739e08ef2a80dfe802b11c62a2f6b",
+     "centroid": [
+      -0.10194576345132328,
+      0.003658797223430952,
+      0.04913857533277283
+     ]
+    },
+    {
+     "sha256": "e1b7dbddbddd6950255d6a7faaec57e7e9c9317d5044da87cfda0efb7941780c",
+     "centroid": [
+      0.0997816372426828,
+      -0.003711658548255122,
+      0.05305553134456398
+     ]
+    },
+    {
+     "sha256": "954be23032a20d1532949b5e730a3fa067e53d556fa6d7dc90d6debed293a5e3",
+     "centroid": [
+      0.004337972109294392,
+      0.10010040219724872,
+      0.05225729871942378
+     ]
+    },
+    {
+     "sha256": "0f8696bd97668d29dfcb172465efc558a804d8441807c327324b49b852b43a86",
+     "centroid": [
+      0.06741740763427133,
+      -0.08174552627958219,
+      0.22519639804556887
+     ]
+    },
+    {
+     "sha256": "452de3c3dcbdc9e7a381d67b546e861390dc74f409fd84cd8a2bdf0ad2316ad1",
+     "centroid": [
+      -0.07203238659323234,
+      -0.04751640232699447,
+      0.24121245253311263
+     ]
+    },
+    {
+     "sha256": "68c6bebd5b823e8c2e33e13472214538133dab52bc68c3de88ead8e5742f44b3",
+     "centroid": [
+      0.07735508756203806,
+      0.06096146713897306,
+      0.226943038789403
+     ]
+    },
+    {
+     "sha256": "1c32ae711a9073df6db2a566daeb8717a65e055fa1b3e7c56448321744f987aa",
+     "centroid": [
+      -0.06708158156632468,
+      0.07852176741113422,
+      0.23109523965631978
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/post_0",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/post_0",
+   "n_points": 60,
+   "asis_pct": -3.1837888265288687,
+   "x100_pcts": [
+    -3.1352,
+    -1.3354,
+    -0.0203,
+    -0.0309
+   ],
+   "depth": 2,
+   "after_pct": -0.0203147789844327,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "693ed622761658d9d6221e7ffb2119b278efc2b83398b4948fdb2a11f063131e",
+   "authored_volume": 0.0010971990286865194,
+   "pieces": [
+    {
+     "sha256": "20e7f3776b4deee4934d0b8d7e20db15027a6a58d6b6e9eb4a16664ee8d121d5",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      -0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "78dbc278623073768251995c614fec547b8734c53c979410d031efc8671f80f1",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      -0.213685851348
+     ]
+    },
+    {
+     "sha256": "6b108afd4a738b19177c4294e498b0888bd51562ef8330a729ae49103055dfbd",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "f09966de3e830d8f1390fbaae6e58ed1cf33a0c6a7bf07aa6220203b04187451",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      0.213685851348
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/foot_0",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/foot_0",
+   "n_points": 60,
+   "asis_pct": -2.5166696581351085,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -3.7091626521995098e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "24d5e177096eae8d9e087f835c378673afff8571211599e117328bfb65ef0140",
+   "authored_volume": 7.914810633144175e-06
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/post_1",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/post_1",
+   "n_points": 60,
+   "asis_pct": -3.1837888265288687,
+   "x100_pcts": [
+    -3.1352,
+    -1.3354,
+    -0.0203,
+    -0.0309
+   ],
+   "depth": 2,
+   "after_pct": -0.0203147789844327,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "693ed622761658d9d6221e7ffb2119b278efc2b83398b4948fdb2a11f063131e",
+   "authored_volume": 0.0010971990286865194,
+   "pieces": [
+    {
+     "sha256": "20e7f3776b4deee4934d0b8d7e20db15027a6a58d6b6e9eb4a16664ee8d121d5",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      -0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "78dbc278623073768251995c614fec547b8734c53c979410d031efc8671f80f1",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      -0.213685851348
+     ]
+    },
+    {
+     "sha256": "6b108afd4a738b19177c4294e498b0888bd51562ef8330a729ae49103055dfbd",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "f09966de3e830d8f1390fbaae6e58ed1cf33a0c6a7bf07aa6220203b04187451",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      0.213685851348
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/foot_1",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/foot_1",
+   "n_points": 60,
+   "asis_pct": -2.5166696581351085,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -3.7091626521995098e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "24d5e177096eae8d9e087f835c378673afff8571211599e117328bfb65ef0140",
+   "authored_volume": 7.914810633144175e-06
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/post_2",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/post_2",
+   "n_points": 60,
+   "asis_pct": -3.1837888265288687,
+   "x100_pcts": [
+    -3.1352,
+    -1.3354,
+    -0.0203,
+    -0.0309
+   ],
+   "depth": 2,
+   "after_pct": -0.0203147789844327,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "693ed622761658d9d6221e7ffb2119b278efc2b83398b4948fdb2a11f063131e",
+   "authored_volume": 0.0010971990286865194,
+   "pieces": [
+    {
+     "sha256": "20e7f3776b4deee4934d0b8d7e20db15027a6a58d6b6e9eb4a16664ee8d121d5",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      -0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "78dbc278623073768251995c614fec547b8734c53c979410d031efc8671f80f1",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      -0.213685851348
+     ]
+    },
+    {
+     "sha256": "6b108afd4a738b19177c4294e498b0888bd51562ef8330a729ae49103055dfbd",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "f09966de3e830d8f1390fbaae6e58ed1cf33a0c6a7bf07aa6220203b04187451",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      0.213685851348
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/foot_2",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/foot_2",
+   "n_points": 60,
+   "asis_pct": -2.5166696581351085,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -3.7091626521995098e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "24d5e177096eae8d9e087f835c378673afff8571211599e117328bfb65ef0140",
+   "authored_volume": 7.914810633144175e-06
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/post_3",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/post_3",
+   "n_points": 60,
+   "asis_pct": -3.1837888265288687,
+   "x100_pcts": [
+    -3.1352,
+    -1.3354,
+    -0.0203,
+    -0.0309
+   ],
+   "depth": 2,
+   "after_pct": -0.0203147789844327,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "693ed622761658d9d6221e7ffb2119b278efc2b83398b4948fdb2a11f063131e",
+   "authored_volume": 0.0010971990286865194,
+   "pieces": [
+    {
+     "sha256": "20e7f3776b4deee4934d0b8d7e20db15027a6a58d6b6e9eb4a16664ee8d121d5",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      -0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "78dbc278623073768251995c614fec547b8734c53c979410d031efc8671f80f1",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      -0.213685851348
+     ]
+    },
+    {
+     "sha256": "6b108afd4a738b19177c4294e498b0888bd51562ef8330a729ae49103055dfbd",
+     "centroid": [
+      -3.8803025120533843e-19,
+      1.8260247115545337e-19,
+      0.6860440490647793
+     ]
+    },
+    {
+     "sha256": "f09966de3e830d8f1390fbaae6e58ed1cf33a0c6a7bf07aa6220203b04187451",
+     "centroid": [
+      -3.205467292565839e-19,
+      0.0,
+      0.213685851348
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/wire_shelf/wire_shelf.usda",
+   "spec": "/wire_shelf/body/collision/foot_3",
+   "example_path": "/World/Lab/Equipment/wire_shelf/body/collision/foot_3",
+   "n_points": 60,
+   "asis_pct": -2.5166696581351085,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -3.7091626521995098e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "24d5e177096eae8d9e087f835c378673afff8571211599e117328bfb65ef0140",
+   "authored_volume": 7.914810633144175e-06
+  },
+  {
+   "layer": "assets/props/dark_panels_leaning_east_wall/dark_panels_leaning_east_wall.usda",
+   "spec": "/dark_panels_leaning_east_wall/collision/hull0",
+   "example_path": "/World/Lab/Equipment/dark_panels_leaning_east_wall/collision/hull0",
+   "n_points": 241,
+   "asis_pct": -1.0100505558575394,
+   "x100_pcts": [
+    -1.0101,
+    -0.3205,
+    -0.3127,
+    -0.1221
+   ],
+   "depth": 1,
+   "after_pct": -0.32050824444302495,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "dfc58f7acb9581bdf48d01b6581969a90545541d3175806fcd5f01062c97e1b9",
+   "authored_volume": 0.24152014304304156,
+   "pieces": [
+    {
+     "sha256": "0ff96be0a293bf708dc9fcb090992849e349aadfc785439ab43eab9a4ca3216b",
+     "centroid": [
+      -0.06774017497664828,
+      -0.661272982756713,
+      0.508005008264306
+     ]
+    },
+    {
+     "sha256": "39a244d446b6e0c86200078b2b434b290b5a28363d4db22154c3fa0381cb12c6",
+     "centroid": [
+      -0.06636697530654798,
+      0.6835137872294033,
+      0.5183656029001135
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/deep_fryer_white/deep_fryer_white.usda",
+   "spec": "/deep_fryer_white/collision/hull0",
+   "example_path": "/World/Lab/Equipment/deep_fryer_white/collision/hull0",
+   "n_points": 252,
+   "asis_pct": -1.6328968108664732,
+   "x100_pcts": [
+    -1.6329,
+    -0.5047,
+    -0.2143,
+    -0.0998
+   ],
+   "depth": 2,
+   "after_pct": -0.21430704156291358,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "24db189084ba99775a58b284496e8aedf6e4bf6de7821fef3d3f89e6cd05df06",
+   "authored_volume": 0.029296891021364815,
+   "pieces": [
+    {
+     "sha256": "cfd3b4b851a176daf2e7ddf36bb70899d5562d4200f5406dadbe0a09f4982c22",
+     "centroid": [
+      0.1611832054717532,
+      0.13582516054348823,
+      0.08097629507047487
+     ]
+    },
+    {
+     "sha256": "c0013d2f7db0bf7c2974db174076583fd23321f91ad2c8af2b0ea58fb9255d4b",
+     "centroid": [
+      0.15384985598108836,
+      -0.12639789432674223,
+      0.07999763475936858
+     ]
+    },
+    {
+     "sha256": "34f8f3426f1541cfcba5bdf7db98082270f71a14893e8bd200d2f96849f4d45e",
+     "centroid": [
+      -0.12593713870859854,
+      0.13980865919232963,
+      0.07570900054239588
+     ]
+    },
+    {
+     "sha256": "6bceaf503625765e5e3141bd9d06c6b116e1c8762c801098d39a0564e7ef0baa",
+     "centroid": [
+      -0.15490260610538453,
+      -0.11333260077139881,
+      0.06659839203877621
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/office_chair_under_table/office_chair_under_table.usda",
+   "spec": "/office_chair_under_table/collision/base",
+   "example_path": "/World/Lab/Equipment/office_chair_under_table/collision/base",
+   "n_points": 216,
+   "asis_pct": -2.018708748506088,
+   "x100_pcts": [
+    -2.0161,
+    -0.6073,
+    -0.1732,
+    -0.0784
+   ],
+   "depth": 2,
+   "after_pct": -0.1732156178274733,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "3e2c45b188f7d0ccffbaf297282e328c81341a268cd2a7f9cc4bc17465969b11",
+   "authored_volume": 0.01417862522633744,
+   "pieces": [
+    {
+     "sha256": "24c90742806933ff27e4cb922c0bc159dd8b7871b33f3bcba0e08833c49d40dd",
+     "centroid": [
+      0.10241268986545192,
+      -0.11041771500124369,
+      0.05076165914496818
+     ]
+    },
+    {
+     "sha256": "46827aa8c04a31f7eee61a6dfd530f567d63c1b321f8a498c28cd5a0c7216f25",
+     "centroid": [
+      0.11361690702460711,
+      0.0960740210849844,
+      0.05679647073009041
+     ]
+    },
+    {
+     "sha256": "f4202032ac5d0824c9856aee112a712a97bbb9408778b6ec08713dc69293e3bb",
+     "centroid": [
+      -0.11256663527525619,
+      0.10562863447394749,
+      0.05240257583196109
+     ]
+    },
+    {
+     "sha256": "8c72f6ef620693b08ce9459082461ed45663726ce0427a3a62580d9b1ab14fd2",
+     "centroid": [
+      -0.09964701185720304,
+      -0.10131628520956751,
+      0.05261327649887962
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/office_chair_under_table/office_chair_under_table.usda",
+   "spec": "/office_chair_under_table/collision/seat",
+   "example_path": "/World/Lab/Equipment/office_chair_under_table/collision/seat",
+   "n_points": 256,
+   "asis_pct": -2.627111208248544,
+   "x100_pcts": [
+    -2.6125,
+    -1.2772,
+    -0.4932,
+    -0.2472
+   ],
+   "depth": 2,
+   "after_pct": -0.4931879771544235,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "164eaa85fc504447f3bef81238292cf1aacf77947f763fcedd8d3b030ae917c0",
+   "authored_volume": 0.02212160538134513,
+   "pieces": [
+    {
+     "sha256": "91971657943021a16f062ebdf14c6556309955dddb7057b62803b5a6c1f296ec",
+     "centroid": [
+      0.14966825819959853,
+      0.1590136684653235,
+      0.446429617466669
+     ]
+    },
+    {
+     "sha256": "c5f5254ada65347d69408a43af0a556ef004017c5122be589cc76254b8167e94",
+     "centroid": [
+      -0.14462542808372675,
+      0.15624010145472442,
+      0.445196085884974
+     ]
+    },
+    {
+     "sha256": "32b42fe498d79c59186b5053b8b068af26286c38e6252618f61e3e93114a87ea",
+     "centroid": [
+      0.14302633815482754,
+      -0.14905711995521753,
+      0.44221618065414353
+     ]
+    },
+    {
+     "sha256": "4523d157622b38ce22e25d4faac5e05dced69b712fbf2a39b047c4fa3fa22fe4",
+     "centroid": [
+      -0.15164842689511387,
+      -0.15816658388159532,
+      0.44663275299603056
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/office_chair_under_table/office_chair_under_table.usda",
+   "spec": "/office_chair_under_table/collision/back",
+   "example_path": "/World/Lab/Equipment/office_chair_under_table/collision/back",
+   "n_points": 182,
+   "asis_pct": -2.6034303812964326,
+   "x100_pcts": [
+    -2.6034,
+    -1.0917,
+    -0.4118,
+    -0.1191
+   ],
+   "depth": 2,
+   "after_pct": -0.41184944676871593,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "c29be4d83b2b581c25398ed03da5f25d46a16280423bf9d68e3286cafa5f9bec",
+   "authored_volume": 0.01215259364962286,
+   "pieces": [
+    {
+     "sha256": "57af1f0dbd007175cf5555c4876b85223e02dd2e38b6fe3ca94e543c1b3543f8",
+     "centroid": [
+      -0.23827365047238147,
+      -0.15885548500368266,
+      0.5822806821218361
+     ]
+    },
+    {
+     "sha256": "3b66646c709fa70b376185cdbd38d6c0a0b64a3888e6c7a119151558c808eb8d",
+     "centroid": [
+      -0.2732526880091125,
+      -0.1524309862550335,
+      0.7413954434577588
+     ]
+    },
+    {
+     "sha256": "08132a51252f4a3f7060eb7706febe8424c9cec2872a1184a1de857c11ca3733",
+     "centroid": [
+      -0.23556183673269893,
+      0.15645759785804814,
+      0.5730913006296321
+     ]
+    },
+    {
+     "sha256": "b8879054dcaf1b71011dd6b788e2d39f5b3fb525931884582a53903bf3bd9568",
+     "centroid": [
+      -0.27289058772045116,
+      0.15086284120091054,
+      0.7390771386162049
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/cabinet_short_1/cabinet_short_1.usda",
+   "spec": "/cabinet_short_1/handle/collision/hub",
+   "example_path": "/World/Lab/Equipment/cabinet_short_1/handle/collision/hub",
+   "n_points": 60,
+   "asis_pct": -3.3273524366350227,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -8.61721516108317e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "c126e554e25561dd1993df94cd1cde54f1763203b6cc61a888730ae89dfcf457",
+   "authored_volume": 8.552986228434932e-06
+  },
+  {
+   "layer": "assets/equipment/cabinet_tall_1/cabinet_tall_1.usda",
+   "spec": "/cabinet_tall_1/handle/collision/hub",
+   "example_path": "/World/Lab/Equipment/cabinet_tall_1/handle/collision/hub",
+   "n_points": 60,
+   "asis_pct": -3.3273524366350227,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -8.61721516108317e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "c126e554e25561dd1993df94cd1cde54f1763203b6cc61a888730ae89dfcf457",
+   "authored_volume": 8.552986228434932e-06
+  },
+  {
+   "layer": "assets/props/boxed_tool_with_grey_case/boxed_tool_with_grey_case.usda",
+   "spec": "/boxed_tool_with_grey_case/collision/case",
+   "example_path": "/World/Lab/Equipment/boxed_tool_with_grey_case/collision/case",
+   "n_points": 216,
+   "asis_pct": -1.6586665568088035,
+   "x100_pcts": [
+    -1.6538,
+    -0.2985,
+    -0.1365,
+    -0.0309
+   ],
+   "depth": 1,
+   "after_pct": -0.2985438303749118,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "a589eb3c7f0550d1bdd0aaf8c85f3da78268fba3e031fb589695f7beed257e04",
+   "authored_volume": 0.010430659089397989,
+   "pieces": [
+    {
+     "sha256": "26cf2282f1208bd305a1c3b7dd35f89f610e5ba24e7f47f8d5502c10d03f26fc",
+     "centroid": [
+      -0.09087248993599155,
+      0.0931707430571069,
+      0.07646726196454744
+     ]
+    },
+    {
+     "sha256": "bf0fa8ec45e3fa4015d93a8ac3057c77054c22fa05f180a05b52ab096d0aa823",
+     "centroid": [
+      0.12887249078379015,
+      0.0931707430571069,
+      0.07646726196454744
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/boxed_tool_with_grey_case/boxed_tool_with_grey_case.usda",
+   "spec": "/boxed_tool_with_grey_case/collision/block",
+   "example_path": "/World/Lab/Equipment/boxed_tool_with_grey_case/collision/block",
+   "n_points": 216,
+   "asis_pct": -2.529077349106658,
+   "x100_pcts": [
+    -2.5343,
+    -0.9342,
+    -0.7221,
+    -0.2416
+   ],
+   "depth": 3,
+   "after_pct": -0.24157684605993807,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "37a03f21d40bafed4fcfc2683317526aa0bc64e0473720d18fbe27a6d7625170",
+   "authored_volume": 0.005775549871328593,
+   "pieces": [
+    {
+     "sha256": "bab96a3eef9c6cbf834ec47931a5d04e8ad7fcca5cd4266f37752a1f5cb5dc73",
+     "centroid": [
+      0.1495256668427395,
+      0.16373779066539026,
+      0.1829219203595287
+     ]
+    },
+    {
+     "sha256": "eaa6f963969ba3d0da8d1240560c7b368dea6bf2092f8e15cbc44bb0ef86a4f4",
+     "centroid": [
+      0.1475680107372294,
+      0.1654282678159794,
+      0.29005308574363275
+     ]
+    },
+    {
+     "sha256": "68a72dcd930e63760132b22723357ffcd99873eac3d3d6adeaaa68a281287eda",
+     "centroid": [
+      0.03525458908900216,
+      0.16219565178283632,
+      0.18128620325317077
+     ]
+    },
+    {
+     "sha256": "2798bd0abf65d45c72e09e118893b324ba2dba07ad25e3b32022e3882327c924",
+     "centroid": [
+      0.0339041000652487,
+      0.1590892354904746,
+      0.2891600561778952
+     ]
+    },
+    {
+     "sha256": "5912d551e7073e1c452249b71675a13c74a6489f0022602943332715853b317a",
+     "centroid": [
+      0.15342174106526596,
+      0.018467832053277573,
+      0.18074034623639929
+     ]
+    },
+    {
+     "sha256": "faa8586b9302b578a6735b207e4210bfcad8397a68e0b8fd8156dd8bfa5a79a8",
+     "centroid": [
+      0.14527957200232378,
+      0.022935727224453906,
+      0.28750606923158567
+     ]
+    },
+    {
+     "sha256": "c59d0c72f43fc9fcccda2081f99487230922b0dd9a0e77e1ac6d1efde048336c",
+     "centroid": [
+      0.03517029288061645,
+      0.017956670636014888,
+      0.18041127746322788
+     ]
+    },
+    {
+     "sha256": "fa85aa09a035d8b02b8544bc1b6e25bac6018ad4f0b3d2e1d60a49bf9b29952a",
+     "centroid": [
+      0.03305118687574501,
+      0.01815872023481489,
+      0.2913515993584274
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/densetone/densetone.usda",
+   "spec": "/densetone{size=d25}{shape=sphere}collision",
+   "example_path": "/World/Lab/Equipment/denstone_carton_open/balls/b_000/collision",
+   "n_points": 56,
+   "asis_pct": -9.945312356584294,
+   "x100_pcts": [
+    -9.9453,
+    -0.5289,
+    -0.0014,
+    -0.0004
+   ],
+   "depth": 2,
+   "after_pct": -0.0014065617274761743,
+   "order_layer_ok": true,
+   "instances": 116,
+   "points_sha256": "57d64b42b2bb67c178277f1c8945098b83bb9ccd547bb932268b311b48b2a7ac",
+   "authored_volume": 0.011107647184997202,
+   "pieces": [
+    {
+     "sha256": "65e4a35da75a6773ec18590173c17271b27e3b265d5839370bed70b533f587ce",
+     "centroid": [
+      0.060376931340734394,
+      -0.01980816734312813,
+      -0.020018969624749042
+     ]
+    },
+    {
+     "sha256": "576454f3a45b6974e1f58835215c13e1239278792707f5557d137de3cc6056d9",
+     "centroid": [
+      0.027158173884108974,
+      0.03522991072953262,
+      0.045405708357726025
+     ]
+    },
+    {
+     "sha256": "317dc7e8ca14741f4fe2edf191b42e4241fed5a91439d69c664c40edb176d01f",
+     "centroid": [
+      -0.05066962770857748,
+      0.04164300453562229,
+      -0.011852411445134707
+     ]
+    },
+    {
+     "sha256": "5b7d90c9b75982e16d69a77a62a42d32c261dead373e4ce2d343e69130d51423",
+     "centroid": [
+      -0.03477740121569211,
+      -0.04921698749079839,
+      -0.024168574538900728
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/perforated_disc_white/perforated_disc_white.usda",
+   "spec": "/perforated_disc_white/collision/hull0",
+   "example_path": "/World/Lab/Equipment/perforated_disc_white/collision/hull0",
+   "n_points": 288,
+   "asis_pct": -2.137230795911333,
+   "x100_pcts": [
+    -2.2342,
+    -0.5883,
+    -0.1045,
+    -0.0024
+   ],
+   "depth": 2,
+   "after_pct": -0.10447401127198465,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "406dfb2c982176115ade990ec82c1d6879e7e2782980184879f3db551f0beef3",
+   "authored_volume": 0.05916988352308208,
+   "pieces": [
+    {
+     "sha256": "d246c990fdef63168db05c576b3a02a94cdfce056656d59be119f59140c73b1b",
+     "centroid": [
+      0.03540419562697583,
+      -0.2360309039580581,
+      0.2553603744426952
+     ]
+    },
+    {
+     "sha256": "f26c0e36a45e6869b8708c82101471f35dda76890acdb3d262af88564f67349f",
+     "centroid": [
+      -0.031239007529275737,
+      -0.22719271515023978,
+      0.679666506364154
+     ]
+    },
+    {
+     "sha256": "b6c2112fb61aa3561f5d4aad497634c9c031d703a041059bf44dce7e6132fd78",
+     "centroid": [
+      0.031098147146055008,
+      0.2393977716573308,
+      0.2699744654686689
+     ]
+    },
+    {
+     "sha256": "66964a5b4462246ec54964b6fa7f0cfe7d83390d80213056689d860618fe5509",
+     "centroid": [
+      -0.03237677915709146,
+      0.23006485789753045,
+      0.6879547049400285
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/white_capped_container_a/white_capped_container_a.usda",
+   "spec": "/white_capped_container_a/collision/body",
+   "example_path": "/World/Lab/Equipment/white_capped_container_a/collision/body",
+   "n_points": 262,
+   "asis_pct": -5.799517085420442,
+   "x100_pcts": [
+    -5.4964,
+    -1.9114,
+    -0.9787,
+    -0.2217
+   ],
+   "depth": 3,
+   "after_pct": -0.22167264009692222,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "5bc2ce87569c6f5b702d0529d101f30964b84a3284a6af95e48fb1e1840da402",
+   "authored_volume": 0.02648042397489321,
+   "pieces": [
+    {
+     "sha256": "598dbf154e8945fd76e8ca2262e41920d36f7c1228d7946cb5205f0c38f466c4",
+     "centroid": [
+      0.07911174750447006,
+      0.06209126044351251,
+      0.3351709344135852
+     ]
+    },
+    {
+     "sha256": "f895d206e2cfcf73a242aaa8ffc8c0126ecb1c324a27be955d207f42da0f9cfb",
+     "centroid": [
+      0.08027881030569232,
+      -0.05942424741465764,
+      0.33413819247558274
+     ]
+    },
+    {
+     "sha256": "a805a0c9d67aeef99f705b003926773a1a3f477644964039de1d0bc713113e8f",
+     "centroid": [
+      -0.07238404998043448,
+      -0.07539417634328177,
+      0.3175200230477224
+     ]
+    },
+    {
+     "sha256": "e9d73b4b76ae0cc940fa44bcc611aa2b0e7929d4efde2f808ba48cd6a8e1221c",
+     "centroid": [
+      -0.07518205020447266,
+      0.07324957731816516,
+      0.31579564106866825
+     ]
+    },
+    {
+     "sha256": "6331192a45e6577b80c8f0fa5f68e6e7005b48651a227db6daa53f176a9fc1c6",
+     "centroid": [
+      0.09786600757011052,
+      -0.08357438410796553,
+      0.0671025476115281
+     ]
+    },
+    {
+     "sha256": "cc7b9b55a0f21cc08397dfbd70792d2fdfda8e1bbe3a310fda2ee5df22ffc317",
+     "centroid": [
+      0.09542274775828859,
+      0.08504070849683773,
+      0.06499529275052134
+     ]
+    },
+    {
+     "sha256": "6aca116c8e0b31cbd062c83bdcfdbfce356b7f547c05123480b8573b04dd04c8",
+     "centroid": [
+      -0.08817483346353538,
+      0.07891979377809814,
+      0.07541893482289018
+     ]
+    },
+    {
+     "sha256": "3e348ad4e7610f8728181640de476f2a83b855efd07891442ef623e752c8273b",
+     "centroid": [
+      -0.08919177892386154,
+      -0.08318070478812462,
+      0.07334187680074294
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/white_capped_container_b/white_capped_container_b.usda",
+   "spec": "/white_capped_container_b/collision/body",
+   "example_path": "/World/Lab/Equipment/white_capped_container_b/collision/body",
+   "n_points": 262,
+   "asis_pct": -5.128853497783511,
+   "x100_pcts": [
+    -5.1289,
+    -2.2031,
+    -0.9869,
+    -0.353
+   ],
+   "depth": 3,
+   "after_pct": -0.35303061945069925,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "64543ecd5526c5bf72b584e786e5628a8c69ddbd0f2e3686b0333c011cdf647f",
+   "authored_volume": 0.03250379777669698,
+   "pieces": [
+    {
+     "sha256": "ff7c48d16dc2f83f19502ff434c16897c28d00448d28deef095ec08d776e09d8",
+     "centroid": [
+      0.09951322026549791,
+      0.0656180609397697,
+      0.32490980216717735
+     ]
+    },
+    {
+     "sha256": "00e85d6ba1726fbee21c99df0dba0cd1e0ff6dc032558f44bfb0d800b2642c36",
+     "centroid": [
+      0.09925739364037135,
+      -0.06414425693318596,
+      0.3288871419173487
+     ]
+    },
+    {
+     "sha256": "42fb59d6e072f5d529a4d96e096b1f55c6e87aea740ee29c9aae5e0f082f2c16",
+     "centroid": [
+      -0.08437859762740064,
+      0.077386185826683,
+      0.3177867676557985
+     ]
+    },
+    {
+     "sha256": "22783a75cec1b923e10cf3bf5c16f00dfe36052a0a1c46b20e25320635b2b5b3",
+     "centroid": [
+      -0.0868107621590127,
+      -0.0769136113096392,
+      0.31765107537520326
+     ]
+    },
+    {
+     "sha256": "719e7bd0ddef3c04a2f4fafdc973af5cb52b6d9111f6208e54f54d0cefb7c44e",
+     "centroid": [
+      0.10598621132458758,
+      0.08746167936673256,
+      0.06472957530946584
+     ]
+    },
+    {
+     "sha256": "afa3923d8327bf9876f45c3408ed585c2d36505fc8683b366ed5669763087831",
+     "centroid": [
+      0.1034768947458325,
+      -0.09189420607638996,
+      0.06239508633937551
+     ]
+    },
+    {
+     "sha256": "10223a6f9c9d2d0c99970f8b3aeaa0b024144c51c90ce947d037fabc6f20a8c7",
+     "centroid": [
+      -0.11434145359392733,
+      -0.09210950341973337,
+      0.06932130897507868
+     ]
+    },
+    {
+     "sha256": "97a6960175bf864d9cbd5fbac11bb496cfb79c50ad08522f4dd4c3f5b6f795e6",
+     "centroid": [
+      -0.10837742104728444,
+      0.0950367795447918,
+      0.06329394606281734
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/props/yellow_object_behind_containers/yellow_object_behind_containers.usda",
+   "spec": "/yellow_object_behind_containers/collision/hull0",
+   "example_path": "/World/Lab/Equipment/yellow_object_behind_containers/collision/hull0",
+   "n_points": 256,
+   "asis_pct": -5.452314174199814,
+   "x100_pcts": [
+    -5.4523,
+    -2.7021,
+    -0.6939,
+    -0.5891
+   ],
+   "depth": 3,
+   "after_pct": -0.5890602837475449,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "26f386598724ee0d9003dfddb37462fbfb1a56227b902aa3c549cef118c5e495",
+   "authored_volume": 0.00986008201663699,
+   "pieces": [
+    {
+     "sha256": "28f60479207545c0814245911feeb300caac8f847f2fce550607f46f99c70a57",
+     "centroid": [
+      0.06458603866371852,
+      -0.0017074401842352943,
+      0.1735779204330059
+     ]
+    },
+    {
+     "sha256": "98d9f5634eb6bf46fac5eab3dff7d4288e8cc734628572ce3e70f7e382bf1fcb",
+     "centroid": [
+      -0.06766015009050003,
+      0.003967507698579545,
+      0.17039054471301143
+     ]
+    },
+    {
+     "sha256": "9ea922f66eb8efc79b62842f1d8da2834eeb9bd8b74794c1f66d9a1ab09cf45f",
+     "centroid": [
+      0.06301630215251379,
+      0.00033288149012930963,
+      0.03566003592190801
+     ]
+    },
+    {
+     "sha256": "46120a6587b1e98fcf711edd6527a80832e482e2fe3984f224fe8321d471ddff",
+     "centroid": [
+      -0.06990220155985626,
+      -0.0022426613050703123,
+      0.05626348399394789
+     ]
+    },
+    {
+     "sha256": "7d6fb267d9655bd1ce5ceee40e6b6d7b879f86d09212f7d716a29dd130e14def",
+     "centroid": [
+      0.009039845893813974,
+      0.0,
+      0.39949600727165435
+     ]
+    },
+    {
+     "sha256": "8ca6eb2e99b6b606724881f3dc3a17a8ad6f059182e9d19e683c23e5eb2c0bc3",
+     "centroid": [
+      -0.06402613672056899,
+      0.0,
+      0.4154262762561175
+     ]
+    },
+    {
+     "sha256": "da0ac376e4bd9b61b7a10ba267cc1b25b74a997d22bb2970602cec5da256b4f4",
+     "centroid": [
+      0.03917402689743481,
+      0.0,
+      0.29813261000919566
+     ]
+    },
+    {
+     "sha256": "9e5318d163a5aa93f91d33dd3c73f45d1929fb69284d33411ce32f5425169902",
+     "centroid": [
+      -0.08459158059118321,
+      0.0,
+      0.2575286340385888
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/door_vestibule/door_vestibule.usda",
+   "spec": "/door_vestibule/lever/collision/spindle",
+   "example_path": "/World/Lab/Equipment/door_vestibule/lever/collision/spindle",
+   "n_points": 60,
+   "asis_pct": -6.764796900803804,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -3.2203769674877373e-07,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "01df6145e27c72f99ac94325189172fb7b123f12b383756384f24a093933ef66",
+   "authored_volume": 7.289123482960017e-06
+  },
+  {
+   "layer": "assets/equipment/door_vestibule/door_vestibule.usda",
+   "spec": "/door_vestibule/lever/collision/hub_push",
+   "example_path": "/World/Lab/Equipment/door_vestibule/lever/collision/hub_push",
+   "n_points": 60,
+   "asis_pct": -3.3273524764209848,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -6.827798683092622e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "3775b27b8bf1595c1f82c8ac27b35f28e72d9f4927c7487823d8190cdc79059c",
+   "authored_volume": 2.3524245776591262e-05
+  },
+  {
+   "layer": "assets/equipment/door_vestibule/door_vestibule.usda",
+   "spec": "/door_vestibule/lever/collision/hub_pull",
+   "example_path": "/World/Lab/Equipment/door_vestibule/lever/collision/hub_pull",
+   "n_points": 60,
+   "asis_pct": -3.3273524764209848,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -6.827798683092622e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "3775b27b8bf1595c1f82c8ac27b35f28e72d9f4927c7487823d8190cdc79059c",
+   "authored_volume": 2.3524245776591262e-05
+  },
+  {
+   "layer": "assets/equipment/door_vestibule/door_vestibule.usda",
+   "spec": "/door_vestibule/lever/collision/grip_push",
+   "example_path": "/World/Lab/Equipment/door_vestibule/lever/collision/grip_push",
+   "n_points": 60,
+   "asis_pct": -3.3273609058717137,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.7478194790085606e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "24d2d9a3fe92ad042e321befa92e569c2b7ee5e909e577369f541c21685643bd",
+   "authored_volume": 3.26058054870497e-05
+  },
+  {
+   "layer": "assets/equipment/door_vestibule/door_vestibule.usda",
+   "spec": "/door_vestibule/lever/collision/grip_pull",
+   "example_path": "/World/Lab/Equipment/door_vestibule/lever/collision/grip_pull",
+   "n_points": 60,
+   "asis_pct": -3.3273609058717137,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.7478194790085606e-05,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "24d2d9a3fe92ad042e321befa92e569c2b7ee5e909e577369f541c21685643bd",
+   "authored_volume": 3.26058054870497e-05
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/pipe1",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/pipe1",
+   "n_points": 14,
+   "asis_pct": -1.0506389523726307,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -1.987875120288629e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "ac8e7813102b8916f61e3b06aff798ad43bc6a4403541b702a862c9580136434",
+   "authored_volume": 8.138522551128537e-05
+  },
+  {
+   "layer": "assets/props/slag_fragments_table_centre/slag_fragments_table_centre.usda",
+   "spec": "/slag_fragments_table_centre/collision/rock1",
+   "example_path": "/World/Lab/Equipment/slag_fragments_table_centre/collision/rock1",
+   "n_points": 45,
+   "asis_pct": -1.219982834067782,
+   "x100_pcts": [
+    -0.4436,
+    -0.0042,
+    -0.009,
+    -0.0074
+   ],
+   "depth": 0,
+   "after_pct": -0.4435777999802452,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "6920bee9bf9d78caadbb570907d08ceccb9c883b4762c900716248b52ed69eb6",
+   "authored_volume": 1.4925620306234675e-05
+  },
+  {
+   "layer": "assets/props/slag_fragments_table_centre/slag_fragments_table_centre.usda",
+   "spec": "/slag_fragments_table_centre/collision/rock2",
+   "example_path": "/World/Lab/Equipment/slag_fragments_table_centre/collision/rock2",
+   "n_points": 37,
+   "asis_pct": -2.962249087821529,
+   "x100_pcts": [
+    -0.1079,
+    -0.0288,
+    -0.0067,
+    -0.0092
+   ],
+   "depth": 0,
+   "after_pct": -0.10790247909580646,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "2b910931122973aa5360903d9dabed905b1d6ffd1732936afccf0e5cfb93bdf6",
+   "authored_volume": 2.31593469436682e-06
+  },
+  {
+   "layer": "assets/props/slag_fragments_table_centre/slag_fragments_table_centre.usda",
+   "spec": "/slag_fragments_table_centre/collision/rock3",
+   "example_path": "/World/Lab/Equipment/slag_fragments_table_centre/collision/rock3",
+   "n_points": 34,
+   "asis_pct": -3.46319342485078,
+   "x100_pcts": [
+    -0.0052,
+    -0.0071,
+    -0.0066,
+    -0.0059
+   ],
+   "depth": 0,
+   "after_pct": -0.005180680593212752,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "2f58ab457159f425b42c7cb5918460469637ffcc9448e9be88aadd57c888a606",
+   "authored_volume": 6.039096206330651e-06
+  },
+  {
+   "layer": "assets/props/cast_ceramic_piece_on_test_rig/cast_ceramic_piece_on_test_rig.usda",
+   "spec": "/cast_ceramic_piece_on_test_rig/collision/hull0",
+   "example_path": "/World/Lab/Equipment/cast_ceramic_piece_on_test_rig/collision/hull0",
+   "n_points": 156,
+   "asis_pct": -2.454271025429275,
+   "x100_pcts": [
+    -2.4649,
+    -0.8631,
+    -0.1047,
+    -0.0191
+   ],
+   "depth": 2,
+   "after_pct": -0.10472898004350088,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "13b58af5717b4254b37a4537e93925aa7ad93eabf06e9321e2933831e23b048a",
+   "authored_volume": 0.001318100288790654,
+   "pieces": [
+    {
+     "sha256": "ecf3a81cdf23af2d769818e818f1f60cbf2f30b025a53bb8d31497a1a8262ee5",
+     "centroid": [
+      0.02092707073681789,
+      -0.03861089731490752,
+      0.042833476694534724
+     ]
+    },
+    {
+     "sha256": "390a0d7afb879475ec421c033c638a87e82cb4eafa9deb1629f891c2039bc0dd",
+     "centroid": [
+      0.036288823635802714,
+      0.03407702569841122,
+      0.04146449945320217
+     ]
+    },
+    {
+     "sha256": "748120643ed33ab2aaf75d0028ada93d531c843acbb0da5bd013b45e6ed565c6",
+     "centroid": [
+      -0.04312535280480897,
+      0.017597167344479945,
+      0.053386616941158475
+     ]
+    },
+    {
+     "sha256": "7b7590da94fc7748b8fb6f395fc856fd1c80712dde9897f0400c95ae18507b81",
+     "centroid": [
+      -0.021362964201435998,
+      0.0061799813190723295,
+      0.08353153768056941
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/lab_coat/lab_coat.usda",
+   "spec": "/lab_coat/coat/collision/shell",
+   "example_path": "/World/Lab/Equipment/lab_coat/coat/collision/shell",
+   "n_points": 114,
+   "asis_pct": -2.37191985017209,
+   "x100_pcts": [
+    -2.3714,
+    -0.9988,
+    0.4335,
+    0.7081
+   ],
+   "depth": 1,
+   "after_pct": -0.9988217941545557,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "923bec34aed7981a04716ce46330792c307351b799d41977bda38ae844ea8637",
+   "authored_volume": 0.05239804164153727,
+   "pieces": [
+    {
+     "sha256": "60eb1552904765736ac3928dbf00d6008a09edbe4600ade3b7f3a669a9a660fc",
+     "centroid": [
+      0.050161922012408204,
+      0.0002069667796943233,
+      -0.2872842129838519
+     ]
+    },
+    {
+     "sha256": "0ad0abda593b3713e72ca1bb9daf68a3415f0a94020ff9f2a5601b886674721b",
+     "centroid": [
+      0.07615152227467921,
+      0.00022201892421714836,
+      -0.6571776096198615
+     ]
+    }
+   ]
+  },
+  {
+   "layer": "assets/equipment/foam_sample/foam_sample.usda",
+   "spec": "/foam_sample/body/collision/foam",
+   "example_path": "/World/Lab/Equipment/foam_sample/body/collision/foam",
+   "n_points": 60,
+   "asis_pct": -1.6510661778519746,
+   "x100_pcts": [
+    -0.0,
+    -0.0,
+    -0.0
+   ],
+   "depth": 0,
+   "after_pct": -9.743915843012711e-06,
+   "order_layer_ok": true,
+   "instances": 1,
+   "points_sha256": "1cdf4106b4322ccb0a064374e10a2c1b86ee393e5ac9749b2e6afbff7e180428",
+   "authored_volume": 0.00010296295934584747
+  }
+ ],
+ "measured": [
+  {
+   "layer": "assets/equipment/bench_scale_ne/bench_scale_ne.usda",
+   "spec": "/bench_scale_ne/pan/collision/disc",
+   "example_path": "/World/Lab/Equipment/bench_scale_ne/pan/collision/disc",
+   "points_sha256": "f823cbe093830ea2f3bbc0a3ca077fb0a52f77cf12aec6f8af04c65e69b2f55f",
+   "asis_pct": -2.603936922592692e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/equipment/door_vestibule/door_vestibule.usda",
+   "spec": "/door_vestibule/latch/collision/bolt_head",
+   "example_path": "/World/Lab/Equipment/door_vestibule/latch/collision/bolt_head",
+   "points_sha256": "48a6b73a74591dc7ad3042ccc80821d732032fa6add10283cbd7a7a5d9cec055",
+   "asis_pct": 5.195094570319985e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/equipment/furnace_tube_carbolite/furnace_tube_carbolite.usda",
+   "spec": "/furnace_tube_carbolite/carrier/collision/cap",
+   "example_path": "/World/Lab/Equipment/furnace_tube_carbolite/carrier/collision/cap",
+   "points_sha256": "c1e911f6f993a913baa312abafb1176c966fdef4d056bdcfa981c7e5abfeaf66",
+   "asis_pct": -3.5920695476658234e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/equipment/moisture_analyzer_white/moisture_analyzer_white.usda",
+   "spec": "/moisture_analyzer_white/pan/collision/disc",
+   "example_path": "/World/Lab/Equipment/moisture_analyzer_white/pan/collision/disc",
+   "points_sha256": "5d32af53fe597646cbd435bf9dd04b4c8a1713e5a4baac583e68322494caeea4",
+   "asis_pct": 4.33165464249941e-07,
+   "instances": 1
+  },
+  {
+   "layer": "assets/equipment/sample_dish/sample_dish.usda",
+   "spec": "/sample_dish/collision/floor",
+   "example_path": "/World/Lab/Equipment/sample_dish/collision/floor",
+   "points_sha256": "b8fdb55065f534f644683d1ae3823a184b9ae030e3afeffd18da18e45cfcba09",
+   "asis_pct": -6.074523621615283e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/equipment/thermal_analyzer_gray/thermal_analyzer_gray.usda",
+   "spec": "/thermal_analyzer_gray/body/collision/housing",
+   "example_path": "/World/Lab/Equipment/thermal_analyzer_gray/body/collision/housing",
+   "points_sha256": "54f19dd6af50c1b84454229b659d2600fdd2a02a6db47a94402bc598d40030e6",
+   "asis_pct": 4.07929825303276e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/black_strap_floor_table_centre/black_strap_floor_table_centre.usda",
+   "spec": "/black_strap_floor_table_centre/collision/strap0",
+   "example_path": "/World/Lab/Equipment/black_strap_floor_table_centre/collision/strap0",
+   "points_sha256": "cabad036f4f80221366f8295dd26b9a7aa6befee41287a14d042b815c62367f4",
+   "asis_pct": 1.1097687522581817e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/black_strap_floor_table_centre/black_strap_floor_table_centre.usda",
+   "spec": "/black_strap_floor_table_centre/collision/strap1",
+   "example_path": "/World/Lab/Equipment/black_strap_floor_table_centre/collision/strap1",
+   "points_sha256": "6e0089da0906af99e68e842df473f793c6894a5065d40e4e91be40827dc1b44c",
+   "asis_pct": 9.847493773327063e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/boxed_tool_with_grey_case/boxed_tool_with_grey_case.usda",
+   "spec": "/boxed_tool_with_grey_case/collision/carton",
+   "example_path": "/World/Lab/Equipment/boxed_tool_with_grey_case/collision/carton",
+   "points_sha256": "9e28cfcba5c2842e516e885257131267f9c4865e76b9cc98190b79cefec2fdf8",
+   "asis_pct": -0.32637946532001644,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/cable_reel_on_wire_shelf_s2/cable_reel_on_wire_shelf_s2.usda",
+   "spec": "/cable_reel_on_wire_shelf_s2/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/cable_reel_on_wire_shelf_s2/collision/cyl0",
+   "points_sha256": "58eb91cc651a6c058d84b0815bf99809ebb793de64e05a1beb27348807647b48",
+   "asis_pct": 8.867078570006046e-07,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/cylindrical_vessel_nw_corner/cylindrical_vessel_nw_corner.usda",
+   "spec": "/cylindrical_vessel_nw_corner/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/cylindrical_vessel_nw_corner/collision/cyl0",
+   "points_sha256": "c1162623b92b40b52f909945c2bbaf9d43a29a6d331b22b586692dcf88ecc617",
+   "asis_pct": 3.33126090720729e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/dish_on_sheet_stack/dish_on_sheet_stack.usda",
+   "spec": "/dish_on_sheet_stack/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/dish_on_sheet_stack/collision/cyl0",
+   "points_sha256": "29017c222853dbf65c6bb01b7db4e4cb9459373782ef53a05dbaf1fe06549278",
+   "asis_pct": 3.8827954768959716e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil0",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil0",
+   "points_sha256": "b7236396bd964546e156bb5eda1a49290e50cdedbb29ace0874029634351fc36",
+   "asis_pct": -0.18588004505907907,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil1",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil1",
+   "points_sha256": "b525452916672ea4e49a24f33123327d87829fc77405038f2c056014ece1c6fb",
+   "asis_pct": -0.19156704433233074,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil10",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil10",
+   "points_sha256": "0df81a620f9973ac03f84af6de900660037392700b94463d4ab5861b1b1bec4a",
+   "asis_pct": -0.1895040445565726,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil11",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil11",
+   "points_sha256": "2d7ef857a402696a00899d9de0b922fbb6301680431d901c0be07fddb2461ba4",
+   "asis_pct": -0.19692641656131096,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil12",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil12",
+   "points_sha256": "3640a09d43f8d1ad5455d7c4a9b486a679ad464d025f45a732325414cd842d63",
+   "asis_pct": -0.6908905561084906,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil13",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil13",
+   "points_sha256": "e854aca01e925590896df197c1eddfe47b0c70d4ab254c3454732839021c585a",
+   "asis_pct": -0.19558243098272726,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil14",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil14",
+   "points_sha256": "bbdb31830ff15d9f1d90d2de70ae4f8584450b2b20c524a18126a1b188faf665",
+   "asis_pct": -0.18856429037875694,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil15",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil15",
+   "points_sha256": "393e2d9e53bcda49b0ae287ad4a3adeb0f1a10a4c6b16af437e7f84b91257f32",
+   "asis_pct": -0.18400696788271645,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil16",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil16",
+   "points_sha256": "0ff3e900dec27c4bcaeb1d61902b9d7e054c334c3b9768011f8a8c25aeb28080",
+   "asis_pct": -0.18169599206565332,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil17",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil17",
+   "points_sha256": "67aee1e53beeed44d85dbbfdf1ab549fb8ff1127fd7476185091431218cfb9f4",
+   "asis_pct": -0.1815183587384671,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil18",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil18",
+   "points_sha256": "56c57b4ed71a5559597aa4ded0d501f3590affdeab98ca9fae4f9ec741eb6866",
+   "asis_pct": -0.18349457860461468,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil19",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil19",
+   "points_sha256": "314e5f7a4f93ba779098096b15c5850f2c11bbb6b9cdbb039949ba10df26b57b",
+   "asis_pct": -0.053897954202196285,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil2",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil2",
+   "points_sha256": "3604bef74309fb6bad99d0da4f04f628472cae9abc743ca3dd623d54e0ffe313",
+   "asis_pct": -0.19983698453585325,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil3",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil3",
+   "points_sha256": "76864f3980197e47ee010001f3cddfab1f397822eb2f5cc2bbb6c4745cdcad1d",
+   "asis_pct": -0.8263646886173831,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil4",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil4",
+   "points_sha256": "6ba4af26909b0238a0cfd7570790d9d194c969856e7f86c72fc2e023478d1232",
+   "asis_pct": -0.19308181126518908,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil5",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil5",
+   "points_sha256": "3d822bea3e5168a2aa9a26fb33a1fa5b26896efa7126b5eab21e05763959dd25",
+   "asis_pct": -0.18687940562760705,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil6",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil6",
+   "points_sha256": "0e18dad8cbee39b17dc5dd637d714f7bc68fae929187c500c8b8020f71088622",
+   "asis_pct": -0.18304049529264038,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil7",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil7",
+   "points_sha256": "2c1dcdd427cfbb453747264bd00ba64c00c778da52b5bd1fbfd08e03658555d2",
+   "asis_pct": -0.18140925945722136,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil8",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil8",
+   "points_sha256": "3ea213215dd3449b42ee6004691959ad99b0b185a67a1e2761f5a12f0478836d",
+   "asis_pct": -0.1819112209970694,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/coil9",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/coil9",
+   "points_sha256": "b0dfa927bc100a1cc145b1f961c5aaa360ac61353591859bf363b913fcadb3f4",
+   "asis_pct": -0.18457499675841404,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+   "spec": "/finned_tube_coil_table_centre/collision/pipe0",
+   "example_path": "/World/Lab/Equipment/finned_tube_coil_table_centre/collision/pipe0",
+   "points_sha256": "c8de8e0c2bbe0c05a3708a09de3128e987908527d4cb2375d2a23090a7da74f1",
+   "asis_pct": -0.26507498110268723,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/gray_disc_with_rod/gray_disc_with_rod.usda",
+   "spec": "/gray_disc_with_rod/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/gray_disc_with_rod/collision/cyl0",
+   "points_sha256": "90a0edf94253ceef152db27a587d8080361b57bed1c6c2b4cb7f15ee0b8e5a36",
+   "asis_pct": -3.4065603810280837e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/office_chair_under_table/office_chair_under_table.usda",
+   "spec": "/office_chair_under_table/collision/column",
+   "example_path": "/World/Lab/Equipment/office_chair_under_table/collision/column",
+   "points_sha256": "5cbffd15583c883dd87cdf6a7aecc673e8d96d73b2e23f4602c30d3e5c813973",
+   "asis_pct": 9.026749513998696e-07,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/pail_white_black_lid_sw/pail_white_black_lid_sw.usda",
+   "spec": "/pail_white_black_lid_sw/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/pail_white_black_lid_sw/collision/cyl0",
+   "points_sha256": "be835749ddf080d38091b70e7dd1eaeb2f80d615b8539cb6192e3554f44aaeb5",
+   "asis_pct": 1.5039996512274205e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/pails_stacked_white_black_lid_sw/pails_stacked_white_black_lid_sw.usda",
+   "spec": "/pails_stacked_white_black_lid_sw/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/pails_stacked_white_black_lid_sw/collision/cyl0",
+   "points_sha256": "73a1d3c12c123abf05efc86a78af92e530bb5be3215041094cc85e9de23035fd",
+   "asis_pct": 4.583295623051637e-07,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/paper_card_table_centre/paper_card_table_centre.usda",
+   "spec": "/paper_card_table_centre/collision/hull0",
+   "example_path": "/World/Lab/Equipment/paper_card_table_centre/collision/hull0",
+   "points_sha256": "e72208d5fbbe995e4d31e26ff17978d33f67528464cae263fb7fa0be554112d7",
+   "asis_pct": 9.068936117625911e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/probe_rods_table_centre/probe_rods_table_centre.usda",
+   "spec": "/probe_rods_table_centre/collision/hull0",
+   "example_path": "/World/Lab/Equipment/probe_rods_table_centre/collision/hull0",
+   "points_sha256": "f78194fbfac4d76311a434969ff54061c9c9bcb935bc3edec08fcb6fc45a76f1",
+   "asis_pct": -0.06589392349445368,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/slag_fragments_table_centre/slag_fragments_table_centre.usda",
+   "spec": "/slag_fragments_table_centre/collision/rock0",
+   "example_path": "/World/Lab/Equipment/slag_fragments_table_centre/collision/rock0",
+   "points_sha256": "23cd458baa7ceca6c2f24d705a72d1b123d60bc685a5cdbef1bce90034b127c0",
+   "asis_pct": -0.47036168597318023,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/small_jar_benchw/small_jar_benchw.usda",
+   "spec": "/small_jar_benchw/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/small_jar_benchw/collision/cyl0",
+   "points_sha256": "2dcc74b110bfe115c6f9d5e7c6d38f0581467d507a588dc727739796cd7c4cd1",
+   "asis_pct": -5.399038956288794e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/steel_fittings_on_bench/steel_fittings_on_bench.usda",
+   "spec": "/steel_fittings_on_bench/collision/cup_body",
+   "example_path": "/World/Lab/Equipment/steel_fittings_on_bench/collision/cup_body",
+   "points_sha256": "6be77ec2d4af7ac9df28203aa48e1e21de3858d745b300f373223033d725a2a8",
+   "asis_pct": 5.357274979665378e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/steel_fittings_on_bench/steel_fittings_on_bench.usda",
+   "spec": "/steel_fittings_on_bench/collision/flange_pair",
+   "example_path": "/World/Lab/Equipment/steel_fittings_on_bench/collision/flange_pair",
+   "points_sha256": "d8b6edc707439defb14ca7cd17ade25e30d4f69ba53e6e59d53718d863f44a3c",
+   "asis_pct": -7.897397370401257e-07,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/tan_ring_on_test_rig/tan_ring_on_test_rig.usda",
+   "spec": "/tan_ring_on_test_rig/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/tan_ring_on_test_rig/collision/cyl0",
+   "points_sha256": "e6d116c557926fc9fa556e10c267545cc63b597523f1c0a8c759b20516cefcc3",
+   "asis_pct": 4.346107568413053e-06,
+   "instances": 1
+  },
+  {
+   "layer": "assets/props/tape_roll_on_wire_shelf_s3/tape_roll_on_wire_shelf_s3.usda",
+   "spec": "/tape_roll_on_wire_shelf_s3/collision/cyl0",
+   "example_path": "/World/Lab/Equipment/tape_roll_on_wire_shelf_s3/collision/cyl0",
+   "points_sha256": "ca54191968c2c2213ec03d10e5d32ab14e4239261a9da872c503f19492121539",
+   "asis_pct": 2.924791844993743e-06,
+   "instances": 1
+  }
+ ],
+ "keys": "fix and measured entries are keyed by layer + spec + points_sha256 (sha256 of the authored x1 points as float32 little-endian); authored_volume = the authored hull's volume in the spec's own units (tools/cookcheck.py rule (c)). Added by jh-l12-cookguard from the same read-back (labstage_G, Isaac 6.2 / omni.physx 110.4.4); a split entry's `pieces` = the committed pieces in name order (sha256 of the x100 points, cookCentroid): faithful_cook orders a machine's split by them (eigenvector signs differ across architectures)"
+}

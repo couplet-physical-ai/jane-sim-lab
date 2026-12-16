@@ -1,0 +1,25 @@
+{
+ "id": "cable_coil_on_worktable_east",
+ "usd": "assets/props/cable_coil_on_worktable_east/cable_coil_on_worktable_east.usda",
+ "parts": 2,
+ "triangles": 3256,
+ "bounds_local": [
+  -0.055,
+  -0.125,
+  -0.002,
+  0.06,
+  0.125,
+  0.023
+ ],
+ "inventory_size": [
+  0.11,
+  0.25,
+  0.035
+ ],
+ "exceeds_envelope_mm": [
+  5.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

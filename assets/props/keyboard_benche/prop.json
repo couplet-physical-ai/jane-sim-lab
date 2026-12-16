@@ -1,0 +1,25 @@
+{
+ "id": "keyboard_benche",
+ "usd": "assets/props/keyboard_benche/keyboard_benche.usda",
+ "parts": 4,
+ "triangles": 32584,
+ "bounds_local": [
+  -0.16,
+  -0.06,
+  0.0,
+  0.16,
+  0.063,
+  0.032
+ ],
+ "inventory_size": [
+  0.32,
+  0.12,
+  0.04
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  3.0,
+  0.0
+ ],
+ "bake": null
+}

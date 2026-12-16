@@ -1,0 +1,33 @@
+{
+ "id": "pail_white_black_lid_sw",
+ "usd": "assets/props/pail_white_black_lid_sw/pail_white_black_lid_sw.usda",
+ "parts": 4,
+ "triangles": 5108,
+ "bounds_local": [
+  -0.157,
+  -0.157,
+  0.0,
+  0.157,
+  0.157,
+  0.355
+ ],
+ "inventory_size": [
+  0.32,
+  0.32,
+  0.355
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   391,
+   395
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.37,
+  "matched_of_covered": 1.0
+ }
+}

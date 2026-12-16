@@ -1,0 +1,25 @@
+{
+ "id": "white_cloth_on_cabinet_tall_1",
+ "usd": "assets/props/white_cloth_on_cabinet_tall_1/white_cloth_on_cabinet_tall_1.usda",
+ "parts": 1,
+ "triangles": 12848,
+ "bounds_local": [
+  -0.0598,
+  -0.1297,
+  0.0,
+  0.0601,
+  0.1294,
+  0.0342
+ ],
+ "inventory_size": [
+  0.12,
+  0.26,
+  0.035
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

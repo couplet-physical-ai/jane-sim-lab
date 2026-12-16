@@ -1,0 +1,25 @@
+{
+ "id": "task_lamp_articulated_benchw",
+ "usd": "assets/props/task_lamp_articulated_benchw/task_lamp_articulated_benchw.usda",
+ "parts": 7,
+ "triangles": 1004,
+ "bounds_local": [
+  -0.3775,
+  -0.035,
+  0.0,
+  0.4134,
+  0.02,
+  1.3281
+ ],
+ "inventory_size": [
+  0.86,
+  0.07,
+  1.34
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

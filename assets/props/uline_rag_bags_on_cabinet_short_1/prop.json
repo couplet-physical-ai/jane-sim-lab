@@ -1,0 +1,33 @@
+{
+ "id": "uline_rag_bags_on_cabinet_short_1",
+ "usd": "assets/props/uline_rag_bags_on_cabinet_short_1/uline_rag_bags_on_cabinet_short_1.usda",
+ "parts": 1,
+ "triangles": 79448,
+ "bounds_local": [
+  -0.1834,
+  -0.2571,
+  0.0,
+  0.1811,
+  0.2469,
+  0.328
+ ],
+ "inventory_size": [
+  0.38,
+  0.5,
+  0.33
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  4.1,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   609,
+   616
+  ],
+  "texels_per_m": 450.0,
+  "coverage": 0.615,
+  "matched_of_covered": 1.0
+ }
+}

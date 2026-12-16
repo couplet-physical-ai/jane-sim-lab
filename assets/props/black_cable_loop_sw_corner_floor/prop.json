@@ -1,0 +1,25 @@
+{
+ "id": "black_cable_loop_sw_corner_floor",
+ "usd": "assets/props/black_cable_loop_sw_corner_floor/black_cable_loop_sw_corner_floor.usda",
+ "parts": 1,
+ "triangles": 6136,
+ "bounds_local": [
+  -0.0145,
+  -0.084,
+  0.0015,
+  0.0165,
+  0.0578,
+  0.3556
+ ],
+ "inventory_size": [
+  0.04,
+  0.18,
+  0.36
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

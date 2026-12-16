@@ -1,0 +1,25 @@
+{
+ "id": "chrome_vented_device_benche",
+ "usd": "assets/props/chrome_vented_device_benche/chrome_vented_device_benche.usda",
+ "parts": 3,
+ "triangles": 916,
+ "bounds_local": [
+  -0.075,
+  -0.08,
+  0.0,
+  0.075,
+  0.08,
+  0.108
+ ],
+ "inventory_size": [
+  0.15,
+  0.16,
+  0.11
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

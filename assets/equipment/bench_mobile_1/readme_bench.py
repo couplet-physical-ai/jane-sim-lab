@@ -1,0 +1,247 @@
+"""README generator for the Uline lab cabinet workbenches (bench_mobile_1/2/3), shared.
+
+    uv run python assets/equipment/bench_mobile_1/readme_bench.py <id>
+
+Reads <id>/<id>.usda (root customData), <id>/placement.json and <id>/validation/isaac61.json and writes
+<id>/README.md. Text per id comes from the ID_TEXT table below; every number is taken from the built asset
+or the validation output (no hand-copied values).
+"""
+from __future__ import annotations
+
+import json
+import math
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+EQ = HERE.parent
+sys.path.insert(0, str(HERE))
+import cabinet_bench as cb  # noqa: E402
+from pxr import Usd  # noqa: E402
+
+IN = 0.0254
+REC = ("SKU **confirmed** as the catalogue part the lab uses: "
+       "**3 x Uline H-12026** = bench_mobile_1/2/3.")
+ID_TEXT = {
+    "bench_mobile_1": dict(
+        where="north wall, west of the pair (lab x -0.78..1.04); front (doors) faces the room (-y lab)",
+        evidence="Scan: grey powder-coated steel cabinet with two full-width doors split near the middle, a "
+                 "chrome L-handle on the right door, black 1\" top, four swivel casters on telescoping legs "
+                 "(scanview renders from the south and below). Body 1.822 m wide (scan x -0.782..1.04) vs the "
+                 "catalogue top 72\" = 1.829 m; top 0.858 m. Matches Uline's lab cabinet workbench family "
+                 "(H-12026 mobile, 72 x 30\", black phenolic top, 2 doors, 3-point lock L-handle, 5\" locking "
+                 "swivel casters). No brand plate is legible at scan resolution; the SKU comes from the catalogue "
+                 "part: " + REC,
+        carries="Carbolite tube furnace, Thermtest thermal analyzer, moisture analyzer, handheld meter, task lamp "
+                "(placed on the top by lab-world via their placement.json)."),
+    "bench_mobile_2": dict(
+        where="north wall, east of bench_mobile_1 (lab x 1.11..2.94); front (doors) faces the room (-y lab)",
+        evidence="Scan: the same grey cabinet bench as bench_mobile_1 (same door split, black top, casters "
+                 "visible at the west corners in a low scanview render), 72\" long, top 0.85 m. Same product "
+                 "(Uline H-12026), built by the same parametric module with its own top height and pose. " + REC,
+        carries="bucket, bench scale, castings, tool case, boxes (placed by lab-world)."),
+    "bench_mobile_3": dict(
+        where="west wall, furnace stand (lab y -0.34..1.48); front (doors) faces +x (room)",
+        evidence=REC + " The same grey 2-door cabinet as bench_mobile_1/2 in the scan (chrome L-handle on the right "
+                 "door, black top, 1.82 m long, top 0.865 m). This asset was first built as the stationary H-12023 "
+                 "(leg pads) because no casters were visible; the catalogue part overrides that guess.\n\n"
+                 "**What the scan shows at the feet** (scanview 2026-11-12: low perspective views from the room at "
+                 "both front corners and under the middle, plus a west-looking ortho of x -3.02..-2.1, 800 px/m): the "
+                 "housing ends at z ~0.22-0.25 (dark door-bottom shadow line at z 0.225-0.25; model door bottom "
+                 "0.233). Below it the LiDAR mesh is not resolvable: under the middle there is no geometry at all "
+                 "(unscanned hole); at the north-front corner (y ~1.44) one smeared silver column runs from the "
+                 "housing to the floor (a leg + caster merged by the mesh, no wheel shape); the south-front corner "
+                 "is hidden behind white bags/a bucket and a dark unidentified mass under the south end (bag, box "
+                 "or coiled cable, not resolvable). So the casters are **hidden / not resolved, not absent**: the "
+                 "0.2 m clear height under the housing fits 6-3/4 in casters + the lowest leg step; the SKU comes "
+                 "from the catalogue part, not from the scan.",
+        carries="the Carbolite furnace (`furnace_carbolite`) with `furnace_tray` / `sample_dish`, and the robots' "
+                "cell assumes this top at z 0.865 (all placed separately by lab-world)."),
+}
+
+
+def write(asset_id: str):
+    d = EQ / asset_id
+    st = Usd.Stage.Open(str(d / f"{asset_id}.usda"))
+    root = st.GetDefaultPrim()
+    ex = dict(root.GetCustomDataByKey("exowatt"))
+    pl = json.loads((d / "placement.json").read_text())
+    vj = d / "validation" / "isaac61.json"
+    val = json.loads(vj.read_text()) if vj.exists() else None
+    mobile = bool(ex.get("mobile"))
+    t = ID_TEXT[asset_id]
+    links = json.loads(ex["link_mass_kg"])
+    top_z = ex["top_z"]
+    stops = ex["door_open_stop_rad"]
+    L = []
+    w = L.append
+    w(f"# {asset_id}: {ex['name']}\n")
+    w(f"**Make / model:** {ex['make']} {ex['model']} (identified: {ex['identified']}). Off the shelf.  ")
+    w(f"**Where:** {t['where']}.  ")
+    w(f"**Carries:** {t['carries']}\n")
+    w("Generated by `build_" + asset_id + ".py` with the shared module `bench_mobile_1/cabinet_bench.py` "
+      "(and `bench_mobile_1/readme_bench.py` for this file). " +
+      ("Behaviour: `behavior_" + asset_id + ".py` (canonical copy `bench_mobile_1/behavior_bench_mobile_1.py`)."
+       if mobile else "No behaviour script (no process, no brakes)."))
+    w("\n## Identification\n")
+    w(t["evidence"] + "\n")
+    w("## Dimensions (item frame: +X = doors, +Y = viewer's right facing the doors, origin = floor centre)\n")
+    w("| item | value | source / confidence |")
+    w("|---|---|---|")
+    rows = [
+        ("tabletop", f"{cb.TOP_W:.4f} x {cb.TOP_D:.4f} x {cb.TOP_T:.4f} m (72 x 30-1/8 x 1 in), black phenolic",
+         "Uline H-12026 / H-12023 page: official"),
+        ("top surface height", f"{top_z:.3f} m", "scan top layer (inventory / scanmeasure): measured-from-scan"),
+        ("steel housing W x D", f"{cb.HW:.4f} x {cb.HD:.4f} m (69 x 25-5/8 in)", "Uline page: official"),
+        ("cabinet inside W x D x H", f"{cb.IN_W:.4f} x {cb.IN_D:.4f} x {cb.IN_H:.4f} m", "Uline page: official"),
+        ("door opening (both open)", f"{2 * cb.OPEN_W2:.4f} m (61.4 in)", "Uline H-6998-LAM page (same cabinet): official"),
+        ("adjustable shelf", f"{cb.SHELF_W:.4f} x {cb.SHELF_D:.4f} m, 3/4 in lip, top at z {cb.SHELF_TOP_Z:.3f}",
+         "Uline page (size, 3 positions 4 in apart): official; position: scan internal shelf ~0.41 m"),
+        ("housing height", f"{cb.HH:.3f} m", "estimate: fits the catalogue inside height + frame and the scanned top"),
+        ("sheet gauges", "legs 14 ga, frame 15 ga, shelf/back/door 18 ga, sides 22 ga", "Uline page: official"),
+        ("corner post / frame return / door depth", f"{cb.POST:.4f} / {cb.FRAME_RET} / {cb.DOOR_T} m", "estimate (typical)"),
+    ]
+    if mobile:
+        rows += [
+            ("casters", "Uline H-7003: 5 x 1-1/4 in polyurethane locking swivel, 1,200 lb/set, 12 lb/set, "
+                        "'add 7 in to height'", "Uline H-7003 page: official"),
+            ("caster overall height", f"{cb.CH:.4f} m (6-3/4 in)", "H-12026 vs H-12023 height range difference: official-derived"),
+            ("swivel lead", f"{cb.LEAD} m", "estimate (typical 5 in plate caster)"),
+            ("caster footprint (swivel axes)", "x +-0.306, y +-0.857 m", "derived: posts at the housing corners"),
+            ("leg extension", f"lowest of the 2 in steps (catalogue 34-3/8 in = 0.873 m incl. casters + top); modelled "
+                              f"telescoping foot below the housing {ex.get('foot_exposed_m', 0) * 1000:.0f} mm, housing "
+                              f"bottom z {ex.get('housing_bottom_z', 0):.3f}",
+             "Uline H-12026 page (range, 2 in steps): official; setting: derived from the scanned top"),
+        ]
+    else:
+        rows += [("legs / floor pads", f"telescoping 14 ga legs, foot plates {cb.FOOT_PLATE[0]} x {cb.FOOT_PLATE[1]} m on the floor",
+                  "Uline H-12023 page (adjustable legs): official; plate size estimate")]
+    for r in rows:
+        w(f"| {r[0]} | {r[1]} | {r[2]} |")
+    w("\n## Mass\n")
+    w(f"Total **{ex['mass_kg']:.2f} kg** = catalogue weight ({ex['catalogue_mass_kg']:.2f} kg; Uline page, official). "
+      f"Modelled parts (sheet area x gauge x 7850 kg/m3, phenolic top 1 in x {cb.TOP_W:.3f} x {cb.TOP_D:.3f} m x "
+      f"phenolic density from `_lib/materials.py`, casters 12 lb/set) = {ex['modelled_parts_kg']:.2f} kg; the "
+      f"remaining {ex['hardware_unmodelled_kg']:.2f} kg (hat channels, brackets, piano hinges, lock bar, fasteners, "
+      "powder coat) is spread over the housing volume. Masses are explicit (`physics:mass` + inertia from the part "
+      "geometry), colliders are simplified boxes.\n")
+    w("| link | kg |")
+    w("|---|---|")
+    for k, v in links.items():
+        w(f"| {k} | {v:.3f} |")
+    w("\n## Mechanisms (joints; no limits, every end is a collision stop)\n")
+    w(f"- `handle_turn` (door_r -> handle, axis X): chrome zinc L-handle (Uline H-8068, keyed). Hangs down = locked; "
+      "a quarter turn toward +Y unlocks. Stops 0 and 90 deg: the cam behind the door strikes two stop blocks on the "
+      "door. The lever falls back under gravity. **Simplification:** the real 3-point lock drives Uline H-7372 lock "
+      "bars; here the cam itself hooks a strike bracket on the centre shelf (one latch point), so the door cannot "
+      "open with the handle down.")
+    w(f"- `door_r_hinge` (active door, continuous piano hinge at the outer front edge): closed stop = door on the "
+      f"frame; open stop {math.degrees(stops[1]):.1f} deg = door face against the corner post (computed by a "
+      "swept-collider search in the build). Travel preset for tests: handle turned 90 deg.")
+    w(f"- `door_l_hinge` (inactive door, no handle): held closed by the astragal on the right door; open stop "
+      f"{math.degrees(stops[0]):.1f} deg. Opens only after the right door.")
+    if mobile:
+        info = json.loads(ex["casters"])
+        thr = math.degrees(next(iter(info.values()))["brake_threshold_rad"])
+        rel = math.degrees(next(iter(info.values()))["released_rad"])
+        w(f"- 4 casters x (`caster_<k>_swivel` free 360 deg raceway, damping {cb.C_SWIVEL} N m s/rad (estimate); "
+          f"`caster_<k>_axle` continuous wheel axle; `caster_<k>_brake` foot pedal). The pedal is an over-centre "
+          f"lever: 0 = engaged (arm on the fork's engaged stop bar, PU shoe {cb.SHOE_GAP * 1000:.1f} mm off the "
+          f"tread), {rel:.0f} deg = released (arm on the released stop bar); gravity + a detent spring "
+          f"({cb.K_DETENT} N m/rad, estimate, ~14 N at the pad to flip, measured) snap it to either side of "
+          f"the over-centre point ({thr:.1f} deg).")
+        w(f"- **Brake / rolling physics (behaviour script).** The real brake is the pedal's cam pressing the shoe onto "
+          f"the tread. A shoe contact between two light links (0.16 kg pedal, 0.48 kg wheel) under a 133 kg bench does "
+          f"not lock the wheel in PhysX and made the start-up jitter, so the shoe is visual (0.5 mm clearance, its "
+          f"pedal/wheel contact pair filtered). While a pedal is engaged, the fixed joint `caster_<k>_lock` (fork -> wheel) "
+          f"is enabled, framed by the behaviour at the wheel's angle when the pedal engaged: a rigidly locked wheel. "
+          f"(Until 2026-11-13 the lock was a stiff axle drive, 1e6 N m/rad + 2e5 N m s/rad; GPU PhysX in the composed "
+          f"lab did not hold it: a 20 N push rolled the bench and it coasted ~1 cm/s until it slept, "
+          f"tools/isaac/disturb_test.py.) Released: lock disabled; rolling resistance is Coulomb stick-slip friction "
+          f"of at most Crr x N per wheel (Crr {cb.CRR}, PU tread on smooth concrete, estimate ~1 %; N = a quarter of the "
+          f"LADEN weight: the bench's own mass + `exowatt:payload_kg`, which the lab writes from the inventory's sits_on, "
+          f"e.g. 177 kg on bench_mobile_3 with the furnace: 30.5 N in the lab, 13.2 N unladen) at each caster's "
+          f"floor contact, carried by `caster_<k>_rolling` (a planar stiffness-only spring from the floor whose anchor "
+          f"the behaviour drags along beyond 1 mm of presliding: sticks below the force, slides at it; aimed one step "
+          f"ahead, the lead capped at the presliding distance so a stop never shoves the bench; pre-sliding damping, "
+          f"0.7 of critical, as the spring's own drive damping only while the contact sticks and moves slower than "
+          f"2 mm/s, so the bench does not ring on the stick springs and the sliding force stays Crr x N), plus "
+          f"{cb.C_BEARING} N m s/rad axle bearing friction. (Until 2026-11-13 it was an axle damping c = T / max(|w|, "
+          f"w0); GPU PhysX does not apply joint drive damping faithfully: a pushed bench crept on at 7-10 mm/s and the "
+          f"breakaway read 40.8 N on GPU vs 13.7 N on CPU.) The treads carry torsional patch friction "
+          f"(physxCollision:torsionalPatchRadius {cb.TORSION_R * 1000:.0f} mm, PU footprint estimate): without it a braked "
+          "wheel pivoted freely about its contact point and a braked bench with half-swivelled casters crept ~4 mm/s "
+          "under 200 N. The swivel stays free when braked (wheel-lock caster): pushed sideways a braked bench can "
+          "shift by up to the caster lead. **Braked hold** (2026-11-13): while a caster is engaged the same "
+          "`caster_<k>_rolling` spring carries its static friction, F_hold = mu_s N r / lead per caster (mu_s "
+          f"0.7, r = the {cb.TORSION_R * 1000:.0f} mm torsional patch radius, lead {cb.LEAD * 1000:.0f} mm: the locked "
+          "tread scrubbing about its patch while the fork swings, the weakest way a wheel-lock caster moves; ~104 N per "
+          "caster on bench_mobile_3 with the furnace), presliding 1 mm, no stick damping. Below it the braked bench "
+          "sticks elastically and springs back. Contact friction alone let it ratchet under repeated small loads on "
+          "both devices: 10 x 20 N pushes walked the laden bench 1.2 mm toward the room and 2.0 mm sideways on GPU "
+          "(1.6 / 3.4 mm on CPU), still growing (lab-robots P5 on GPU: 0.2-0.8 mm per contact step); with the hold law "
+          "0.17 / 0.17 mm on GPU and 0.05 / 0.04 mm on CPU, not growing (tools/isaac/mech_test.py --case bench_hold).")
+    w("\n## Affordances (robot interface)\n")
+    for a in ex["affordances"]:
+        p = st.GetPrimAtPath(f"/{asset_id}/{a}")
+        ad = dict(p.GetCustomDataByKey("affordance") or {})
+        w(f"- `{a}` ({ad.get('type')}, joint `{ad.get('joint') or '-'}`): {ad.get('notes', '')}")
+    if mobile:
+        w("\n## State API (root prim, `exowatt:` attributes written by the behaviour)\n")
+        w("`brakes_engaged` (all four), `brakes_any_engaged`, `brake_fl|fr|rl|rr` (bool); parameters "
+          "`brake_detent_nm_per_rad`, `brake_damping_nms`, `brake_lock_stiffness_nm_per_rad`, "
+          "`axle_bearing_damping_nms`, `rolling_resistance_crr`, `unladen_mass_kg`, `payload_kg`, "
+          "`rolling_resistance_force_n` (unladen), `rolling_resistance_presliding_m`, `rolling_resistance_stick_speed_mps`, "
+          "`brake_hold_mu`, `brake_hold_patch_r_m`, `brake_hold_lead_m`, `brake_hold_presliding_m`, "
+          "`brake_threshold_<k>_rad`.")
+    w("\n## Placement (`placement.json`)\n")
+    w(f"`{json.dumps(pl['pose'])}` - {pl.get('note', '')} No mount: the bench rests on the floor under gravity "
+      "(brakes engaged / static feet) and must stay put under the instruments placed on it.")
+    w("\n## Validation (Isaac Sim 6.1, `validation/isaac61.txt`)\n")
+    if val:
+        ch = val.get("checks", {})
+        summ = [f"{k}={v}" for k, v in (val.get("summary") or {}).items()]
+        w(f"Result: **{val.get('status', '?')}** ({', '.join(summ)}); run {val.get('timestamp_utc', '')}.")
+        sc = (ch.get("machine") or {}).get("checks") or {}
+        if sc.get("roll_push_toward_wall") and sc.get("braked_holds_200n_toward_wall"):
+            r1, r2 = sc["roll_push_toward_wall"], sc.get("roll_push_sideways", {})
+            h1, h2 = sc["braked_holds_200n_toward_wall"], sc.get("braked_holds_200n_sideways", {})
+            w(f"\n**Forces (simulated, unladen 133 kg bench, push at the top's front edge):** push to start rolling with "
+              f"the brakes off and the wheels aligned: **{r1.get('breakaway_force_n', 0):.0f} N**; sideways (the four "
+              f"casters must swivel 90 deg first): **{r2.get('breakaway_force_n', 0):.0f} N**. Braked: a 200 N push "
+              f"toward the wall moves it {h1['displacement_m'] * 1000:.1f} mm, sideways {h2.get('displacement_m', 0) * 1000:.1f} mm, "
+              f"and it stays (holding force >= 200 N in both directions). Pedal: ~14 N at the pad releases a brake.")
+        if sc:
+            w("\nMeasured in the machine scenario (pushes at the front edge of the top; the bench is unladen):\n")
+            for k, v in sc.items():
+                if isinstance(v, dict):
+                    kv = ", ".join(f"{a}={(round(b, 4) if isinstance(b, float) else b)}" for a, b in v.items()
+                                   if not isinstance(b, dict))
+                    w(f"- `{k}`: {kv}")
+        w("\nContinuous joints (caster swivels and axles) have no end stops by design (travel WARN 'no stop data').")
+    else:
+        w("Not yet validated.")
+    w("\n## Sources\n")
+    for s in ex["sources"]:
+        w(f"- {s}")
+    w("- `_lib/materials.py` (steel_powdercoat, phenolic_top, polyurethane_tread, polypropylene, steel_bare) and "
+      "local materials in `cabinet_bench.py` (zinc die-cast 6.6 g/cm3, ASM Handbook vol. 2; door panel restitution "
+      "0.05 estimate).")
+    w("\n## Open issues / estimates\n")
+    w("- Housing height, post size, frame return, door depth, caster lead and pedal geometry are estimates "
+      "(not in the catalogue, below scan resolution).")
+    w("- The 3-point lock's lock bars are reduced to one cam/strike latch point.")
+    if mobile:
+        w(f"- Scanned top height {top_z:.3f} m is below the H-12026 catalogue minimum (34-3/8 in = 0.873 m incl. top "
+          f"and casters, legs at the lowest 2 in step) by {(34.375 * IN - top_z) * 1000:.0f} mm (scan floor/top layer "
+          "error, worn casters or a leg setting not in the catalogue). "
+          "The model keeps the scanned height (instruments are placed on it) and absorbs the difference in the "
+          "housing-height estimate.")
+        w("- Wheel lock is a behaviour-switched fixed joint, not shoe friction (see above). Rolling-resistance Crr is "
+          "an estimate; the reported breakaway forces are simulation measurements, not vendor data.")
+    (d / "README.md").write_text("\n".join(L) + "\n")
+    return d / "README.md"
+
+
+if __name__ == "__main__":
+    print(write(sys.argv[1]))

@@ -1,0 +1,5 @@
+{
+ "pose": {"x": -2.285, "y": -0.041, "z": 0.865, "yaw_deg": -5.0},
+ "mass_kg": 0.357,
+ "note": "FOUND IN THE SCAN: the open white alumina boat on bench_mobile_3 (top z 0.865) south of the CWF furnace, = lab-world's white_ceramic_tray_small. Top ortho render (1600 px/m) shows a white-rimmed rectangle with a grey interior, corners ~(-2.334,0.012) (-2.219,0.006) (-2.225,-0.094) (-2.363,-0.087): ~0.115 x 0.105 m incl. ~1 cm texture blur = the 100 x 100 mm JA1200 boat; centre (-2.285,-0.041), yaw ~-5 deg (scanmeasure footprint -5.3). The scan shows no cover on it (grey interior visible): use variant cover=off to match the scan, cover=on (default) for the closed load. Footprint x -2.339..-2.231: 57 mm clear of power_unit_black_case (x <= -2.396); y <= 0.013, clear of sample_dish at (-2.44, 0.13). Rests by friction, no mount."
+}

@@ -1,0 +1,3 @@
+{"pose": {"x": 0.185, "y": 3.7265, "z": 0.858, "yaw_deg": -90.0},
+ "mass_kg": 0.405,
+ "note": "Functional replacement for lab-world's static scanned meter handheld_thermometer_meter (same footprint: bbox x 0.142..0.228, y 3.705..3.748 on bench_mobile_1, top 0.858), standing upright in front of the Thermtest MP-1, display toward the room (lab -y). The probe clip is on its lab +x side. Rests by friction, no mount. lab-robots' thermal_tc scenario deactivates the placeholder and references this asset at this pose."}

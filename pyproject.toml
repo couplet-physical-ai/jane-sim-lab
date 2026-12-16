@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jane-sim-lab"
+version = "0.1.0"
+description = "The lab twin and episode harness that Jane ran in: a physics twin of a materials lab (USD, NVIDIA Isaac Sim optional), the OpenYAM robot cell, the scripted controls layer, the episode / evaluation harness, and the dynamics lab"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "LICENSES/*"]
+requires-python = ">=3.10"
+authors = [{ name = "Exowatt" }]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "usd-core>=24.11",
+  "msgpack>=1.0",
+  "websockets>=13",
+  "pyyaml>=6.0",
+  "pillow>=10",
+  "opencv-python-headless>=4.9",
+  "trimesh>=4.0",
+  "PyOpenGL>=3.1",
+]
+
+[project.optional-dependencies]
+# the MuJoCo path (couplet-physical-ai/jane-hegemon's single-machine demo, the dynamics lab)
+mujoco = ["mujoco==4.0.1"]
+# CPU wheels: pip install -e ".[torch]" --extra-index-url https://download.pytorch.org/whl/cpu
+torch = ["torch==2.15.0", "torchvision==0.29.2"]
+test = ["pytest>=8", "pyarrow>=15"]
+
+[project.urls]
+Repository = "https://github.com/couplet-physical-ai/jane-sim-lab"
+
+# Not an importable package: the repository root goes on PYTHONPATH (see README). Installing the project only pulls
+# the dependencies.
+[tool.setuptools]
+packages = []

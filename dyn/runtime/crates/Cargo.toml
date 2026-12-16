@@ -1,0 +1,17 @@
+[workspace]
+resolver = "2"
+members = ["jl-dyn-abi", "jl-dyn-core", "jl-dyn-examples", "jl-dyn-py"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+license = "Apache-2.0"
+repository = "https://github.com/couplet-physical-ai/jane-sim-lab"
+readme = "../README.md"
+keywords = ["robotics", "control", "reflex", "dynamics"]
+categories = ["science::robotics"]
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "thin"

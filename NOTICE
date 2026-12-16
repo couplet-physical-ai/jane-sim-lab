@@ -1,0 +1,56 @@
+jane-sim-lab
+Copyright 2026 Exowatt, Inc.
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE), except for the material listed
+below, which keeps its own licence. REUSE.toml records the per-path licensing.
+
+Provenance of the lab twin
+--------------------------
+The Materials Lab twin (assets/, scenes/) was modelled by Exowatt from its own phone scan of its lab and from
+public catalogue data of the equipment in it. The raw scan, the scan-derived room variants and the company
+records used to identify the equipment are not part of this repository. Prop textures baked from the scan keep
+only low-detail colour; retailer and maker logos and labels on them are reduced to low-detail colour.
+
+Third-party material in this repository
+---------------------------------------
+
+robots/padpairs/openyam_padpairs.usda
+  - Contains copies of the OpenYAM finger-pad collision hulls, which are derived from Anvil Robotics
+    anvil-gripper-hw (https://github.com/anvil-robotics/anvil-gripper-hw, commit 3dfd4c3).
+    CERN Open Hardware Licence Version 2 - Strongly Reciprocal (CERN-OHL-S-2.0), see LICENSES/CERN-OHL-S-2.0.txt.
+    Source location: the upstream repository above; conversion recipe:
+    https://github.com/couplet-physical-ai/openyam-bench (assets/openyam/tools/build_openyam.py).
+
+assets/equipment/door_vestibule/sources/ada_2010_extract.txt
+  - An extract of the 2010 ADA Standards for Accessible Design (U.S. Department of Justice / U.S. Access Board),
+    a work of the U.S. Government, public domain in the United States (LICENSES/LicenseRef-Public-Domain.txt).
+
+robots/vendor/openyam-bench  (git submodule, https://github.com/couplet-physical-ai/openyam-bench)
+  - Not part of this repository's files; it carries its own LICENSE, NOTICE and per-path licensing (MuJoCo
+    Menagerie i2rt_yam meshes under MIT, anvil-gripper-hw-derived meshes under CERN-OHL-S-2.0).
+
+Not included, fetched or used at run time
+-----------------------------------------
+- NVIDIA Isaac Sim, Omniverse Kit, PhysX and the OmniPBR.mdl material that the USD files reference are NVIDIA
+  runtime dependencies under NVIDIA's terms. They are not redistributed here; the Isaac Sim parts of this
+  repository are optional.
+- ResNet-18 ImageNet weights (torchvision IMAGENET1K_V1, resnet18-f37072fd.pth) are downloaded by
+  scripts/fetch_weights.sh from download.pytorch.org; torchvision is BSD-3-Clause.
+- learning/vla/jev/client.py can call TypeSafe's hosted API (api.typesafe.ai), a paid third-party service; it is
+  optional and needs your own key.
+- The MuJoCo station scene used by the dynamics lab and by couplet-physical-ai/jane-hegemon is built by
+  jane-hegemon (sim/mujoco/build.sh) and is not part of this repository.
+
+Trademarks
+----------
+OpenYAM, Anvil, NVIDIA, Isaac Sim, Omniverse, PhysX, MuJoCo, Scaniverse, LeRobot, TypeSafe, Uline, The Home Depot,
+Carbolite Gero, Thermtest, Saint-Gobain, NorPro, Denstone, Kimberly-Clark, Kimtech, Kimwipes, Sartorius, Ohaus,
+Omega, Keysight, MSE Supplies, S&A, Mitutoyo and Damiao are trademarks of their respective owners. Equipment is named only to identify the catalogue parts that the twin
+models. This project is not affiliated with or endorsed by any of them.
+
+History
+-------
+The public history of this repository starts with a single scrubbed snapshot (December 2026) of two private
+Exowatt sources: the subset of the internal lab twin that Jane's lineages imported or loaded, and the internal
+dynamics lab. Earlier history, procurement records, the shared generator libraries, the raw scan and run
+archives are not part of this repository. See assets/PROVENANCE.md and scenes/PROVENANCE.md.

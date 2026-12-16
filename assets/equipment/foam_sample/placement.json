@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 1.53,
+  "y": 0.74,
+  "z": 1.209,
+  "yaw_deg": 0.0
+ },
+ "mass_kg": 0.041,
+ "note": "standing on the test_rig deck (z 1.209), where the scan shows a black foam cylinder among small items; rests freely (no mount)."
+}

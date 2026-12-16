@@ -1,0 +1,33 @@
+{
+ "id": "tape_roll_on_wire_shelf_s3",
+ "usd": "assets/props/tape_roll_on_wire_shelf_s3/tape_roll_on_wire_shelf_s3.usda",
+ "parts": 2,
+ "triangles": 576,
+ "bounds_local": [
+  -0.065,
+  -0.065,
+  0.0,
+  0.065,
+  0.065,
+  0.04
+ ],
+ "inventory_size": [
+  0.13,
+  0.13,
+  0.04
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   219,
+   192
+  ],
+  "texels_per_m": 800.0,
+  "coverage": 0.515,
+  "matched_of_covered": 1.0
+ }
+}

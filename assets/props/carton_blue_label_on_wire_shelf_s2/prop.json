@@ -1,0 +1,25 @@
+{
+ "id": "carton_blue_label_on_wire_shelf_s2",
+ "usd": "assets/props/carton_blue_label_on_wire_shelf_s2/carton_blue_label_on_wire_shelf_s2.usda",
+ "parts": 4,
+ "triangles": 132,
+ "bounds_local": [
+  -0.1785,
+  -0.2,
+  0.0,
+  0.1801,
+  0.2,
+  0.2488
+ ],
+ "inventory_size": [
+  0.355,
+  0.4,
+  0.25
+ ],
+ "exceeds_envelope_mm": [
+  3.6,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

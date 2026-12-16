@@ -1,0 +1,4911 @@
+{
+ "task": "P4c",
+ "tier": "T3",
+ "phase": "P4c",
+ "level": 1,
+ "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+ "rule": "hold-out seeds 900000..900999 (this file: the first 50); training seeds 1000..899999; dev seeds 0..999 never trained on. params = learning.data.randomize.sample(task, seed, level); apply with server_spec() + apply().",
+ "generator": "learning/data/randomize.py",
+ "episodes": [
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900000,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16167,
+     1.00147
+    ],
+    "yaw_deg": 0.3785,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.0191,
+     0.00351
+    ],
+    "quat_xyzw": [
+     0.05016,
+     -0.614699,
+     -0.445044,
+     -0.649281
+    ],
+    "mass_kg": 0.02712,
+    "static_mu": 0.3262,
+    "dynamic_mu": 0.3001,
+    "size": "d25",
+    "lab_xyz": [
+     -2.18077,
+     1.00498,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.0107,
+    "cct_k": 5226.3,
+    "fill_scale": 0.5639
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900001,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16074,
+     1.00187
+    ],
+    "yaw_deg": 0.3242,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.02134,
+     -0.02289
+    ],
+    "quat_xyzw": [
+     -0.256616,
+     0.468294,
+     0.277107,
+     0.798787
+    ],
+    "mass_kg": 0.02681,
+    "static_mu": 0.3559,
+    "dynamic_mu": 0.3274,
+    "size": "d25",
+    "lab_xyz": [
+     -2.18208,
+     0.97898,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.857,
+    "cct_k": 4973.1,
+    "fill_scale": 1.0616
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900002,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16334,
+     1.00134
+    ],
+    "yaw_deg": -0.492,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01714,
+     -0.02049
+    ],
+    "quat_xyzw": [
+     -0.81512,
+     -0.434068,
+     -0.30284,
+     -0.235483
+    ],
+    "mass_kg": 0.02606,
+    "static_mu": 0.3713,
+    "dynamic_mu": 0.3416,
+    "size": "d25",
+    "lab_xyz": [
+     -2.1462,
+     0.98085,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1753,
+    "cct_k": 6095.4,
+    "fill_scale": 0.8316
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900003,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16304,
+     1.00187
+    ],
+    "yaw_deg": 0.1187,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00895,
+     0.00107
+    ],
+    "quat_xyzw": [
+     -0.292207,
+     -0.781715,
+     -0.515431,
+     0.194596
+    ],
+    "mass_kg": 0.02673,
+    "static_mu": 0.3154,
+    "dynamic_mu": 0.2902,
+    "size": "d25",
+    "lab_xyz": [
+     -2.17199,
+     1.00294,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9655,
+    "cct_k": 5689.8,
+    "fill_scale": 0.5741
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900004,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16177,
+     1.00298
+    ],
+    "yaw_deg": 0.2653,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00618,
+     -0.00413
+    ],
+    "quat_xyzw": [
+     -0.848529,
+     0.383219,
+     -0.361282,
+     0.051156
+    ],
+    "mass_kg": 0.02692,
+    "static_mu": 0.3237,
+    "dynamic_mu": 0.2978,
+    "size": "d25",
+    "lab_xyz": [
+     -2.16795,
+     0.99885,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6913,
+    "cct_k": 5255.4,
+    "fill_scale": 0.9755
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900005,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16149,
+     1.00246
+    ],
+    "yaw_deg": 0.1341,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.0111,
+     -0.01103
+    ],
+    "quat_xyzw": [
+     0.575108,
+     -0.145548,
+     -0.731412,
+     -0.336307
+    ],
+    "mass_kg": 0.02708,
+    "static_mu": 0.3633,
+    "dynamic_mu": 0.3342,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15039,
+     0.99143,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9732,
+    "cct_k": 6478.4,
+    "fill_scale": 0.7299
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900006,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.1629,
+     1.00253
+    ],
+    "yaw_deg": 0.494,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00815,
+     -0.0003
+    ],
+    "quat_xyzw": [
+     0.234202,
+     -0.509876,
+     0.735228,
+     -0.380283
+    ],
+    "mass_kg": 0.02666,
+    "static_mu": 0.3944,
+    "dynamic_mu": 0.3628,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15475,
+     1.00223,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2111,
+    "cct_k": 4823.0,
+    "fill_scale": 0.5307
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900007,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16089,
+     1.00214
+    ],
+    "yaw_deg": -0.1038,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.02446,
+     0.01106
+    ],
+    "quat_xyzw": [
+     -0.663256,
+     -0.646891,
+     -0.166259,
+     0.337612
+    ],
+    "mass_kg": 0.02481,
+    "static_mu": 0.3736,
+    "dynamic_mu": 0.3437,
+    "size": "d25",
+    "lab_xyz": [
+     -2.13643,
+     1.0132,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7533,
+    "cct_k": 4619.7,
+    "fill_scale": 0.6138
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900008,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16161,
+     1.00201
+    ],
+    "yaw_deg": -0.1936,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01135,
+     -0.01713
+    ],
+    "quat_xyzw": [
+     -0.190405,
+     -0.38917,
+     -0.878729,
+     0.200319
+    ],
+    "mass_kg": 0.02565,
+    "static_mu": 0.3305,
+    "dynamic_mu": 0.3041,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15026,
+     0.98488,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2972,
+    "cct_k": 5489.6,
+    "fill_scale": 0.9117
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900009,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.1625,
+     1.00144
+    ],
+    "yaw_deg": 0.3304,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01971,
+     0.02183
+    ],
+    "quat_xyzw": [
+     -0.041023,
+     -0.084606,
+     0.70116,
+     0.706777
+    ],
+    "mass_kg": 0.02509,
+    "static_mu": 0.3723,
+    "dynamic_mu": 0.3425,
+    "size": "d25",
+    "lab_xyz": [
+     -2.18221,
+     1.02327,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8271,
+    "cct_k": 5449.3,
+    "fill_scale": 1.129
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900010,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16295,
+     1.00183
+    ],
+    "yaw_deg": -0.0272,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00226,
+     0.01198
+    ],
+    "quat_xyzw": [
+     -0.143599,
+     -0.694373,
+     -0.407013,
+     -0.575817
+    ],
+    "mass_kg": 0.0262,
+    "static_mu": 0.4058,
+    "dynamic_mu": 0.3733,
+    "size": "d25",
+    "lab_xyz": [
+     -2.16069,
+     1.01381,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8194,
+    "cct_k": 5717.5,
+    "fill_scale": 1.4507
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900011,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16173,
+     1.00244
+    ],
+    "yaw_deg": -0.3934,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00439,
+     0.01643
+    ],
+    "quat_xyzw": [
+     0.101413,
+     0.447013,
+     -0.226897,
+     -0.859309
+    ],
+    "mass_kg": 0.02677,
+    "static_mu": 0.3335,
+    "dynamic_mu": 0.3068,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15734,
+     1.01887,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2124,
+    "cct_k": 5148.3,
+    "fill_scale": 0.7233
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900012,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16307,
+     1.00181
+    ],
+    "yaw_deg": 0.4734,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01954,
+     -0.01087
+    ],
+    "quat_xyzw": [
+     0.251243,
+     -0.545873,
+     0.791517,
+     0.111358
+    ],
+    "mass_kg": 0.02696,
+    "static_mu": 0.3496,
+    "dynamic_mu": 0.3216,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14353,
+     0.99094,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8722,
+    "cct_k": 4451.1,
+    "fill_scale": 1.411
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900013,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16146,
+     1.00148
+    ],
+    "yaw_deg": 0.0241,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.0233,
+     0.01833
+    ],
+    "quat_xyzw": [
+     -0.043052,
+     -0.626223,
+     0.65472,
+     0.421109
+    ],
+    "mass_kg": 0.02567,
+    "static_mu": 0.3958,
+    "dynamic_mu": 0.3641,
+    "size": "d25",
+    "lab_xyz": [
+     -2.18476,
+     1.01981,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.0043,
+    "cct_k": 4850.2,
+    "fill_scale": 1.1432
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900014,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16188,
+     1.00302
+    ],
+    "yaw_deg": 0.2376,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.02357,
+     -0.02033
+    ],
+    "quat_xyzw": [
+     0.019927,
+     -0.677264,
+     0.727402,
+     0.108636
+    ],
+    "mass_kg": 0.02582,
+    "static_mu": 0.4035,
+    "dynamic_mu": 0.3712,
+    "size": "d25",
+    "lab_xyz": [
+     -2.18545,
+     0.98269,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6613,
+    "cct_k": 5226.5,
+    "fill_scale": 0.9621
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900015,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.1633,
+     1.00301
+    ],
+    "yaw_deg": 0.0702,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01187,
+     0.02069
+    ],
+    "quat_xyzw": [
+     -0.22087,
+     -0.223229,
+     -0.706246,
+     -0.63451
+    ],
+    "mass_kg": 0.02604,
+    "static_mu": 0.3704,
+    "dynamic_mu": 0.3408,
+    "size": "d25",
+    "lab_xyz": [
+     -2.17517,
+     1.0237,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8172,
+    "cct_k": 5490.1,
+    "fill_scale": 1.3547
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900016,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16287,
+     1.00202
+    ],
+    "yaw_deg": 0.1664,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01897,
+     -0.00081
+    ],
+    "quat_xyzw": [
+     -0.207328,
+     0.613036,
+     0.63349,
+     -0.424137
+    ],
+    "mass_kg": 0.0268,
+    "static_mu": 0.3271,
+    "dynamic_mu": 0.3009,
+    "size": "d25",
+    "lab_xyz": [
+     -2.18184,
+     1.00121,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2431,
+    "cct_k": 6035.4,
+    "fill_scale": 0.8294
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900017,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16173,
+     1.00323
+    ],
+    "yaw_deg": 0.1082,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.02181,
+     -0.02223
+    ],
+    "quat_xyzw": [
+     0.942842,
+     -0.22569,
+     -0.189301,
+     -0.155817
+    ],
+    "mass_kg": 0.02632,
+    "static_mu": 0.3253,
+    "dynamic_mu": 0.2993,
+    "size": "d25",
+    "lab_xyz": [
+     -2.13992,
+     0.981,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.0639,
+    "cct_k": 4863.1,
+    "fill_scale": 0.5286
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900018,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16107,
+     1.00181
+    ],
+    "yaw_deg": 0.3346,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.02187,
+     0.01166
+    ],
+    "quat_xyzw": [
+     -0.098374,
+     -0.906131,
+     0.313316,
+     -0.266612
+    ],
+    "mass_kg": 0.02663,
+    "static_mu": 0.3244,
+    "dynamic_mu": 0.2984,
+    "size": "d25",
+    "lab_xyz": [
+     -2.1392,
+     1.01347,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.0474,
+    "cct_k": 6285.7,
+    "fill_scale": 0.5426
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900019,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16265,
+     1.0028
+    ],
+    "yaw_deg": 0.3765,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00837,
+     -0.01742
+    ],
+    "quat_xyzw": [
+     0.292556,
+     0.645507,
+     -0.685851,
+     0.165349
+    ],
+    "mass_kg": 0.02567,
+    "static_mu": 0.3466,
+    "dynamic_mu": 0.3189,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15428,
+     0.98538,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8256,
+    "cct_k": 5572.3,
+    "fill_scale": 0.6741
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900020,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16146,
+     1.00278
+    ],
+    "yaw_deg": -0.0921,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01965,
+     0.01852
+    ],
+    "quat_xyzw": [
+     -0.833824,
+     0.233144,
+     0.038879,
+     0.498869
+    ],
+    "mass_kg": 0.02704,
+    "static_mu": 0.3483,
+    "dynamic_mu": 0.3204,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14181,
+     1.0213,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6936,
+    "cct_k": 4357.1,
+    "fill_scale": 1.4179
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900021,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16251,
+     1.00156
+    ],
+    "yaw_deg": -0.1005,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01822,
+     0.022
+    ],
+    "quat_xyzw": [
+     0.277931,
+     0.79282,
+     0.466205,
+     -0.277205
+    ],
+    "mass_kg": 0.02613,
+    "static_mu": 0.3145,
+    "dynamic_mu": 0.2893,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14429,
+     1.02356,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3033,
+    "cct_k": 4460.9,
+    "fill_scale": 1.4585
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900022,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16153,
+     1.00267
+    ],
+    "yaw_deg": -0.1503,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01139,
+     -0.01332
+    ],
+    "quat_xyzw": [
+     0.063529,
+     -0.410961,
+     0.018845,
+     -0.909241
+    ],
+    "mass_kg": 0.02525,
+    "static_mu": 0.3621,
+    "dynamic_mu": 0.3331,
+    "size": "d25",
+    "lab_xyz": [
+     -2.17292,
+     0.98935,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3032,
+    "cct_k": 5214.5,
+    "fill_scale": 1.0912
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900023,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16041,
+     1.0015
+    ],
+    "yaw_deg": 0.0293,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01433,
+     0.01301
+    ],
+    "quat_xyzw": [
+     -0.975904,
+     -0.195741,
+     -0.056026,
+     -0.078474
+    ],
+    "mass_kg": 0.02469,
+    "static_mu": 0.3556,
+    "dynamic_mu": 0.3272,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14608,
+     1.01451,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.891,
+    "cct_k": 4702.8,
+    "fill_scale": 1.0769
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900024,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16053,
+     1.00236
+    ],
+    "yaw_deg": -0.4135,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01516,
+     -0.00827
+    ],
+    "quat_xyzw": [
+     -0.24562,
+     -0.598977,
+     0.592404,
+     0.479536
+    ],
+    "mass_kg": 0.02699,
+    "static_mu": 0.3612,
+    "dynamic_mu": 0.3323,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14537,
+     0.99409,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8161,
+    "cct_k": 4836.6,
+    "fill_scale": 1.0067
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900025,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16043,
+     1.00197
+    ],
+    "yaw_deg": 0.3147,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01355,
+     -0.01336
+    ],
+    "quat_xyzw": [
+     0.98153,
+     0.105083,
+     0.142354,
+     -0.072748
+    ],
+    "mass_kg": 0.0267,
+    "static_mu": 0.3739,
+    "dynamic_mu": 0.344,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14688,
+     0.98861,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6144,
+    "cct_k": 4702.4,
+    "fill_scale": 1.0877
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900026,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.1617,
+     1.00274
+    ],
+    "yaw_deg": -0.0785,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01164,
+     0.02138
+    ],
+    "quat_xyzw": [
+     0.600036,
+     -0.537564,
+     -0.31252,
+     -0.503302
+    ],
+    "mass_kg": 0.02554,
+    "static_mu": 0.3512,
+    "dynamic_mu": 0.3231,
+    "size": "d25",
+    "lab_xyz": [
+     -2.17334,
+     1.02412,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7628,
+    "cct_k": 4820.7,
+    "fill_scale": 1.1651
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900027,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16295,
+     1.0016
+    ],
+    "yaw_deg": 0.0596,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00925,
+     -0.02254
+    ],
+    "quat_xyzw": [
+     -0.7368,
+     -0.554847,
+     0.277509,
+     -0.268811
+    ],
+    "mass_kg": 0.02728,
+    "static_mu": 0.3435,
+    "dynamic_mu": 0.316,
+    "size": "d25",
+    "lab_xyz": [
+     -2.1722,
+     0.97906,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3516,
+    "cct_k": 5361.5,
+    "fill_scale": 0.5301
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900028,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16099,
+     1.00274
+    ],
+    "yaw_deg": 0.0413,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00292,
+     0.00071
+    ],
+    "quat_xyzw": [
+     0.125027,
+     -0.175148,
+     -0.709819,
+     0.670707
+    ],
+    "mass_kg": 0.0268,
+    "static_mu": 0.3628,
+    "dynamic_mu": 0.3338,
+    "size": "d25",
+    "lab_xyz": [
+     -2.16391,
+     1.00345,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.6372,
+    "cct_k": 5411.2,
+    "fill_scale": 0.932
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900029,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16229,
+     1.00214
+    ],
+    "yaw_deg": 0.129,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.02198,
+     0.01766
+    ],
+    "quat_xyzw": [
+     0.456878,
+     -0.093164,
+     0.545053,
+     -0.696779
+    ],
+    "mass_kg": 0.02646,
+    "static_mu": 0.3232,
+    "dynamic_mu": 0.2973,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14031,
+     1.0198,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.0574,
+    "cct_k": 5324.4,
+    "fill_scale": 0.9759
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900030,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16332,
+     1.00252
+    ],
+    "yaw_deg": -0.4826,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00082,
+     -0.00739
+    ],
+    "quat_xyzw": [
+     0.49443,
+     0.082889,
+     0.863899,
+     0.048457
+    ],
+    "mass_kg": 0.02586,
+    "static_mu": 0.3237,
+    "dynamic_mu": 0.2978,
+    "size": "d25",
+    "lab_xyz": [
+     -2.16414,
+     0.99513,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7745,
+    "cct_k": 4726.4,
+    "fill_scale": 1.1976
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900031,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16111,
+     1.0016
+    ],
+    "yaw_deg": -0.3419,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00504,
+     -0.0123
+    ],
+    "quat_xyzw": [
+     -0.191021,
+     0.475112,
+     -0.828832,
+     -0.225427
+    ],
+    "mass_kg": 0.02531,
+    "static_mu": 0.3219,
+    "dynamic_mu": 0.2961,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15607,
+     0.9893,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8149,
+    "cct_k": 5608.4,
+    "fill_scale": 1.2328
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900032,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.1616,
+     1.00221
+    ],
+    "yaw_deg": -0.3464,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00955,
+     0.00745
+    ],
+    "quat_xyzw": [
+     -0.811226,
+     0.35691,
+     0.059098,
+     -0.459385
+    ],
+    "mass_kg": 0.02593,
+    "static_mu": 0.4091,
+    "dynamic_mu": 0.3764,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15205,
+     1.00966,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8513,
+    "cct_k": 4220.0,
+    "fill_scale": 1.4665
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900033,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16284,
+     1.00132
+    ],
+    "yaw_deg": 0.0759,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01349,
+     0.01877
+    ],
+    "quat_xyzw": [
+     0.055826,
+     0.625812,
+     0.551953,
+     0.548261
+    ],
+    "mass_kg": 0.02494,
+    "static_mu": 0.3884,
+    "dynamic_mu": 0.3573,
+    "size": "d25",
+    "lab_xyz": [
+     -2.17633,
+     1.02009,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1233,
+    "cct_k": 5766.5,
+    "fill_scale": 1.4235
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900034,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16046,
+     1.00291
+    ],
+    "yaw_deg": 0.3313,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01458,
+     -0.00101
+    ],
+    "quat_xyzw": [
+     -0.414777,
+     0.70997,
+     0.276027,
+     -0.497706
+    ],
+    "mass_kg": 0.02642,
+    "static_mu": 0.395,
+    "dynamic_mu": 0.3634,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14588,
+     1.0019,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.74,
+    "cct_k": 6048.0,
+    "fill_scale": 0.5111
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900035,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16245,
+     1.00301
+    ],
+    "yaw_deg": -0.037,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00698,
+     0.00025
+    ],
+    "quat_xyzw": [
+     -0.720605,
+     -0.144592,
+     -0.409035,
+     -0.540843
+    ],
+    "mass_kg": 0.02658,
+    "static_mu": 0.313,
+    "dynamic_mu": 0.288,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15547,
+     1.00326,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2875,
+    "cct_k": 6317.6,
+    "fill_scale": 0.6572
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900036,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16131,
+     1.00256
+    ],
+    "yaw_deg": 0.1084,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.02121,
+     -0.0041
+    ],
+    "quat_xyzw": [
+     -0.191082,
+     0.196388,
+     0.741317,
+     0.612673
+    ],
+    "mass_kg": 0.02689,
+    "static_mu": 0.3513,
+    "dynamic_mu": 0.3232,
+    "size": "d25",
+    "lab_xyz": [
+     -2.18252,
+     0.99846,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9899,
+    "cct_k": 6013.2,
+    "fill_scale": 1.2539
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900037,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16259,
+     1.0026
+    ],
+    "yaw_deg": 0.0499,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01588,
+     0.02427
+    ],
+    "quat_xyzw": [
+     0.059737,
+     -0.793799,
+     0.012157,
+     -0.605117
+    ],
+    "mass_kg": 0.02622,
+    "static_mu": 0.3207,
+    "dynamic_mu": 0.295,
+    "size": "d25",
+    "lab_xyz": [
+     -2.17847,
+     1.02687,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2292,
+    "cct_k": 4213.0,
+    "fill_scale": 0.6312
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900038,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16075,
+     1.00162
+    ],
+    "yaw_deg": 0.3205,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00787,
+     0.02267
+    ],
+    "quat_xyzw": [
+     0.945186,
+     0.222299,
+     0.206698,
+     -0.120339
+    ],
+    "mass_kg": 0.02675,
+    "static_mu": 0.33,
+    "dynamic_mu": 0.3036,
+    "size": "d25",
+    "lab_xyz": [
+     -2.16862,
+     1.02429,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3974,
+    "cct_k": 5768.4,
+    "fill_scale": 1.2483
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900039,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16041,
+     1.00209
+    ],
+    "yaw_deg": -0.4532,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00926,
+     0.01185
+    ],
+    "quat_xyzw": [
+     -0.288095,
+     0.076332,
+     0.05328,
+     -0.953067
+    ],
+    "mass_kg": 0.02723,
+    "static_mu": 0.3312,
+    "dynamic_mu": 0.3047,
+    "size": "d25",
+    "lab_xyz": [
+     -2.16967,
+     1.01394,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.7879,
+    "cct_k": 4383.9,
+    "fill_scale": 1.0934
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900040,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16064,
+     1.00232
+    ],
+    "yaw_deg": 0.1683,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00239,
+     0.0132
+    ],
+    "quat_xyzw": [
+     0.96246,
+     -0.222406,
+     0.142992,
+     -0.061311
+    ],
+    "mass_kg": 0.0267,
+    "static_mu": 0.3208,
+    "dynamic_mu": 0.2951,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15825,
+     1.01552,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9794,
+    "cct_k": 4393.5,
+    "fill_scale": 1.3801
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900041,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16207,
+     1.00194
+    ],
+    "yaw_deg": -0.1193,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01803,
+     -0.00535
+    ],
+    "quat_xyzw": [
+     -0.514548,
+     0.72553,
+     0.013363,
+     0.456802
+    ],
+    "mass_kg": 0.02492,
+    "static_mu": 0.332,
+    "dynamic_mu": 0.3054,
+    "size": "d25",
+    "lab_xyz": [
+     -2.1801,
+     0.99659,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1393,
+    "cct_k": 6480.8,
+    "fill_scale": 0.7626
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900042,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16339,
+     1.00285
+    ],
+    "yaw_deg": 0.3233,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00533,
+     -0.00699
+    ],
+    "quat_xyzw": [
+     0.298255,
+     -0.032421,
+     -0.838046,
+     0.455711
+    ],
+    "mass_kg": 0.02727,
+    "static_mu": 0.3743,
+    "dynamic_mu": 0.3444,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15806,
+     0.99586,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8105,
+    "cct_k": 5798.2,
+    "fill_scale": 1.4649
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900043,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16221,
+     1.00177
+    ],
+    "yaw_deg": 0.1422,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.012,
+     0.02396
+    ],
+    "quat_xyzw": [
+     -0.665095,
+     -0.135733,
+     0.720468,
+     0.141954
+    ],
+    "mass_kg": 0.02502,
+    "static_mu": 0.3649,
+    "dynamic_mu": 0.3357,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15021,
+     1.02573,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3318,
+    "cct_k": 5213.6,
+    "fill_scale": 0.7368
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900044,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.161,
+     1.00317
+    ],
+    "yaw_deg": 0.1819,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.0038,
+     0.02365
+    ],
+    "quat_xyzw": [
+     0.731006,
+     0.192611,
+     -0.564243,
+     0.331906
+    ],
+    "mass_kg": 0.02452,
+    "static_mu": 0.3696,
+    "dynamic_mu": 0.34,
+    "size": "d25",
+    "lab_xyz": [
+     -2.1648,
+     1.02682,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.1532,
+    "cct_k": 4718.9,
+    "fill_scale": 0.5165
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900045,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16076,
+     1.0021
+    ],
+    "yaw_deg": 0.4888,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00415,
+     0.00133
+    ],
+    "quat_xyzw": [
+     0.02048,
+     0.748248,
+     0.662523,
+     -0.027712
+    ],
+    "mass_kg": 0.02749,
+    "static_mu": 0.3809,
+    "dynamic_mu": 0.3504,
+    "size": "d25",
+    "lab_xyz": [
+     -2.16491,
+     1.00343,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.2486,
+    "cct_k": 4311.9,
+    "fill_scale": 0.9246
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900046,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16056,
+     1.00287
+    ],
+    "yaw_deg": 0.4502,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.01048,
+     0.00685
+    ],
+    "quat_xyzw": [
+     0.404847,
+     0.114914,
+     0.564553,
+     -0.710051
+    ],
+    "mass_kg": 0.02463,
+    "static_mu": 0.4032,
+    "dynamic_mu": 0.3709,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15008,
+     1.00972,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 1.3427,
+    "cct_k": 4980.2,
+    "fill_scale": 0.9225
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900047,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16252,
+     1.00289
+    ],
+    "yaw_deg": -0.3176,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00999,
+     -0.01371
+    ],
+    "quat_xyzw": [
+     0.138217,
+     0.27823,
+     -0.608734,
+     -0.730019
+    ],
+    "mass_kg": 0.02681,
+    "static_mu": 0.3354,
+    "dynamic_mu": 0.3086,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15253,
+     0.98918,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9469,
+    "cct_k": 5110.3,
+    "fill_scale": 0.67
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900048,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16189,
+     1.00279
+    ],
+    "yaw_deg": -0.0819,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.0125,
+     -0.00203
+    ],
+    "quat_xyzw": [
+     0.475894,
+     0.133032,
+     0.798383,
+     -0.344111
+    ],
+    "mass_kg": 0.0246,
+    "static_mu": 0.3784,
+    "dynamic_mu": 0.3481,
+    "size": "d25",
+    "lab_xyz": [
+     -2.14939,
+     1.00076,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.8243,
+    "cct_k": 5547.5,
+    "fill_scale": 0.6415
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P4c",
+   "tier": "T3",
+   "phase": "P4c",
+   "seed": 900049,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Push the alumina boat into the furnace, close the furnace door, then switch the furnace on",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     -1.78,
+     1.0
+    ],
+    "yaw_deg": 180.0
+   },
+   "boat": {
+    "xy": [
+     -2.16088,
+     1.00321
+    ],
+    "yaw_deg": -0.3098,
+    "z": 1.225
+   },
+   "ball": {
+    "offset_xy": [
+     0.00652,
+     0.01766
+    ],
+    "quat_xyzw": [
+     0.75975,
+     -0.041205,
+     0.464239,
+     -0.453391
+    ],
+    "mass_kg": 0.02605,
+    "static_mu": 0.3717,
+    "dynamic_mu": 0.342,
+    "size": "d25",
+    "lab_xyz": [
+     -2.15436,
+     1.02087,
+     1.245
+    ]
+   },
+   "light": {
+    "highbay_scale": 0.9528,
+    "cct_k": 5712.0,
+    "fill_scale": 1.4049
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_furnace_c.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  }
+ ]
+}

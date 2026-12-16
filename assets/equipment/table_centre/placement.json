@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 0.245,
+  "y": 1.821,
+  "z": 0.0,
+  "yaw_deg": -90.0
+ },
+ "mass_kg": 17.27,
+ "note": "board measured in the final lab frame x -0.464..0.95, y 1.528..2.114, top z 0.777; samples are separate items (scan_layout.json)"
+}

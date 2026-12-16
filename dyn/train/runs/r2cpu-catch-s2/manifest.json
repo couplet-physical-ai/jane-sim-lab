@@ -1,0 +1,208 @@
+{
+ "family": "r2-catch",
+ "pace": "slow",
+ "spec_sha": "b0e34e97933f",
+ "spec": {
+  "K": 5,
+  "act_delay": [
+   0.0,
+   0.02
+  ],
+  "air": true,
+  "ball": {
+   "friction": 0.6,
+   "hollow": false,
+   "mass": 0.015,
+   "radius": 0.035,
+   "restitution_table": 0.55,
+   "rolling": 0.02
+  },
+  "bounce_x": [
+   0.55,
+   0.75
+  ],
+  "catch_x": [
+   0.3,
+   0.5
+  ],
+  "catch_y": 0.2,
+  "catch_z": [
+   0.15,
+   0.45
+  ],
+  "contact_mode": "native",
+  "family": "r2-catch",
+  "held_rel_speed": 0.05,
+  "held_time": 1.0,
+  "launch_x": [
+   1.8,
+   2.5
+  ],
+  "launch_y": 0.5,
+  "launch_z": [
+   0.3,
+   1.0
+  ],
+  "pace": "slow",
+  "phys_dt": 0.0005,
+  "policy_hz": 50.0,
+  "r1_jitter": 0.3,
+  "r1_limit": 4.0,
+  "r2_after": 2.0,
+  "r2_jitter": 0.2,
+  "spin_rev_s": [
+   0.0,
+   10.0
+  ],
+  "still_speed": 0.02,
+  "still_time": 1.0,
+  "tracker": {
+   "dropout": 0.01,
+   "est_window": 0.3,
+   "history": 24,
+   "latency_s": 0.02,
+   "outlier": 0.0,
+   "rate_hz": 200.0,
+   "sigma_m": 0.002
+  },
+  "trap_x": [
+   0.25,
+   0.5
+  ],
+  "trap_y": 0.25,
+  "zone_c": [
+   0.4,
+   0.0
+  ],
+  "zone_r": [
+   0.05,
+   0.1
+  ]
+ },
+ "dr_level": 0.0,
+ "dr_ranges_public": {
+  "mass": [
+   0.8,
+   1.2
+  ],
+  "friction": [
+   0.5,
+   2.0
+  ],
+  "rolling": [
+   0.5,
+   2.0
+  ],
+  "restitution_d": [
+   -0.1,
+   0.1
+  ],
+  "sigma_m": [
+   0.001,
+   0.005
+  ],
+  "latency_s": [
+   0.01,
+   0.045
+  ],
+  "dropout": [
+   0.0,
+   0.05
+  ],
+  "rate_hz": [
+   100.0,
+   250.0
+  ],
+  "kp": [
+   0.8,
+   1.2
+  ],
+  "kv": [
+   0.8,
+   1.2
+  ],
+  "act_delay_s": [
+   0.0,
+   0.03
+  ],
+  "drop_action": [
+   0.0,
+   0.02
+  ]
+ },
+ "train_seed": 10002,
+ "train_cells": "launcher + DR draws from the public 1A spec, train stream only; no first-time task",
+ "backend": "cpu",
+ "n_envs": 256,
+ "warm_start": {
+  "method": "DAgger on the scripted expert (privileged launcher state)",
+  "rounds": [
+   {
+    "round": 0,
+    "samples": 102400,
+    "mse": 0.01237,
+    "rollout_credit": 0.0,
+    "n_attempts": 695
+   },
+   {
+    "round": 1,
+    "samples": 204800,
+    "mse": 0.01405,
+    "rollout_credit": 0.5047,
+    "n_attempts": 850
+   },
+   {
+    "round": 2,
+    "samples": 307200,
+    "mse": 0.01319,
+    "rollout_credit": 0.6701,
+    "n_attempts": 782
+   },
+   {
+    "round": 3,
+    "samples": 409600,
+    "mse": 0.01225,
+    "rollout_credit": 0.6039,
+    "n_attempts": 770
+   }
+  ],
+  "seed_stream": 10502
+ },
+ "algo": "ES (antithetic, rank-normalized, Adam) from the warm start",
+ "es": {
+  "family": "r2-catch",
+  "pace": "slow",
+  "minutes": 6.0,
+  "n": 256,
+  "threads": 1,
+  "dr": 0.0,
+  "seed": 2,
+  "device": "cpu",
+  "T": 64,
+  "eval_attempts": 1280,
+  "name": "r2cpu-catch-s2",
+  "resume": false,
+  "eval_n": 256,
+  "hidden": "256,256",
+  "backend": "cpu",
+  "bc_steps": 102400,
+  "bc_epochs": 10,
+  "dagger_rounds": 3,
+  "log_std0": -1.0,
+  "algo": "es",
+  "es_P": 16,
+  "es_R": 8,
+  "es_sigma": 0.005,
+  "es_lr": 0.001,
+  "epochs": 5,
+  "lr": 0.0003,
+  "critic_warmup": 0,
+  "minibatches": 4,
+  "history": 24,
+  "est_window": 0.3,
+  "act_delay": "0,0.02",
+  "eval_latencies": "0,0.02"
+ },
+ "es_wall_s": 360.8,
+ "sha256": "7334c486aabfe0c9c8462d2018c25eb3b747e69a42268a40c465c41130ff6918"
+}

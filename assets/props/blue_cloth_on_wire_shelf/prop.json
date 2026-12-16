@@ -1,0 +1,25 @@
+{
+ "id": "blue_cloth_on_wire_shelf",
+ "usd": "assets/props/blue_cloth_on_wire_shelf/blue_cloth_on_wire_shelf.usda",
+ "parts": 1,
+ "triangles": 672,
+ "bounds_local": [
+  -0.0352,
+  -0.0835,
+  0.25,
+  0.0672,
+  0.0967,
+  0.615
+ ],
+ "inventory_size": [
+  0.3,
+  0.24,
+  0.9
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

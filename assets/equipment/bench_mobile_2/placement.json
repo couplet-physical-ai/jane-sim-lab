@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 2.025,
+  "y": 4.035,
+  "z": 0.0,
+  "yaw_deg": -90.0
+ },
+ "note": "inventory pose (lab-world bench_mobile_2); top 72 x 30-1/8 in centred on it: x 1.11..2.94, y 3.65..4.42 (wall 4.45). Free-standing on its 4 casters, brakes authored engaged.",
+ "mass_kg": 133.356
+}

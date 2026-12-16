@@ -1,0 +1,25 @@
+{
+ "id": "paper_sheet_on_test_rig",
+ "usd": "assets/props/paper_sheet_on_test_rig/paper_sheet_on_test_rig.usda",
+ "parts": 1,
+ "triangles": 12,
+ "bounds_local": [
+  -0.11,
+  -0.085,
+  0.0,
+  0.11,
+  0.085,
+  0.0008
+ ],
+ "inventory_size": [
+  0.22,
+  0.17,
+  0.003
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

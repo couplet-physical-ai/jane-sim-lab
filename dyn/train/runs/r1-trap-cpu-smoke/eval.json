@@ -1,0 +1,16 @@
+{
+ "trained": {
+  "attempts": 321,
+  "mean_credit": 0.0,
+  "runs": 45,
+  "mean_run_score": 0.0
+ },
+ "zero": {
+  "attempts": 320,
+  "mean_credit": 0.1219,
+  "runs": 62,
+  "mean_run_score": 0.0613
+ },
+ "sha256": "5c6cda2ef913751e4d0ec1240f0c48bbdef9136125d8ee4ac538fd30e6e5cb0b",
+ "env_steps": 1507328
+}

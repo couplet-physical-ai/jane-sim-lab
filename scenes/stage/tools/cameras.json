@@ -1,0 +1,14 @@
+{
+ "_doc": "Cameras of the composed stage (world = lab frame). focal_mm with a 36 x 20.25 mm (16:9) sensor; ortho = [width, height] m covered.",
+ "cameras": [
+  {"name": "hero_sw",        "eye": [-2.75, -0.62, 1.85], "target": [1.10, 3.10, 0.85], "focal_mm": 15},
+  {"name": "hero_ne",        "eye": [2.70, 4.15, 1.85],   "target": [-1.00, 0.60, 0.85], "focal_mm": 15},
+  {"name": "overview_se",    "eye": [2.80, -0.70, 3.25],  "target": [-1.20, 3.00, 0.40], "focal_mm": 13},
+  {"name": "overview_nw",    "eye": [-2.80, 4.20, 3.25],  "target": [1.20, 0.20, 0.40], "focal_mm": 13},
+  {"name": "eye_north",      "eye": [0.00, 1.20, 1.60],   "target": [0.00, 4.45, 1.00], "focal_mm": 16},
+  {"name": "eye_east",       "eye": [-0.60, 1.75, 1.60],  "target": [3.02, 1.75, 1.00], "focal_mm": 16},
+  {"name": "eye_west",       "eye": [0.70, 1.75, 1.60],   "target": [-3.02, 1.75, 1.00], "focal_mm": 16},
+  {"name": "eye_south",      "eye": [0.00, 3.70, 1.60],   "target": [0.00, -0.93, 1.00], "focal_mm": 16},
+  {"name": "top_ortho",      "eye": [0.00, 1.76, 30.0],   "target": [0.00, 1.76, 0.0],   "ortho": [10.4, 5.85]}
+ ]
+}

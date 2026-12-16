@@ -1,0 +1,4661 @@
+{
+ "task": "P2",
+ "tier": "T2",
+ "phase": "P2",
+ "level": 1,
+ "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+ "rule": "hold-out seeds 900000..900999 (this file: the first 50); training seeds 1000..899999; dev seeds 0..999 never trained on. params = learning.data.randomize.sample(task, seed, level); apply with server_spec() + apply().",
+ "generator": "learning/data/randomize.py",
+ "episodes": [
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900000,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61637,
+     3.4312
+    ],
+    "yaw_deg": 90.7636
+   },
+   "dish": {
+    "xy": [
+     1.95468,
+     3.67126
+    ],
+    "yaw_deg": 81.493,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01007,
+     -0.00344
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02634,
+    "static_mu": 0.3989,
+    "dynamic_mu": 0.367,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.379,
+    "cct_k": 5780.9,
+    "fill_scale": 0.8602
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900001,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.6278,
+     3.41327
+    ],
+    "yaw_deg": 90.3221
+   },
+   "dish": {
+    "xy": [
+     1.96514,
+     3.66791
+    ],
+    "yaw_deg": 260.128,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00574,
+     -0.00687
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02576,
+    "static_mu": 0.3281,
+    "dynamic_mu": 0.3019,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0888,
+    "cct_k": 4788.6,
+    "fill_scale": 1.1726
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900002,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61395,
+     3.41647
+    ],
+    "yaw_deg": 90.0895
+   },
+   "dish": {
+    "xy": [
+     1.96746,
+     3.66663
+    ],
+    "yaw_deg": 322.537,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00543,
+     0.00732
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02517,
+    "static_mu": 0.3123,
+    "dynamic_mu": 0.2873,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8998,
+    "cct_k": 4873.1,
+    "fill_scale": 0.5157
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900003,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62627,
+     3.41276
+    ],
+    "yaw_deg": 90.6088
+   },
+   "dish": {
+    "xy": [
+     1.96784,
+     3.66961
+    ],
+    "yaw_deg": 43.826,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00487,
+     -0.0111
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02592,
+    "static_mu": 0.3105,
+    "dynamic_mu": 0.2857,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.3124,
+    "cct_k": 4169.1,
+    "fill_scale": 0.9614
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900004,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.63125,
+     3.42585
+    ],
+    "yaw_deg": 89.7457
+   },
+   "dish": {
+    "xy": [
+     1.96597,
+     3.67197
+    ],
+    "yaw_deg": 4.315,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00588,
+     -0.00675
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02667,
+    "static_mu": 0.3486,
+    "dynamic_mu": 0.3207,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8696,
+    "cct_k": 5836.0,
+    "fill_scale": 1.1395
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900005,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60887,
+     3.42339
+    ],
+    "yaw_deg": 90.0429
+   },
+   "dish": {
+    "xy": [
+     1.95224,
+     3.66678
+    ],
+    "yaw_deg": 82.698,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01199,
+     0.00172
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.0273,
+    "static_mu": 0.3608,
+    "dynamic_mu": 0.3319,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6025,
+    "cct_k": 5409.9,
+    "fill_scale": 0.73
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900006,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62837,
+     3.41312
+    ],
+    "yaw_deg": 89.9489
+   },
+   "dish": {
+    "xy": [
+     1.96153,
+     3.66791
+    ],
+    "yaw_deg": 271.47,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00046,
+     0.00513
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02529,
+    "static_mu": 0.4099,
+    "dynamic_mu": 0.3771,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7519,
+    "cct_k": 6199.3,
+    "fill_scale": 0.9056
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900007,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62936,
+     3.40695
+    ],
+    "yaw_deg": 89.5198
+   },
+   "dish": {
+    "xy": [
+     1.96001,
+     3.66502
+    ],
+    "yaw_deg": 256.938,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00591,
+     0.01357
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02581,
+    "static_mu": 0.3107,
+    "dynamic_mu": 0.2858,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9604,
+    "cct_k": 4562.4,
+    "fill_scale": 1.2891
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900008,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61141,
+     3.4245
+    ],
+    "yaw_deg": 88.6275
+   },
+   "dish": {
+    "xy": [
+     1.95708,
+     3.67118
+    ],
+    "yaw_deg": 120.58,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01322,
+     0.01294
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02686,
+    "static_mu": 0.3577,
+    "dynamic_mu": 0.3291,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9471,
+    "cct_k": 5524.0,
+    "fill_scale": 1.2339
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900009,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62744,
+     3.42436
+    ],
+    "yaw_deg": 89.6272
+   },
+   "dish": {
+    "xy": [
+     1.96215,
+     3.66789
+    ],
+    "yaw_deg": 149.659,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00628,
+     0.00218
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02537,
+    "static_mu": 0.3122,
+    "dynamic_mu": 0.2872,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1441,
+    "cct_k": 5538.0,
+    "fill_scale": 0.657
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900010,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62109,
+     3.42296
+    ],
+    "yaw_deg": 91.2757
+   },
+   "dish": {
+    "xy": [
+     1.9631,
+     3.6666
+    ],
+    "yaw_deg": 240.043,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00181,
+     -0.00327
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02538,
+    "static_mu": 0.3662,
+    "dynamic_mu": 0.3369,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7668,
+    "cct_k": 5483.5,
+    "fill_scale": 1.0033
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900011,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61291,
+     3.42046
+    ],
+    "yaw_deg": 90.0878
+   },
+   "dish": {
+    "xy": [
+     1.96006,
+     3.66946
+    ],
+    "yaw_deg": 325.201,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01051,
+     0.01391
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02594,
+    "static_mu": 0.3126,
+    "dynamic_mu": 0.2876,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8338,
+    "cct_k": 5622.9,
+    "fill_scale": 0.976
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900012,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60599,
+     3.41648
+    ],
+    "yaw_deg": 90.5288
+   },
+   "dish": {
+    "xy": [
+     1.95823,
+     3.66673
+    ],
+    "yaw_deg": 136.924,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01436,
+     0.00671
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02482,
+    "static_mu": 0.3809,
+    "dynamic_mu": 0.3504,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0238,
+    "cct_k": 4567.2,
+    "fill_scale": 0.5646
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900013,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62167,
+     3.43015
+    ],
+    "yaw_deg": 90.8582
+   },
+   "dish": {
+    "xy": [
+     1.96227,
+     3.66957
+    ],
+    "yaw_deg": 219.282,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00165,
+     0.00388
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02738,
+    "static_mu": 0.326,
+    "dynamic_mu": 0.2999,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9661,
+    "cct_k": 6437.8,
+    "fill_scale": 1.4237
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900014,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61004,
+     3.41152
+    ],
+    "yaw_deg": 90.8527
+   },
+   "dish": {
+    "xy": [
+     1.96329,
+     3.66646
+    ],
+    "yaw_deg": 94.883,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01273,
+     -0.00136
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.0269,
+    "static_mu": 0.3258,
+    "dynamic_mu": 0.2997,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.704,
+    "cct_k": 4408.4,
+    "fill_scale": 1.3439
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900015,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62645,
+     3.41061
+    ],
+    "yaw_deg": 90.5254
+   },
+   "dish": {
+    "xy": [
+     1.96091,
+     3.66541
+    ],
+    "yaw_deg": 304.786,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00606,
+     -0.01021
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02593,
+    "static_mu": 0.3674,
+    "dynamic_mu": 0.338,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7347,
+    "cct_k": 4790.7,
+    "fill_scale": 1.1256
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900016,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.63191,
+     3.41652
+    ],
+    "yaw_deg": 88.9572
+   },
+   "dish": {
+    "xy": [
+     1.95618,
+     3.66855
+    ],
+    "yaw_deg": 317.227,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01336,
+     0.01402
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02652,
+    "static_mu": 0.354,
+    "dynamic_mu": 0.3257,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1685,
+    "cct_k": 4395.9,
+    "fill_scale": 0.8629
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900017,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.6165,
+     3.42313
+    ],
+    "yaw_deg": 90.2891
+   },
+   "dish": {
+    "xy": [
+     1.95795,
+     3.66539
+    ],
+    "yaw_deg": 91.861,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01045,
+     -0.00562
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.025,
+    "static_mu": 0.3742,
+    "dynamic_mu": 0.3443,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2342,
+    "cct_k": 5459.1,
+    "fill_scale": 0.6754
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900018,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60854,
+     3.41513
+    ],
+    "yaw_deg": 90.4786
+   },
+   "dish": {
+    "xy": [
+     1.96621,
+     3.66596
+    ],
+    "yaw_deg": 16.734,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00905,
+     0.0095
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02488,
+    "static_mu": 0.3901,
+    "dynamic_mu": 0.3589,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6707,
+    "cct_k": 6187.0,
+    "fill_scale": 0.9234
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900019,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60786,
+     3.40631
+    ],
+    "yaw_deg": 90.4057
+   },
+   "dish": {
+    "xy": [
+     1.96549,
+     3.66609
+    ],
+    "yaw_deg": 4.072,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     6e-05,
+     0.003
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02476,
+    "static_mu": 0.4021,
+    "dynamic_mu": 0.3699,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.3832,
+    "cct_k": 4013.0,
+    "fill_scale": 1.3181
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900020,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.63005,
+     3.41567
+    ],
+    "yaw_deg": 90.3116
+   },
+   "dish": {
+    "xy": [
+     1.965,
+     3.67007
+    ],
+    "yaw_deg": 125.153,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00847,
+     -0.00123
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02548,
+    "static_mu": 0.387,
+    "dynamic_mu": 0.356,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2598,
+    "cct_k": 6011.8,
+    "fill_scale": 0.5578
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900021,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60886,
+     3.41938
+    ],
+    "yaw_deg": 89.9599
+   },
+   "dish": {
+    "xy": [
+     1.96453,
+     3.67086
+    ],
+    "yaw_deg": 129.568,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00888,
+     -0.00314
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02746,
+    "static_mu": 0.3729,
+    "dynamic_mu": 0.3431,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1088,
+    "cct_k": 6187.3,
+    "fill_scale": 1.0143
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900022,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.6235,
+     3.417
+    ],
+    "yaw_deg": 91.094
+   },
+   "dish": {
+    "xy": [
+     1.95623,
+     3.67249
+    ],
+    "yaw_deg": 51.031,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01405,
+     0.0049
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02674,
+    "static_mu": 0.3694,
+    "dynamic_mu": 0.3398,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.604,
+    "cct_k": 5624.4,
+    "fill_scale": 0.6312
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900023,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62027,
+     3.42713
+    ],
+    "yaw_deg": 89.8874
+   },
+   "dish": {
+    "xy": [
+     1.95889,
+     3.6729
+    ],
+    "yaw_deg": 92.096,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00299,
+     0.00396
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02512,
+    "static_mu": 0.3601,
+    "dynamic_mu": 0.3313,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6648,
+    "cct_k": 5838.5,
+    "fill_scale": 1.1075
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900024,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62136,
+     3.4308
+    ],
+    "yaw_deg": 89.5484
+   },
+   "dish": {
+    "xy": [
+     1.96752,
+     3.67038
+    ],
+    "yaw_deg": 309.932,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00083,
+     0.01249
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02738,
+    "static_mu": 0.3579,
+    "dynamic_mu": 0.3293,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2304,
+    "cct_k": 5628.0,
+    "fill_scale": 0.8232
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900025,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.6201,
+     3.41999
+    ],
+    "yaw_deg": 89.7434
+   },
+   "dish": {
+    "xy": [
+     1.95376,
+     3.66708
+    ],
+    "yaw_deg": 310.891,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00764,
+     0.01253
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02697,
+    "static_mu": 0.3813,
+    "dynamic_mu": 0.3508,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9986,
+    "cct_k": 6055.5,
+    "fill_scale": 1.2076
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900026,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61318,
+     3.4314
+    ],
+    "yaw_deg": 90.762
+   },
+   "dish": {
+    "xy": [
+     1.95315,
+     3.67133
+    ],
+    "yaw_deg": 81.252,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00792,
+     0.00046
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02706,
+    "static_mu": 0.3797,
+    "dynamic_mu": 0.3493,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.82,
+    "cct_k": 5770.2,
+    "fill_scale": 0.8222
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900027,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62358,
+     3.43267
+    ],
+    "yaw_deg": 88.8364
+   },
+   "dish": {
+    "xy": [
+     1.9617,
+     3.66919
+    ],
+    "yaw_deg": 330.708,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01007,
+     0.01306
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02714,
+    "static_mu": 0.3633,
+    "dynamic_mu": 0.3342,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1481,
+    "cct_k": 4913.1,
+    "fill_scale": 0.5877
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900028,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.633,
+     3.43496
+    ],
+    "yaw_deg": 89.3105
+   },
+   "dish": {
+    "xy": [
+     1.96705,
+     3.6704
+    ],
+    "yaw_deg": 113.98,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01227,
+     -0.01178
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02665,
+    "static_mu": 0.4069,
+    "dynamic_mu": 0.3743,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7048,
+    "cct_k": 6271.9,
+    "fill_scale": 0.9251
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900029,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62172,
+     3.40979
+    ],
+    "yaw_deg": 90.378
+   },
+   "dish": {
+    "xy": [
+     1.96341,
+     3.67249
+    ],
+    "yaw_deg": 235.622,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01306,
+     0.00587
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.0253,
+    "static_mu": 0.3387,
+    "dynamic_mu": 0.3116,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.3622,
+    "cct_k": 5171.7,
+    "fill_scale": 1.1124
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900030,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62813,
+     3.41174
+    ],
+    "yaw_deg": 90.3478
+   },
+   "dish": {
+    "xy": [
+     1.96784,
+     3.66971
+    ],
+    "yaw_deg": 172.987,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00704,
+     -0.00613
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02558,
+    "static_mu": 0.3288,
+    "dynamic_mu": 0.3025,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9015,
+    "cct_k": 5990.5,
+    "fill_scale": 0.6751
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900031,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.63195,
+     3.41869
+    ],
+    "yaw_deg": 91.4576
+   },
+   "dish": {
+    "xy": [
+     1.9537,
+     3.66584
+    ],
+    "yaw_deg": 101.131,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00214,
+     0.00644
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02506,
+    "static_mu": 0.3848,
+    "dynamic_mu": 0.354,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.135,
+    "cct_k": 5929.1,
+    "fill_scale": 0.8389
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900032,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60924,
+     3.42819
+    ],
+    "yaw_deg": 89.1001
+   },
+   "dish": {
+    "xy": [
+     1.96761,
+     3.67179
+    ],
+    "yaw_deg": 180.74,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00851,
+     -0.01452
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02684,
+    "static_mu": 0.3934,
+    "dynamic_mu": 0.3619,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7269,
+    "cct_k": 4445.1,
+    "fill_scale": 0.8768
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900033,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62311,
+     3.41754
+    ],
+    "yaw_deg": 89.8353
+   },
+   "dish": {
+    "xy": [
+     1.9524,
+     3.66934
+    ],
+    "yaw_deg": 297.768,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01055,
+     0.00684
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02452,
+    "static_mu": 0.3955,
+    "dynamic_mu": 0.3639,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0707,
+    "cct_k": 6095.8,
+    "fill_scale": 0.9949
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900034,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60545,
+     3.40572
+    ],
+    "yaw_deg": 91.1931
+   },
+   "dish": {
+    "xy": [
+     1.9589,
+     3.66658
+    ],
+    "yaw_deg": 232.179,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01443,
+     0.00172
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02568,
+    "static_mu": 0.3952,
+    "dynamic_mu": 0.3636,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.12,
+    "cct_k": 4003.0,
+    "fill_scale": 1.1569
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900035,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61718,
+     3.41316
+    ],
+    "yaw_deg": 90.7588
+   },
+   "dish": {
+    "xy": [
+     1.95879,
+     3.66588
+    ],
+    "yaw_deg": 204.142,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01467,
+     0.01034
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02534,
+    "static_mu": 0.3669,
+    "dynamic_mu": 0.3375,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9083,
+    "cct_k": 5553.0,
+    "fill_scale": 1.3092
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900036,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60721,
+     3.4234
+    ],
+    "yaw_deg": 90.8571
+   },
+   "dish": {
+    "xy": [
+     1.9568,
+     3.6668
+    ],
+    "yaw_deg": 310.345,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00297,
+     0.00599
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02541,
+    "static_mu": 0.3438,
+    "dynamic_mu": 0.3163,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7598,
+    "cct_k": 5407.4,
+    "fill_scale": 1.1593
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900037,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61876,
+     3.41096
+    ],
+    "yaw_deg": 89.194
+   },
+   "dish": {
+    "xy": [
+     1.95652,
+     3.66748
+    ],
+    "yaw_deg": 109.88,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00766,
+     0.00837
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02457,
+    "static_mu": 0.3964,
+    "dynamic_mu": 0.3647,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7345,
+    "cct_k": 4711.9,
+    "fill_scale": 0.9614
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900038,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.63161,
+     3.41326
+    ],
+    "yaw_deg": 89.3454
+   },
+   "dish": {
+    "xy": [
+     1.96448,
+     3.67176
+    ],
+    "yaw_deg": 9.545,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00479,
+     -0.0021
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02665,
+    "static_mu": 0.3751,
+    "dynamic_mu": 0.3451,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2358,
+    "cct_k": 5045.3,
+    "fill_scale": 1.0926
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900039,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62034,
+     3.4194
+    ],
+    "yaw_deg": 91.4405
+   },
+   "dish": {
+    "xy": [
+     1.96325,
+     3.67219
+    ],
+    "yaw_deg": 7.847,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01318,
+     0.00136
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02669,
+    "static_mu": 0.3355,
+    "dynamic_mu": 0.3087,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.889,
+    "cct_k": 5235.7,
+    "fill_scale": 1.1224
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900040,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61059,
+     3.41809
+    ],
+    "yaw_deg": 88.8249
+   },
+   "dish": {
+    "xy": [
+     1.96086,
+     3.67193
+    ],
+    "yaw_deg": 156.196,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00136,
+     -0.00085
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02644,
+    "static_mu": 0.4052,
+    "dynamic_mu": 0.3728,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.958,
+    "cct_k": 4975.7,
+    "fill_scale": 1.4518
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900041,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.63445,
+     3.42504
+    ],
+    "yaw_deg": 89.1828
+   },
+   "dish": {
+    "xy": [
+     1.96529,
+     3.66558
+    ],
+    "yaw_deg": 327.424,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.00772,
+     -0.006
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02519,
+    "static_mu": 0.4094,
+    "dynamic_mu": 0.3766,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.1553,
+    "cct_k": 4930.2,
+    "fill_scale": 1.2257
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900042,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60701,
+     3.43406
+    ],
+    "yaw_deg": 90.3077
+   },
+   "dish": {
+    "xy": [
+     1.95836,
+     3.66712
+    ],
+    "yaw_deg": 89.122,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01276,
+     -0.01218
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02471,
+    "static_mu": 0.406,
+    "dynamic_mu": 0.3735,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.2611,
+    "cct_k": 5518.2,
+    "fill_scale": 0.7772
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900043,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.60921,
+     3.40707
+    ],
+    "yaw_deg": 89.1185
+   },
+   "dish": {
+    "xy": [
+     1.95565,
+     3.66556
+    ],
+    "yaw_deg": 188.623,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.004,
+     0.00915
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02723,
+    "static_mu": 0.3666,
+    "dynamic_mu": 0.3373,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.6953,
+    "cct_k": 5835.6,
+    "fill_scale": 0.9937
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900044,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61566,
+     3.42183
+    ],
+    "yaw_deg": 89.0248
+   },
+   "dish": {
+    "xy": [
+     1.95214,
+     3.67148
+    ],
+    "yaw_deg": 297.851,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.01227,
+     0.01009
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02465,
+    "static_mu": 0.35,
+    "dynamic_mu": 0.322,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.3209,
+    "cct_k": 5267.5,
+    "fill_scale": 1.3295
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900045,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61586,
+     3.40596
+    ],
+    "yaw_deg": 89.1751
+   },
+   "dish": {
+    "xy": [
+     1.95903,
+     3.67016
+    ],
+    "yaw_deg": 33.541,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     0.01418,
+     0.01386
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02661,
+    "static_mu": 0.4047,
+    "dynamic_mu": 0.3723,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 1.0405,
+    "cct_k": 4241.3,
+    "fill_scale": 1.3502
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900046,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.6258,
+     3.40542
+    ],
+    "yaw_deg": 89.9766
+   },
+   "dish": {
+    "xy": [
+     1.95602,
+     3.6729
+    ],
+    "yaw_deg": 334.476,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.0075,
+     0.01242
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02516,
+    "static_mu": 0.3601,
+    "dynamic_mu": 0.3313,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.9134,
+    "cct_k": 6222.9,
+    "fill_scale": 0.9166
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900047,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62106,
+     3.41526
+    ],
+    "yaw_deg": 91.3349
+   },
+   "dish": {
+    "xy": [
+     1.95498,
+     3.66677
+    ],
+    "yaw_deg": 324.647,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00551,
+     -0.00338
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02674,
+    "static_mu": 0.3504,
+    "dynamic_mu": 0.3224,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8622,
+    "cct_k": 5746.1,
+    "fill_scale": 1.235
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900048,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.62834,
+     3.42134
+    ],
+    "yaw_deg": 89.3713
+   },
+   "dish": {
+    "xy": [
+     1.96764,
+     3.67162
+    ],
+    "yaw_deg": 354.682,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00717,
+     -0.00822
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02467,
+    "static_mu": 0.3655,
+    "dynamic_mu": 0.3363,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.7886,
+    "cct_k": 5364.3,
+    "fill_scale": 1.2117
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  },
+  {
+   "task": "P2",
+   "tier": "T2",
+   "phase": "P2",
+   "seed": 900049,
+   "split": "holdout",
+   "level": 1,
+   "prompt": "Open the balance door, place the white ball from the dish on the balance pan, then put it back in the dish and close the door",
+   "start": "tucked",
+   "cart": {
+    "xy": [
+     1.61606,
+     3.40766
+    ],
+    "yaw_deg": 89.6789
+   },
+   "dish": {
+    "xy": [
+     1.95752,
+     3.67146
+    ],
+    "yaw_deg": 165.929,
+    "z": 0.85
+   },
+   "ball": {
+    "offset_xy": [
+     -0.00209,
+     0.00154
+    ],
+    "quat_xyzw": [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "mass_kg": 0.02705,
+    "static_mu": 0.3101,
+    "dynamic_mu": 0.2853,
+    "size": "d25"
+   },
+   "light": {
+    "highbay_scale": 0.8756,
+    "cct_k": 4276.6,
+    "fill_scale": 1.2319
+   },
+   "cams": {
+    "praxis_top": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_l": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    },
+    "praxis_wrist_r": {
+     "dpos": [
+      0,
+      0,
+      0
+     ],
+     "drot_deg": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "distractors": [],
+   "server": {
+    "base_stage": "robots/stages/lab_balance_weigh.usda",
+    "env": {
+     "LAB_GPU": "1",
+     "LAB_FSTOP": "2.8",
+     "LAB_START_Q": "0,0.3,1.0,0.3,0,0"
+    }
+   }
+  }
+ ]
+}

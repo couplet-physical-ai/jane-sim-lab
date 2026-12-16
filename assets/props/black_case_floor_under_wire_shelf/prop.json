@@ -1,0 +1,25 @@
+{
+ "id": "black_case_floor_under_wire_shelf",
+ "usd": "assets/props/black_case_floor_under_wire_shelf/black_case_floor_under_wire_shelf.usda",
+ "parts": 2,
+ "triangles": 1000,
+ "bounds_local": [
+  -0.1775,
+  -0.0575,
+  0.0,
+  0.1775,
+  0.0575,
+  0.175
+ ],
+ "inventory_size": [
+  0.355,
+  0.115,
+  0.185
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

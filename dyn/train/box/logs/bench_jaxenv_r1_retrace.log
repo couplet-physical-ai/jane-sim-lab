@@ -1,0 +1,5 @@
+W1201 19:50:45.796177   17750 cuda_timer.cc:88] Delay kernel timed out: measured time has sub-optimal accuracy. There may be a missing warmup execution, please investigate in Nsight Systems.
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+{"n": 4096, "env_steps_per_s": 5811, "physics_steps_per_s": 232448}
+{"n": 16384, "env_steps_per_s": 19388, "physics_steps_per_s": 775522}

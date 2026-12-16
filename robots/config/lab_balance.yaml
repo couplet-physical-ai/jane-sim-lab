@@ -1,0 +1,107 @@
+# Station 'balance' (lab_autonomy.balance): P2 weigh, P3 caliper, P7 re-weigh. Stages: robots/tools/build_lab_stage.py
+# --scenario balance_weigh | balance_caliper | balance_reweigh (robots/tools/scenarios/balance.py).
+stage: robots/stages/lab_balance_weigh.usda
+cell:
+  # lab (1.62, 3.42), facing north (yaw 90), lift at max; rolled up with the arms tucked:
+  # serve with LAB_START_Q=0,0.3,1.0,0.3,0,0
+  start_q: [0.0, 0.3, 1.0, 0.3, 0.0, 0.0]
+densetone:
+  prop: densetone
+  diameter: 0.028
+  mass: 0.026
+  mu: 0.43
+# the sample dish on the bench in front of the balance (station prior for perception; the ball and dish are sensed)
+pick:
+  station: dish
+  fixture: sample_dish
+  center: [1.96, 3.665]
+  surface_z: 0.850
+  half_size: 0.085
+place:
+  station: dish
+  fixture: sample_dish
+  center: [1.96, 3.665]
+  surface_z: 0.850
+  half_size: 0.085
+balance:
+  machine: bench_scale_ne        # Sartorius Entris II BCA1203I-1S (lab-equip assets/equipment/bench_scale_ne)
+  prop: bench_scale_ne           # /World/Props/<prop> (the scenario re-homes it to the bench front)
+  door_arm: left                 # slides the draft door (door_l, toward the cell) open: closed fingertips on the grip strip
+  ball_arm: right                # dish -> pan -> dish through the open side door
+  door_pitch_open: [0]
+  door_pitch_close: [35]         # hand pitched down 35 deg, yawed 15 deg back along the slide: a finger's outer face (15 deg off square) on the strip's back face; at 45 deg the strip's corner wedged the fingertip outward and it rode over after 11 mm (GPU P2 s1d, twice); square (yaw 0) and fingertips-down poses have no collision-free IK from the parked pose; pitch 20 lands on an IK branch with no path from the parked pose
+  door_yaw_close: [-15]
+  close_arm: right               # who slides the door shut at the end: the ball arm, done at the dish (with the 1 N rail friction, the left arm's slanted fingertip rode over the strip: GPU P7 s1g / P2 s2g, door 1.5 mm in 5 pushes)
+  door_pitch_close_right: [90, 20]   # right arm: fingertips straight down beside the glass, a finger's flat side square on the strip's back face (offline: IK + lines + plan from the dish)
+  door_yaw_close_right: [15, 0]
+  close_pushes: 5                # pushes (re-planned from where the door stopped) before the step fails
+  close_press_m: 0.003           # the push line is commanded 3 mm toward the glass (1.5 mm past the planned gap): the soft loop presses the fingertip lightly on the glass, so it cannot be wedged off the 8 mm strip
+  close_for_reading: false       # the slanted-hand close push rode over the strip (12 mm of 147); the twin has no drafts
+  close_at_end: true            # the door arm slides the draft door shut at the end (a technician closes the shield); robot check: the door slide reading, GT: door_slide_end within shut_tol_m
+  shut_tol_m: 0.002
+  gt_tol_g: 0.15                 # scoring: the twin's balance reads +0.10..0.12 g high with the ball 39 mm off the pan centre
+  open_slide: 0.147              # push the door back to 147 mm (open stop 150 mm)
+  open_tip_gap: 0.001            # fingertips 1 mm outside the front post: 3.5 mm of the strip's protruding 4.5 mm engaged
+  close_tip_gap: 0.0015          # fingertips 1.5 mm off the glass while pushing the strip's back face
+  key_depth: 0.0015              # past the cap top (cap travel 0.5 mm, then the fingertips rest on the bezel)
+  pan_theta_deg: [80, 90, 70]     # hand tilt from vertical: 90 = horizontal, pointing into the chamber, pads axis down
+  pan_x: [-0.01, -0.005]        # ball centre on the pan (balance frame; pan centre (-0.028, 0), radius 60 mm): 39-46 mm off centre, the deepest the hand reaches through the side door
+  pan_y: [0.035, 0.04]
+  pan_above_m: 0.006            # the held ball goes in 6 mm above its release spot (pan counted as an obstacle for it), then straight down onto the pan
+  pan_lift_m: 0.004             # grasped on the pan: raised 4 mm before it is taken out (not dragged over the pan's edge)
+  via_m: [0.05, 0.04, 0.03, 0.08] # carry to a pose this much further out of the opening, then square up on a straight line to the 10 cm pose
+  bih_tol_m: 0.003              # the held ball more than 3 mm off its aimed spot in the hand (wrist camera) -> set it back and grasp again
+  release_speed: 0.01           # m/s finger opening on the pan (a fast open flicked the ball off the pan)
+  true_mass_g: 26.023            # densetone d25 28 mm (lab-equip README: 26.023 g); scoring only
+  stable_timeout_s: 8.0
+caliper:
+  machine: digital_caliper
+  prop: digital_caliper
+  true_mm: 28.21                 # facet-to-facet of the d25 56-point hull (lab-equip README); scoring only
+  yaw_deg: 180.0                 # station prior: the caliper lies with +X (opening) toward lab -x (scenario CALIPER)
+  aff_above_bench: 0.0082        # aff_slider sits at the housing's mid-height ((ZB + 16 mm) / 2)
+  pinch_tip_z: 0.0075            # fingertips 7.5 mm above the bench: above the beam top (5 mm), pads on the housing (16 mm)
+  pinch_open_q: 0.026            # per finger: housing 38 mm across
+  open_m: 0.045                  # slide the jaws open on the bench first (the beam's feet hold it): lifted ~40 mm open it hangs level
+  caliper_arm: left              # P3: holds the caliper by its slider housing
+  ball_arm: right                # P3: holds the ball (hand turned horizontal: pads above / below the ball)
+  lift_m: 0.06                   # caliper lifted straight up off the bench by its slider
+  meet_balls: [[0.27, 0.06, 0.14], [0.26, 0.04, 0.14], [0.28, 0.08, 0.15], [0.25, 0.06, 0.12]]  # ball centre (bench world) where it meets the jaws
+  meet_x: [1.0, 0.0, 0.0]        # caliper +X (opening) there: forward; +Y toward the left arm (jaws toward the right arm), display up
+  meet_y: [0.0, 1.0, 0.0]
+  ball_gap_m: 0.004              # ball set 4 mm from the slider's measuring face (the slider is then stepped onto it)
+  ball_out_m: 0.06               # the ball waits 6 cm in front of the jaws, then goes in along caliper +Y
+  tilt_open_deg: 15              # far end up: the beam slides back, jaws open (watched on the display)
+  open_mm: 40
+  open_max_mm: 90
+  tilt_close_deg: 20             # far end down about the ball: the beam slides until the fixed jaw rests on the ball (~0.4 N)
+  nudge_far_m: 0.001             # slider steps onto the ball: 1 mm while the display reads > 30 mm, then 0.3 mm
+  nudge_m: 0.0003
+  nudge_max: 30
+  tol_x: 0.003
+  gt_band_mm: [26.68, 28.68]     # scoring: the d25 56-point hull reads 26.68 (facet-facet) .. 28.68 (vertex-vertex) depending on its orientation in the jaws
+caliper_thumb:                   # P3 with the caliper's 1.0 N guide friction (lab_autonomy.balance.CaliperThumb; LAB_P3_METHOD=gravity = the old tilt method)
+  beam_grip_x: 0.17              # the caliper hand pinches the beam 17 cm from the jaws (across its 16 mm width), clear of the slider's travel (housing ends at 10.5 cm at 42 mm open); ~9.5 cm from the caliper's centre of mass (was 0.20: 12.6 cm)
+  beam_pitch_deg: -25            # that hand pitched 25 deg about its closing axis, wrist leaning away from the work (offline: forearms 10-16 cm apart; square hands collide)
+  beam_fq: 0.006                 # per finger: 16 mm beam, 2 mm preload
+  beam_open_q: 0.014
+  beam_torque: 2.8               # N m (squeeze ~80 N, Anvil safe <= 3.0): the pinch holds the caliper's weight torque (0.16 N m here) by pad friction about the pads' normal; GPU dev t3 at 1.2 N m / 20 cm: it drooped 11-15 deg in the pinch (capacity ~0.21 N m)
+  cal_tcp_accel: 1.0             # m/s^2: the caliper hand's moves while it carries the caliper alone are slowed to this TCP acceleration (inertial torque on the pinch)
+  beam_tip_z: 0.0015             # fingers' lowest point 1.5 mm above the bench beside the beam
+  housing_pitch_deg: -45         # the slider hand pinches the housing across its 38 mm width, pitched 45 deg (wrist away from the caliper hand)
+  housing_tip_z: 0.002           # its fingers' lowest point 2 mm above the caliper's underside
+  ball_spot: [0.27, -0.08]       # bench world xy where the ball is set down for the measurement (clear of the dish, the balance and the caliper's home)
+  ball_y: -0.030                 # ball centre 30 mm out from the beam edge (10 mm inside the 40 mm jaws): clear of the slider hand's finger
+  ball_gap_m: 0.002              # fixed jaw 2 mm off the ball: the slider jaw pushes it the last 2 mm
+  hover_m: 0.04                  # the caliper is opened 4 cm above the ball, then lowered round it
+  open_mm: 42.0
+  jaw_z_bias: 0.0005
+  release_open_m: 0.004
+  nudge_far_m: 0.001
+  nudge_m: 0.0003
+  nudge_max: 40
+crack:
+  look_height: 0.16
+  rms_limit_mm: 1.0              # P7: wrist RGB-D known-radius sphere fit residual above this = flag the ball (chip / flat spot >~1 mm, visible side only)
+reweigh:
+  before_g: 26.135               # P7: the P2 display reading before firing (demo/results/loop/P2_weigh, seed 0), shown for the comparison

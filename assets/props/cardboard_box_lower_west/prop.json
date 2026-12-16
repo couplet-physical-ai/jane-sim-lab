@@ -1,0 +1,33 @@
+{
+ "id": "cardboard_box_lower_west",
+ "usd": "assets/props/cardboard_box_lower_west/cardboard_box_lower_west.usda",
+ "parts": 3,
+ "triangles": 360,
+ "bounds_local": [
+  -0.251,
+  -0.197,
+  0.0,
+  0.251,
+  0.197,
+  0.4688
+ ],
+ "inventory_size": [
+  0.5,
+  0.4,
+  0.47
+ ],
+ "exceeds_envelope_mm": [
+  2.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   1241,
+   1239
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.616,
+  "matched_of_covered": 1.0
+ }
+}

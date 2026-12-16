@@ -1,0 +1,33 @@
+{
+ "id": "probe_rods_table_centre",
+ "usd": "assets/props/probe_rods_table_centre/probe_rods_table_centre.usda",
+ "parts": 1,
+ "triangles": 84,
+ "bounds_local": [
+  -0.0325,
+  -0.0723,
+  0.0,
+  0.035,
+  0.0723,
+  0.008
+ ],
+ "inventory_size": [
+  0.09,
+  0.15,
+  0.03
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   178,
+   163
+  ],
+  "texels_per_m": 900.0,
+  "coverage": 0.301,
+  "matched_of_covered": 1.0
+ }
+}

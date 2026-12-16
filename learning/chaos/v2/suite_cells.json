@@ -1,0 +1,1077 @@
+{
+ "meta": {
+  "code_hash": "97512c5e54084c22",
+  "k": 2,
+  "cells_per_family": 16,
+  "n_cells": 96,
+  "n_episodes": 192,
+  "per_family": {
+   "hand": 32,
+   "sensing": 32,
+   "scene": 32,
+   "physics": 32,
+   "temporal": 32,
+   "compound": 32
+  },
+  "params_sha256": "cef6229e3c37459c",
+  "params_refrozen": "BAKEOFF A18 (eval seeds sampled like the hold-out)"
+ },
+ "cells": [
+  {
+   "family": "hand",
+   "scenario": "v2:hand_block_path",
+   "task": "P4a",
+   "seeds": [
+    910000,
+    910001
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_block_path",
+   "task": "P1",
+   "seeds": [
+    910002,
+    910003
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_block_path",
+   "task": "P5",
+   "seeds": [
+    910004,
+    910005
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_bump_arm",
+   "task": "P1",
+   "seeds": [
+    910006,
+    910007
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_bump_arm",
+   "task": "P4c",
+   "seeds": [
+    910008,
+    910009
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_bump_arm",
+   "task": "P5",
+   "seeds": [
+    910010,
+    910011
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_door_push",
+   "task": "P2",
+   "seeds": [
+    910012,
+    910013
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_door_push",
+   "task": "P7",
+   "seeds": [
+    910014,
+    910015
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_knock_carried",
+   "task": "P7",
+   "seeds": [
+    910016,
+    910017
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_knock_carried",
+   "task": "P4b",
+   "seeds": [
+    910018,
+    910019
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_nudge_station",
+   "task": "P1",
+   "seeds": [
+    910020,
+    910021
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_nudge_station",
+   "task": "P6",
+   "seeds": [
+    910022,
+    910023
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_push_target",
+   "task": "P4b",
+   "seeds": [
+    910024,
+    910025
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_push_target",
+   "task": "P6",
+   "seeds": [
+    910026,
+    910027
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_steal_relocate",
+   "task": "P4a",
+   "seeds": [
+    910028,
+    910029
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "hand",
+   "scenario": "v2:hand_steal_relocate",
+   "task": "P2",
+   "seeds": [
+    910030,
+    910031
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:camera_dropouts",
+   "task": "P4a",
+   "seeds": [
+    910032,
+    910033
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:camera_dropouts",
+   "task": "P7",
+   "seeds": [
+    910034,
+    910035
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:exposure_wb",
+   "task": "P1",
+   "seeds": [
+    910036,
+    910037
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:exposure_wb",
+   "task": "P4b",
+   "seeds": [
+    910038,
+    910039
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:extrinsic_bump",
+   "task": "P2",
+   "seeds": [
+    910040,
+    910041
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:extrinsic_bump",
+   "task": "P4c",
+   "seeds": [
+    910042,
+    910043
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:frozen_frames",
+   "task": "P7",
+   "seeds": [
+    910044,
+    910045
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:frozen_frames",
+   "task": "P5",
+   "seeds": [
+    910046,
+    910047
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:glare_lamp",
+   "task": "P4b",
+   "seeds": [
+    910048,
+    910049
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:glare_lamp",
+   "task": "P6",
+   "seeds": [
+    910050,
+    910051
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:heavy_noise",
+   "task": "P4c",
+   "seeds": [
+    910052,
+    910053
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:lens_smudge",
+   "task": "P5",
+   "seeds": [
+    910054,
+    910055
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:light_dim_steps",
+   "task": "P6",
+   "seeds": [
+    910056,
+    910057
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:light_flicker",
+   "task": "P4a",
+   "seeds": [
+    910058,
+    910059
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:occlusion_top",
+   "task": "P1",
+   "seeds": [
+    910060,
+    910061
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "sensing",
+   "scenario": "v2:side_light",
+   "task": "P2",
+   "seeds": [
+    910062,
+    910063
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:cart_parked_badly",
+   "task": "P4a",
+   "seeds": [
+    910064,
+    910065
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:cart_parked_badly",
+   "task": "P1",
+   "seeds": [
+    910066,
+    910067
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:door_half_open",
+   "task": "P2",
+   "seeds": [
+    910068,
+    910069
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:door_half_open",
+   "task": "P7",
+   "seeds": [
+    910070,
+    910071
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:extra_ball",
+   "task": "P2",
+   "seeds": [
+    910072,
+    910073
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:extra_ball",
+   "task": "P7",
+   "seeds": [
+    910074,
+    910075
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:extra_objects",
+   "task": "P4b",
+   "seeds": [
+    910076,
+    910077
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:extra_objects",
+   "task": "P4c",
+   "seeds": [
+    910078,
+    910079
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:leftovers",
+   "task": "P4b",
+   "seeds": [
+    910080,
+    910081
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:leftovers",
+   "task": "P4c",
+   "seeds": [
+    910082,
+    910083
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:missing_object",
+   "task": "P4a",
+   "seeds": [
+    910084,
+    910085
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:missing_object",
+   "task": "P5",
+   "seeds": [
+    910086,
+    910087
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:pose_far",
+   "task": "P4a",
+   "seeds": [
+    910088,
+    910089
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:pose_far",
+   "task": "P6",
+   "seeds": [
+    910090,
+    910091
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:wrong_ball",
+   "task": "P5",
+   "seeds": [
+    910092,
+    910093
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "scene",
+   "scenario": "v2:wrong_ball",
+   "task": "P6",
+   "seeds": [
+    910094,
+    910095
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_friction_extreme",
+   "task": "P4a",
+   "seeds": [
+    910096,
+    910097
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_friction_extreme",
+   "task": "P1",
+   "seeds": [
+    910098,
+    910099
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_friction_extreme",
+   "task": "P7",
+   "seeds": [
+    910100,
+    910101
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_mass",
+   "task": "P2",
+   "seeds": [
+    910102,
+    910103
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_mass",
+   "task": "P5",
+   "seeds": [
+    910104,
+    910105
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_mass",
+   "task": "P6",
+   "seeds": [
+    910106,
+    910107
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_size_large",
+   "task": "P4a",
+   "seeds": [
+    910108,
+    910109
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_size_large",
+   "task": "P2",
+   "seeds": [
+    910110,
+    910111
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:ball_size_large",
+   "task": "P7",
+   "seeds": [
+    910112,
+    910113
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:boat_heavy",
+   "task": "P4b",
+   "seeds": [
+    910114,
+    910115
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:boat_heavy",
+   "task": "P4c",
+   "seeds": [
+    910116,
+    910117
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:boat_heavy",
+   "task": "P5",
+   "seeds": [
+    910118,
+    910119
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:surface_slippery",
+   "task": "P4b",
+   "seeds": [
+    910120,
+    910121
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:surface_slippery",
+   "task": "P4c",
+   "seeds": [
+    910122,
+    910123
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:surface_sticky",
+   "task": "P5",
+   "seeds": [
+    910124,
+    910125
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "physics",
+   "scenario": "v2:surface_sticky",
+   "task": "P6",
+   "seeds": [
+    910126,
+    910127
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:restart_early",
+   "task": "P2",
+   "seeds": [
+    910128,
+    910129
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:restart_early",
+   "task": "P7",
+   "seeds": [
+    910130,
+    910131
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:restart_early",
+   "task": "P4b",
+   "seeds": [
+    910132,
+    910133
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:restart_early",
+   "task": "P4c",
+   "seeds": [
+    910134,
+    910135
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:restart_late",
+   "task": "P2",
+   "seeds": [
+    910136,
+    910137
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:restart_late",
+   "task": "P7",
+   "seeds": [
+    910138,
+    910139
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:restart_late",
+   "task": "P4c",
+   "seeds": [
+    910140,
+    910141
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_jitter",
+   "task": "P4b",
+   "seeds": [
+    910142,
+    910143
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_jitter",
+   "task": "P5",
+   "seeds": [
+    910144,
+    910145
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_jitter",
+   "task": "P6",
+   "seeds": [
+    910146,
+    910147
+   ],
+   "train_ok": true,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_long",
+   "task": "P4a",
+   "seeds": [
+    910148,
+    910149
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_long",
+   "task": "P4c",
+   "seeds": [
+    910150,
+    910151
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_long",
+   "task": "P6",
+   "seeds": [
+    910152,
+    910153
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_short",
+   "task": "P4a",
+   "seeds": [
+    910154,
+    910155
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_short",
+   "task": "P1",
+   "seeds": [
+    910156,
+    910157
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "temporal",
+   "scenario": "v2:stall_short",
+   "task": "P5",
+   "seeds": [
+    910158,
+    910159
+   ],
+   "train_ok": true,
+   "severity": 1
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_brownout_restart",
+   "task": "P2",
+   "seeds": [
+    910160,
+    910161
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_brownout_restart",
+   "task": "P7",
+   "seeds": [
+    910162,
+    910163
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_cart_bumped",
+   "task": "P1",
+   "seeds": [
+    910164,
+    910165
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_cart_bumped",
+   "task": "P2",
+   "seeds": [
+    910166,
+    910167
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_clutter_dropouts",
+   "task": "P7",
+   "seeds": [
+    910168,
+    910169
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_clutter_dropouts",
+   "task": "P4b",
+   "seeds": [
+    910170,
+    910171
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_compute_overload",
+   "task": "P4b",
+   "seeds": [
+    910172,
+    910173
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_compute_overload",
+   "task": "P4c",
+   "seeds": [
+    910174,
+    910175
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_flicker_push",
+   "task": "P4a",
+   "seeds": [
+    910176,
+    910177
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_flicker_push",
+   "task": "P6",
+   "seeds": [
+    910178,
+    910179
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_glare_knock",
+   "task": "P5",
+   "seeds": [
+    910180,
+    910181
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_glare_knock",
+   "task": "P6",
+   "seeds": [
+    910182,
+    910183
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_greasy_gloves",
+   "task": "P4a",
+   "seeds": [
+    910184,
+    910185
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_heavy_restart",
+   "task": "P4c",
+   "seeds": [
+    910186,
+    910187
+   ],
+   "train_ok": false,
+   "severity": 2
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_leftovers_occluded",
+   "task": "P4a",
+   "seeds": [
+    910188,
+    910189
+   ],
+   "train_ok": false,
+   "severity": 3
+  },
+  {
+   "family": "compound",
+   "scenario": "v2:cmp_wet_bench_stalls",
+   "task": "P1",
+   "seeds": [
+    910190,
+    910191
+   ],
+   "train_ok": false,
+   "severity": 2
+  }
+ ]
+}

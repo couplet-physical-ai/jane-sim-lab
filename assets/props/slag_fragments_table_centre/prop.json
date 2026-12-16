@@ -1,0 +1,33 @@
+{
+ "id": "slag_fragments_table_centre",
+ "usd": "assets/props/slag_fragments_table_centre/slag_fragments_table_centre.usda",
+ "parts": 4,
+ "triangles": 290,
+ "bounds_local": [
+  -0.162,
+  -0.0525,
+  0.0,
+  0.162,
+  0.0525,
+  0.032
+ ],
+ "inventory_size": [
+  0.33,
+  0.11,
+  0.04
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   166,
+   173
+  ],
+  "texels_per_m": 900.0,
+  "coverage": 0.394,
+  "matched_of_covered": 1.0
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": -2.585,
+  "y": 0.57,
+  "z": 0.0,
+  "yaw_deg": 0.0
+ },
+ "note": "inventory pose (lab-world bench_mobile_3); Uline H-12026 (catalogue part); top 72 x 30-1/8 in at z 0.865 (scan) centred on it: x -2.97..-2.20 (west wall -3.019), y -0.34..1.48. Free-standing on its 4 casters, brakes authored engaged (furnace stand).",
+ "mass_kg": 133.356
+}

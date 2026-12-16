@@ -1,0 +1,25 @@
+{
+ "id": "finned_tube_coil_table_centre",
+ "usd": "assets/props/finned_tube_coil_table_centre/finned_tube_coil_table_centre.usda",
+ "parts": 4,
+ "triangles": 6364,
+ "bounds_local": [
+  -0.1203,
+  -0.0938,
+  0.0,
+  0.1151,
+  0.07,
+  0.04
+ ],
+ "inventory_size": [
+  0.29,
+  0.25,
+  0.05
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

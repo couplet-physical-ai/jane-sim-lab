@@ -1,0 +1,25 @@
+{
+ "id": "braided_cable_bundle_on_bench_mobile_3",
+ "usd": "assets/props/braided_cable_bundle_on_bench_mobile_3/braided_cable_bundle_on_bench_mobile_3.usda",
+ "parts": 2,
+ "triangles": 11508,
+ "bounds_local": [
+  -0.4194,
+  -0.0593,
+  0.0115,
+  0.4384,
+  0.0703,
+  0.5009
+ ],
+ "inventory_size": [
+  0.87,
+  0.17,
+  0.5
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.9
+ ],
+ "bake": null
+}

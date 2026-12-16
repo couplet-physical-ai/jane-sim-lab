@@ -1,0 +1,25 @@
+{
+ "id": "clear_bin_on_wire_shelf_s2",
+ "usd": "assets/props/clear_bin_on_wire_shelf_s2/clear_bin_on_wire_shelf_s2.usda",
+ "parts": 3,
+ "triangles": 1508,
+ "bounds_local": [
+  -0.1775,
+  -0.0875,
+  0.0,
+  0.1775,
+  0.0875,
+  0.365
+ ],
+ "inventory_size": [
+  0.355,
+  0.175,
+  0.365
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

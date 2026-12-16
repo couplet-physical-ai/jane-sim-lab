@@ -1,0 +1,25 @@
+{
+ "id": "gas_control_unit_benchw",
+ "usd": "assets/props/gas_control_unit_benchw/gas_control_unit_benchw.usda",
+ "parts": 7,
+ "triangles": 1156,
+ "bounds_local": [
+  -0.06,
+  -0.15,
+  0.0,
+  0.06,
+  0.15,
+  0.2437
+ ],
+ "inventory_size": [
+  0.12,
+  0.3,
+  0.25
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

@@ -1,0 +1,5 @@
+{
+ "pose": {"x": 0.268, "y": 3.975, "z": 0.858, "yaw_deg": -90.0},
+ "mass_kg": 11.612,
+ "note": "MP-1 housing measured from the scan: lab x 0.065..0.47, y 3.75..4.20 (front/touchscreen -y), top 1.122; rests on bench_mobile_1's top (z 0.858) by friction, no mount. Holder at the scanned sample-tray spot (lab ~0.35, 4.05)."
+}

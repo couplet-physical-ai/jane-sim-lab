@@ -1,0 +1,33 @@
+{
+ "id": "cardboard_box_upper",
+ "usd": "assets/props/cardboard_box_upper/cardboard_box_upper.usda",
+ "parts": 3,
+ "triangles": 108,
+ "bounds_local": [
+  -0.325,
+  -0.215,
+  0.0,
+  0.3232,
+  0.215,
+  0.468
+ ],
+ "inventory_size": [
+  0.65,
+  0.43,
+  0.51
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   796,
+   805
+  ],
+  "texels_per_m": 400.0,
+  "coverage": 0.727,
+  "matched_of_covered": 1.0
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "id": "folded_sheet_stack_on_table",
+ "usd": "assets/props/folded_sheet_stack_on_table/folded_sheet_stack_on_table.usda",
+ "parts": 1,
+ "triangles": 2568,
+ "bounds_local": [
+  -0.285,
+  -0.25,
+  0.0,
+  0.285,
+  0.25,
+  0.125
+ ],
+ "inventory_size": [
+  0.59,
+  0.52,
+  0.125
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   1112,
+   1030
+  ],
+  "texels_per_m": 500.0,
+  "coverage": 0.756,
+  "matched_of_covered": 1.0
+ }
+}

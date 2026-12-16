@@ -1,0 +1,3 @@
+{"pose": {"x": -0.67, "y": -2.941, "z": -0.035, "yaw_deg": -90.0},
+ "mass_kg": 85.6,
+ "note": "origin = centre of the opening on the local floor at the door stop face (frame south face -2.99 + 1-15/16 in rabbet). z = top of the shell vestibule slab under the throat. Frame fixed to world inside the asset (joints/frame_to_wall, body0 = non-rigid /door_vestibule/wall_anchor, follows the placement); no mount. Leaf + hardware assumed (README)."}

@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 2.778,
+  "y": 0.945,
+  "z": 0.0,
+  "yaw_deg": 180.0
+ },
+ "mass_kg": 36.77,
+ "note": "front -X lab; back posts ~17 mm off the east wall"
+}

@@ -1,0 +1,25 @@
+{
+ "id": "grey_bag_on_wire_shelf_s2",
+ "usd": "assets/props/grey_bag_on_wire_shelf_s2/grey_bag_on_wire_shelf_s2.usda",
+ "parts": 1,
+ "triangles": 1152,
+ "bounds_local": [
+  -0.1662,
+  -0.1849,
+  0.0,
+  0.1685,
+  0.186,
+  0.2
+ ],
+ "inventory_size": [
+  0.34,
+  0.38,
+  0.2
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

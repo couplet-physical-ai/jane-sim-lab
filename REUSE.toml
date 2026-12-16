@@ -1,0 +1,23 @@
+# Licensing of this repository (REUSE 3.x, https://reuse.software). Everything is Apache-2.0 (LICENSE) except the
+# paths annotated further down; NOTICE lists every piece of third-party material.
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Exowatt, Inc."
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+# Copies of the OpenYAM finger-pad collision hulls (derived from anvil-robotics/anvil-gripper-hw @ 3dfd4c3)
+path = "robots/padpairs/openyam_padpairs.usda"
+precedence = "override"
+SPDX-FileCopyrightText = ["2026 Exowatt, Inc.", "Anvil Robotics (anvil-gripper-hw)"]
+SPDX-License-Identifier = "CERN-OHL-S-2.0"
+
+[[annotations]]
+# Extract of the 2010 ADA Standards for Accessible Design (U.S. Government work)
+path = "assets/equipment/door_vestibule/sources/ada_2010_extract.txt"
+precedence = "override"
+SPDX-FileCopyrightText = "U.S. Department of Justice / U.S. Access Board"
+SPDX-License-Identifier = "LicenseRef-Public-Domain"

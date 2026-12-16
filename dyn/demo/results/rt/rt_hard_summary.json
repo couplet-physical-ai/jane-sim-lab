@@ -1,0 +1,7286 @@
+{
+ "summary": {
+  "attempts": 100,
+  "successes": 46,
+  "rate": 0.46,
+  "wilson95": [
+   0.3656,
+   0.5574
+  ],
+  "successes_within_ceilings": 46,
+  "attempts_within_ceilings": 100,
+  "tau_motor_peak_all": [
+   16.61,
+   23.78,
+   18.45,
+   4.38,
+   0.97,
+   0.28
+  ],
+  "tau_motor_peak_p95": [
+   8.92,
+   22.68,
+   17.02,
+   2.21,
+   0.71,
+   0.23
+  ],
+  "tau_motor_peak_successes": [
+   14.91,
+   22.95,
+   15.4,
+   1.87,
+   0.97,
+   0.28
+  ],
+  "tick_us": {
+   "n": 136776,
+   "p50": 1.69,
+   "p99": 97.03,
+   "max": 48209.9
+  },
+  "budget_us": 1041.7,
+  "missed": 19,
+  "overruns": 19,
+  "errors": 0,
+  "tick_cpu_us": {
+   "p50": 2.93,
+   "p99": 98.33,
+   "max": 226.5
+  },
+  "overruns_with_cpu_over_budget": 0,
+  "overrun_cpu_us_max": 188.1,
+  "failure_classes": {
+   "never_inside": 40,
+   "in_then_out": 14
+  },
+  "task": "hard",
+  "tick_hz": 480,
+  "latency_s": 0.01,
+  "mode": "deadline",
+  "seeds": [
+   0,
+   99
+  ],
+  "reflex": "rust:cupcatch@0.3",
+  "physics_hz": 4800.0,
+  "tracker": "nominal",
+  "log_hz": 240,
+  "overrun_wall_us_max": 48209.9
+ },
+ "attempts": [
+  {
+   "seed": 0,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.88,
+   "held_s": 1.34,
+   "speed": 4.193,
+   "spin_rad_s": 6.68,
+   "tau_peak": [
+    5.6,
+    7.32,
+    1.74,
+    1.15,
+    0.47,
+    0.14
+   ],
+   "tau_motor_peak": [
+    5.6,
+    22.5,
+    6.26,
+    1.19,
+    0.49,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1391,
+    "p50_us": 1.68,
+    "p99_us": 91.07,
+    "max_us": 127.6,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 573,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.3707,
+   "first_move_tick": 132,
+   "first_touch_t": 0.8914583333333334,
+   "launch": {
+    "p0": [
+     2.1616832816313236,
+     -0.07630084748356925,
+     1.4519929740619777
+    ],
+    "aim": [
+     0.34318427027800114,
+     -0.1320370779893985,
+     1.135895841345135
+    ],
+    "T": 0.7220702274517555,
+    "v0": [
+     -2.7359444935812616,
+     -0.07182297257194771,
+     3.1765016325961803
+    ],
+    "spin": [
+     3.999138779561433,
+     0.10002414063925232,
+     -5.351650132381795
+    ],
+    "release": 0.1757077627705017
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 1,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.286,
+   "spin_rad_s": 20.36,
+   "tau_peak": [
+    5.14,
+    21.01,
+    13.97,
+    1.77,
+    0.42,
+    0.11
+   ],
+   "tau_motor_peak": [
+    5.14,
+    13.06,
+    18.45,
+    2.51,
+    0.47,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1300,
+    "p50_us": 1.62,
+    "p99_us": 97.87,
+    "max_us": 132.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 537,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8642,
+   "first_move_tick": 91,
+   "first_touch_t": 0.6704166666666667,
+   "launch": {
+    "p0": [
+     2.3003644962130254,
+     0.12947023312159744,
+     1.2869393959873028
+    ],
+    "aim": [
+     0.37272709646068314,
+     -0.07872721187477918,
+     0.9825321529310564
+    ],
+    "T": 0.6085337263869903,
+    "v0": [
+     -3.433862493710258,
+     -0.3199642709922006,
+     2.5443397814824924
+    ],
+    "spin": [
+     -13.171289204413348,
+     3.6476431530578144,
+     -15.085114117974777
+    ],
+    "release": 0.09787836758322893
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 2,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.81,
+   "held_s": 1.6,
+   "speed": 4.371,
+   "spin_rad_s": 20.05,
+   "tau_peak": [
+    3.86,
+    6.04,
+    1.74,
+    1.31,
+    0.25,
+    0.14
+   ],
+   "tau_motor_peak": [
+    3.86,
+    18.32,
+    5.59,
+    1.38,
+    0.23,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1358,
+    "p50_us": 1.6,
+    "p99_us": 90.04,
+    "max_us": 99.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 559,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.2548,
+   "first_move_tick": 115,
+   "first_touch_t": 0.8214583333333334,
+   "launch": {
+    "p0": [
+     2.2446301296005444,
+     -0.24998503154412044,
+     1.4345941691194983
+    ],
+    "aim": [
+     0.3016238249389088,
+     0.058549267241587044,
+     1.1661125357714694
+    ],
+    "T": 0.7010650378572726,
+    "v0": [
+     -3.0338778561308515,
+     0.4211367387841656,
+     3.117720208738056
+    ],
+    "spin": [
+     -0.10760530673542477,
+     -4.961478042032173,
+     19.427452330851867
+    ],
+    "release": 0.12693132228526935
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 3,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.7000000000000001,
+   "held_s": 0.0,
+   "speed": 3.831,
+   "spin_rad_s": 7.8,
+   "tau_peak": [
+    2.28,
+    12.36,
+    4.67,
+    0.8,
+    0.16,
+    0.1
+   ],
+   "tau_motor_peak": [
+    2.28,
+    22.39,
+    7.45,
+    0.78,
+    0.16,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1317,
+    "p50_us": 1.71,
+    "p99_us": 90.51,
+    "max_us": 106.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 542,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7042,
+   "first_move_tick": 60,
+   "first_touch_t": 0.7108333333333334,
+   "launch": {
+    "p0": [
+     2.2817133059544856,
+     0.23812427451367835,
+     1.748643828481019
+    ],
+    "aim": [
+     0.3491985418574258,
+     0.02541034819040408,
+     0.9935564645623132
+    ],
+    "T": 0.7061839559705556,
+    "v0": [
+     -2.972670377127146,
+     -0.34384501499600106,
+     2.3918796936680145
+    ],
+    "spin": [
+     5.429224364014432,
+     -1.2730388942195756,
+     5.455523150809942
+    ],
+    "release": 0.03560484199068179
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 4,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.29,
+   "spin_rad_s": 6.14,
+   "tau_peak": [
+    5.36,
+    13.94,
+    4.61,
+    1.67,
+    0.6,
+    0.13
+   ],
+   "tau_motor_peak": [
+    5.36,
+    20.12,
+    9.45,
+    1.78,
+    0.64,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1364,
+    "p50_us": 1.71,
+    "p99_us": 110.27,
+    "max_us": 42240.4,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 564,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.0064,
+   "first_move_tick": 128,
+   "first_touch_t": 0.7835416666666667,
+   "launch": {
+    "p0": [
+     2.387581854099672,
+     -0.1979834464829937,
+     1.371702309812843
+    ],
+    "aim": [
+     0.3726374664553635,
+     -0.07869185796165784,
+     0.9716587043666386
+    ],
+    "T": 0.7090031862338267,
+    "v0": [
+     -3.105417280837382,
+     0.17924591054122638,
+     2.9548263912386967
+    ],
+    "spin": [
+     -1.8048363063268813,
+     -5.605764158876077,
+     1.7392560508598145
+    ],
+    "release": 0.13152928741976067
+   },
+   "overrun_ticks": [
+    {
+     "k": 144,
+     "wall_us": 42240.4,
+     "cpu_us": 118.9
+    }
+   ]
+  },
+  {
+   "seed": 5,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8,
+   "held_s": 1.23,
+   "speed": 3.65,
+   "spin_rad_s": 8.74,
+   "tau_peak": [
+    1.16,
+    6.2,
+    6.64,
+    1.07,
+    0.11,
+    0.07
+   ],
+   "tau_motor_peak": [
+    1.16,
+    19.43,
+    12.02,
+    1.1,
+    0.11,
+    0.07
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1359,
+    "p50_us": 1.85,
+    "p99_us": 89.92,
+    "max_us": 97.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.1003,
+   "first_move_tick": 63,
+   "first_touch_t": 0.8102083333333334,
+   "launch": {
+    "p0": [
+     1.947895104096905,
+     -0.1716617340140112,
+     1.7331420795573604
+    ],
+    "aim": [
+     0.4469386264694973,
+     0.007134764841777719,
+     1.0162305406701186
+    ],
+    "T": 0.7903758863040304,
+    "v0": [
+     -2.047390335552138,
+     0.2442567808211249,
+     3.0122059876414125
+    ],
+    "spin": [
+     7.122007094394483,
+     4.907760776987027,
+     -1.2655697462161857
+    ],
+    "release": 0.0400310969748279
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 6,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.858,
+   "spin_rad_s": 7.64,
+   "tau_peak": [
+    1.99,
+    11.79,
+    11.94,
+    1.37,
+    0.17,
+    0.1
+   ],
+   "tau_motor_peak": [
+    1.99,
+    17.58,
+    17.3,
+    1.44,
+    0.16,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1324,
+    "p50_us": 1.63,
+    "p99_us": 146.44,
+    "max_us": 45225.8,
+    "budget_us": 1041.7,
+    "overruns": 2,
+    "missed": 2,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 547,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.7076,
+   "first_move_tick": 67,
+   "first_touch_t": 0.6970833333333334,
+   "launch": {
+    "p0": [
+     1.8977062301599246,
+     0.21629215912223787,
+     1.338967596496128
+    ],
+    "aim": [
+     0.4479809866633311,
+     -0.018665130383242856,
+     0.9665627215740276
+    ],
+    "T": 0.7485832485222795,
+    "v0": [
+     -2.089849349706871,
+     -0.3317069256972152,
+     3.226358451794809
+    ],
+    "spin": [
+     -4.455228538113991,
+     -6.079028142929811,
+     -1.2207233707766911
+    ],
+    "release": 0.008612975699672098
+   },
+   "overrun_ticks": [
+    {
+     "k": 115,
+     "wall_us": 38229.7,
+     "cpu_us": 109.0
+    },
+    {
+     "k": 230,
+     "wall_us": 45225.8,
+     "cpu_us": 109.0
+    }
+   ]
+  },
+  {
+   "seed": 7,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.6900000000000001,
+   "held_s": 1.36,
+   "speed": 4.432,
+   "spin_rad_s": 8.3,
+   "tau_peak": [
+    2.74,
+    10.81,
+    9.89,
+    1.73,
+    0.31,
+    0.12
+   ],
+   "tau_motor_peak": [
+    2.74,
+    19.35,
+    14.5,
+    1.87,
+    0.33,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1286,
+    "p50_us": 1.68,
+    "p99_us": 92.26,
+    "max_us": 104.6,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 531,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7839,
+   "first_move_tick": 48,
+   "first_touch_t": 0.66125,
+   "launch": {
+    "p0": [
+     2.3763119325286235,
+     -0.4480024225497721,
+     1.3204348349672395
+    ],
+    "aim": [
+     0.45897771908433455,
+     -0.028286953986830732,
+     1.126915287712151
+    ],
+    "T": 0.6667332631703254,
+    "v0": [
+     -3.133887219206503,
+     0.6598305236532105,
+     3.0635966501498046
+    ],
+    "spin": [
+     2.2864715740750015,
+     1.1382733266297573,
+     7.896997166359724
+    ],
+    "release": 0.011631526466176802
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 8,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.889,
+   "spin_rad_s": 0.48,
+   "tau_peak": [
+    4.82,
+    12.98,
+    10.28,
+    1.39,
+    0.31,
+    0.16
+   ],
+   "tau_motor_peak": [
+    4.82,
+    17.28,
+    15.79,
+    1.47,
+    0.32,
+    0.15
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1293,
+    "p50_us": 1.63,
+    "p99_us": 126.24,
+    "max_us": 142.2,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 537,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.8422,
+   "first_move_tick": 52,
+   "first_touch_t": 0.6554166666666668,
+   "launch": {
+    "p0": [
+     2.2034751548940577,
+     -0.048152547061951045,
+     1.4949253660747754
+    ],
+    "aim": [
+     0.47201261474190725,
+     0.17272090416675362,
+     1.0597482182227222
+    ],
+    "T": 0.6765259384142845,
+    "v0": [
+     -2.762219699868505,
+     0.3531568886279932,
+     2.7149007657689563
+    ],
+    "spin": [
+     -0.17127286329483285,
+     0.3679296765202546,
+     -0.2582028732806648
+    ],
+    "release": 0.015368392316644042
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 9,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.93,
+   "held_s": 1.16,
+   "speed": 4.237,
+   "spin_rad_s": 5.33,
+   "tau_peak": [
+    2.54,
+    7.67,
+    5.24,
+    0.9,
+    0.23,
+    0.1
+   ],
+   "tau_motor_peak": [
+    2.54,
+    20.63,
+    10.52,
+    0.93,
+    0.24,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1424,
+    "p50_us": 1.62,
+    "p99_us": 93.25,
+    "max_us": 178.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 591,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8225,
+   "first_move_tick": 119,
+   "first_touch_t": 0.9408333333333334,
+   "launch": {
+    "p0": [
+     2.1656378095404514,
+     0.061184372600837755,
+     1.4726150909099565
+    ],
+    "aim": [
+     0.38747267278234515,
+     0.10425479471130994,
+     1.0330959832952846
+    ],
+    "T": 0.8078190782059836,
+    "v0": [
+     -2.4070919738132637,
+     0.053271545825476566,
+     3.486913080140691
+    ],
+    "spin": [
+     1.5550395787386602,
+     -4.936543619099782,
+     1.2846956254581594
+    ],
+    "release": 0.158805082943032
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 10,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.845,
+   "spin_rad_s": 10.47,
+   "tau_peak": [
+    6.1,
+    10.86,
+    5.99,
+    1.34,
+    0.51,
+    0.17
+   ],
+   "tau_motor_peak": [
+    6.1,
+    17.89,
+    11.94,
+    1.31,
+    0.53,
+    0.17
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1384,
+    "p50_us": 1.65,
+    "p99_us": 91.74,
+    "max_us": 171.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 566,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.6856,
+   "first_move_tick": 144,
+   "first_touch_t": 0.8443750000000001,
+   "launch": {
+    "p0": [
+     1.8881075667563771,
+     -0.45856937110242824,
+     1.5582451702629616
+    ],
+    "aim": [
+     0.4989510119956796,
+     0.18103909560018433,
+     1.0086727914999774
+    ],
+    "T": 0.7863951217821279,
+    "v0": [
+     -1.91479884235972,
+     0.8594967618824508,
+     3.221234051989992
+    ],
+    "spin": [
+     -0.4541594345786861,
+     4.996807114784481,
+     9.189744046650084
+    ],
+    "release": 0.0969704018182128
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 11,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9800000000000001,
+   "held_s": 1.05,
+   "speed": 4.881,
+   "spin_rad_s": 14.13,
+   "tau_peak": [
+    2.09,
+    11.88,
+    3.23,
+    0.93,
+    0.19,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.09,
+    22.95,
+    6.89,
+    1.08,
+    0.19,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1448,
+    "p50_us": 1.67,
+    "p99_us": 91.79,
+    "max_us": 195.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4803,
+   "first_move_tick": 107,
+   "first_touch_t": 0.9904166666666667,
+   "launch": {
+    "p0": [
+     2.1494324328639585,
+     0.36666333759221814,
+     1.2625640392319912
+    ],
+    "aim": [
+     0.3433693959140845,
+     0.018125614867437967,
+     1.1108786279818301
+    ],
+    "T": 0.8826241554100711,
+    "v0": [
+     -2.2832602414436947,
+     -0.4197537952351178,
+     4.293238229598867
+    ],
+    "spin": [
+     -7.27287142668989,
+     -11.985922211361592,
+     -1.7586482344925074
+    ],
+    "release": 0.13356985747945602
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 12,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8,
+   "held_s": 1.52,
+   "speed": 3.552,
+   "spin_rad_s": 7.93,
+   "tau_peak": [
+    6.48,
+    6.18,
+    1.67,
+    0.63,
+    0.54,
+    0.19
+   ],
+   "tau_motor_peak": [
+    6.48,
+    17.57,
+    5.56,
+    0.71,
+    0.57,
+    0.18
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1359,
+    "p50_us": 1.64,
+    "p99_us": 91.14,
+    "max_us": 39182.5,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.3051,
+   "first_move_tick": 111,
+   "first_touch_t": 0.8114583333333334,
+   "launch": {
+    "p0": [
+     1.8641421798547528,
+     -0.3004235384750993,
+     1.6460022949614723
+    ],
+    "aim": [
+     0.3206472295847533,
+     -0.10730764811741077,
+     1.0838360711612074
+    ],
+    "T": 0.6936153733717665,
+    "v0": [
+     -2.387321377665597,
+     0.3085193424474731,
+     2.61256896138967
+    ],
+    "spin": [
+     -7.251431634095091,
+     0.22490367747278392,
+     -3.203224418881122
+    ],
+    "release": 0.13567668668092286
+   },
+   "overrun_ticks": [
+    {
+     "k": 218,
+     "wall_us": 39182.5,
+     "cpu_us": 51.7
+    }
+   ]
+  },
+  {
+   "seed": 13,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.802,
+   "spin_rad_s": 0.92,
+   "tau_peak": [
+    4.42,
+    7.4,
+    5.86,
+    1.02,
+    0.5,
+    0.14
+   ],
+   "tau_motor_peak": [
+    4.42,
+    20.64,
+    10.6,
+    1.04,
+    0.51,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1319,
+    "p50_us": 1.63,
+    "p99_us": 90.26,
+    "max_us": 119.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 541,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6701,
+   "first_move_tick": 96,
+   "first_touch_t": 0.7083333333333334,
+   "launch": {
+    "p0": [
+     2.110618489032764,
+     0.06794767234781718,
+     1.5153716745555756
+    ],
+    "aim": [
+     0.398321394592329,
+     -0.052907248001357765,
+     1.073755364752198
+    ],
+    "T": 0.6392670971477017,
+    "v0": [
+     -2.881853319553098,
+     -0.20543556870929974,
+     2.4717350802605114
+    ],
+    "spin": [
+     -0.39517822953981707,
+     -0.18536146254031038,
+     0.8139424554158736
+    ],
+    "release": 0.10730534567947757
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 14,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.89,
+   "held_s": 1.43,
+   "speed": 4.294,
+   "spin_rad_s": 8.06,
+   "tau_peak": [
+    4.42,
+    9.74,
+    3.84,
+    0.66,
+    0.34,
+    0.12
+   ],
+   "tau_motor_peak": [
+    4.42,
+    22.76,
+    7.73,
+    0.71,
+    0.33,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1385,
+    "p50_us": 1.68,
+    "p99_us": 93.0,
+    "max_us": 96.3,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 573,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.9149,
+   "first_move_tick": 106,
+   "first_touch_t": 0.9008333333333334,
+   "launch": {
+    "p0": [
+     1.8877744073390217,
+     0.36916323299684484,
+     1.2988580066425817
+    ],
+    "aim": [
+     0.48609597821741135,
+     -0.08897152146526888,
+     1.197626047243505
+    ],
+    "T": 0.7678285593557198,
+    "v0": [
+     -1.9711753815148225,
+     -0.6355109474758722,
+     3.7609854815757613
+    ],
+    "spin": [
+     0.6695591787387212,
+     6.216083702363352,
+     -5.079239788516114
+    ],
+    "release": 0.11586499600401537
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 15,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.278,
+   "spin_rad_s": 1.07,
+   "tau_peak": [
+    7.67,
+    14.16,
+    6.59,
+    1.43,
+    0.79,
+    0.2
+   ],
+   "tau_motor_peak": [
+    7.67,
+    14.39,
+    11.44,
+    1.48,
+    0.84,
+    0.2
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1368,
+    "p50_us": 1.69,
+    "p99_us": 93.75,
+    "max_us": 137.1,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.0346,
+   "first_move_tick": 115,
+   "first_touch_t": 0.7922916666666667,
+   "launch": {
+    "p0": [
+     2.1382467673878858,
+     -0.1914236093980367,
+     1.2022731989952935
+    ],
+    "aim": [
+     0.36682105783560753,
+     -0.17919712429567913,
+     0.9864539942832025
+    ],
+    "T": 0.7284452530329045,
+    "v0": [
+     -2.6412257859289214,
+     0.01622237725535046,
+     3.365810530980751
+    ],
+    "spin": [
+     0.9652956651873638,
+     -0.23761385049783462,
+     0.39809609185997846
+    ],
+    "release": 0.12026286087279901
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 16,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.6900000000000001,
+   "held_s": 1.34,
+   "speed": 4.083,
+   "spin_rad_s": 9.11,
+   "tau_peak": [
+    4.95,
+    7.32,
+    2.14,
+    0.57,
+    0.44,
+    0.13
+   ],
+   "tau_motor_peak": [
+    4.95,
+    21.16,
+    5.64,
+    0.66,
+    0.45,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1300,
+    "p50_us": 1.66,
+    "p99_us": 94.42,
+    "max_us": 39228.9,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 535,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.3022,
+   "first_move_tick": 68,
+   "first_touch_t": 0.7122916666666668,
+   "launch": {
+    "p0": [
+     1.878208982406751,
+     -0.10556441265467364,
+     1.2177108455568026
+    ],
+    "aim": [
+     0.36854660157228386,
+     -0.09001163454691548,
+     1.167226379484619
+    ],
+    "T": 0.6642965740935491,
+    "v0": [
+     -2.4377417779347486,
+     0.047315203428754324,
+     3.275494329338584
+    ],
+    "spin": [
+     -4.219261148861091,
+     2.2989722117608746,
+     -7.7430401280014465
+    ],
+    "release": 0.04306381376023432
+   },
+   "overrun_ticks": [
+    {
+     "k": 84,
+     "wall_us": 39229.0,
+     "cpu_us": 111.4
+    }
+   ]
+  },
+  {
+   "seed": 17,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7400000000000001,
+   "held_s": 1.31,
+   "speed": 4.017,
+   "spin_rad_s": 9.01,
+   "tau_peak": [
+    4.56,
+    7.1,
+    5.05,
+    1.23,
+    0.51,
+    0.15
+   ],
+   "tau_motor_peak": [
+    4.56,
+    18.2,
+    9.99,
+    1.3,
+    0.53,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1331,
+    "p50_us": 1.66,
+    "p99_us": 90.5,
+    "max_us": 99.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 546,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7088,
+   "first_move_tick": 82,
+   "first_touch_t": 0.7227083333333334,
+   "launch": {
+    "p0": [
+     2.220195316048222,
+     -0.22274590471821076,
+     1.4847293867255629
+    ],
+    "aim": [
+     0.36506314455834454,
+     -0.07252987751304193,
+     1.015731250185696
+    ],
+    "T": 0.6887122721347009,
+    "v0": [
+     -2.9163575434133375,
+     0.2579230276764303,
+     2.750621173083887
+    ],
+    "spin": [
+     -2.5998323204234506,
+     4.9060259230632335,
+     -7.1022152837236625
+    ],
+    "release": 0.08261171369246666
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 18,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.76,
+   "held_s": 0.0,
+   "speed": 4.179,
+   "spin_rad_s": 1.38,
+   "tau_peak": [
+    8.93,
+    6.16,
+    3.55,
+    0.69,
+    0.54,
+    0.23
+   ],
+   "tau_motor_peak": [
+    8.93,
+    21.87,
+    8.86,
+    0.64,
+    0.53,
+    0.23
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1325,
+    "p50_us": 1.72,
+    "p99_us": 91.61,
+    "max_us": 104.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 546,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6709,
+   "first_move_tick": 109,
+   "first_touch_t": 0.7825000000000001,
+   "launch": {
+    "p0": [
+     2.108845458686322,
+     -0.1857289024686446,
+     1.3160762274426827
+    ],
+    "aim": [
+     0.42537999359451806,
+     0.19901991115335343,
+     1.1913888371989816
+    ],
+    "T": 0.6190528031521471,
+    "v0": [
+     -2.9305889423657194,
+     0.6675315823772203,
+     2.9029155273668352
+    ],
+    "spin": [
+     0.8764357593479486,
+     -0.9231158712369508,
+     0.5307078221471111
+    ],
+    "release": 0.14093177063456755
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 19,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.0,
+   "held_s": 1.26,
+   "speed": 4.834,
+   "spin_rad_s": 1.77,
+   "tau_peak": [
+    3.34,
+    11.16,
+    3.71,
+    0.5,
+    0.29,
+    0.1
+   ],
+   "tau_motor_peak": [
+    3.34,
+    22.27,
+    6.6,
+    0.59,
+    0.29,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1466,
+    "p50_us": 1.69,
+    "p99_us": 91.15,
+    "max_us": 97.1,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5709,
+   "first_move_tick": 138,
+   "first_touch_t": 1.0108333333333335,
+   "launch": {
+    "p0": [
+     2.2694753731016,
+     0.02628189240017409,
+     1.222063713218629
+    ],
+    "aim": [
+     0.32534075289923575,
+     0.10762948327432065,
+     0.9914100922397528
+    ],
+    "T": 0.8707231919213841,
+    "v0": [
+     -2.472638306417271,
+     0.10821522672350234,
+     4.152164328499764
+    ],
+    "spin": [
+     0.014356418350612278,
+     -0.7967778899727295,
+     -1.57640991565451
+    ],
+    "release": 0.18147569459466467
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 20,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.78,
+   "held_s": 1.49,
+   "speed": 4.254,
+   "spin_rad_s": 4.12,
+   "tau_peak": [
+    11.24,
+    6.36,
+    2.2,
+    0.54,
+    0.82,
+    0.17
+   ],
+   "tau_motor_peak": [
+    11.24,
+    21.37,
+    6.55,
+    0.58,
+    0.82,
+    0.17
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1352,
+    "p50_us": 1.63,
+    "p99_us": 91.58,
+    "max_us": 105.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 559,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4127,
+   "first_move_tick": 71,
+   "first_touch_t": 0.791875,
+   "launch": {
+    "p0": [
+     1.8735999601179862,
+     0.4756293572526764,
+     1.3204094389111327
+    ],
+    "aim": [
+     0.32490159276814223,
+     -0.1670881137594861,
+     1.0977559547879165
+    ],
+    "T": 0.7577227420564544,
+    "v0": [
+     -2.2215233681851467,
+     -0.9253782044952393,
+     3.507736148904557
+    ],
+    "spin": [
+     1.837166273957816,
+     -3.5294315616810623,
+     1.0829017910398855
+    ],
+    "release": 0.0581952142294135
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 21,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8200000000000001,
+   "held_s": 1.07,
+   "speed": 3.788,
+   "spin_rad_s": 20.07,
+   "tau_peak": [
+    3.35,
+    6.74,
+    1.89,
+    0.58,
+    0.3,
+    0.11
+   ],
+   "tau_motor_peak": [
+    3.35,
+    21.3,
+    5.75,
+    0.75,
+    0.3,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1357,
+    "p50_us": 1.71,
+    "p99_us": 93.44,
+    "max_us": 30250.5,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 560,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4239,
+   "first_move_tick": 77,
+   "first_touch_t": 0.8306250000000001,
+   "launch": {
+    "p0": [
+     1.9152898221054915,
+     -0.21991019447677063,
+     1.6348067513108153
+    ],
+    "aim": [
+     0.3949458042388777,
+     0.0638068313237608,
+     1.146455861625707
+    ],
+    "T": 0.7543591627430861,
+    "v0": [
+     -2.185094012848817,
+     0.38477398637685617,
+     3.0706064591625553
+    ],
+    "spin": [
+     10.546614867691778,
+     -15.93609031684437,
+     6.1214071692212615
+    ],
+    "release": 0.07174654264945005
+   },
+   "overrun_ticks": [
+    {
+     "k": 236,
+     "wall_us": 30250.5,
+     "cpu_us": 119.5
+    }
+   ]
+  },
+  {
+   "seed": 22,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.05,
+   "held_s": 1.51,
+   "speed": 4.7,
+   "spin_rad_s": 7.68,
+   "tau_peak": [
+    4.0,
+    10.57,
+    3.79,
+    1.12,
+    0.35,
+    0.13
+   ],
+   "tau_motor_peak": [
+    4.0,
+    21.03,
+    7.85,
+    1.3,
+    0.35,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1475,
+    "p50_us": 1.65,
+    "p99_us": 91.75,
+    "max_us": 29141.7,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 605,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4744,
+   "first_move_tick": 140,
+   "first_touch_t": 1.0608333333333333,
+   "launch": {
+    "p0": [
+     2.30206522822943,
+     0.23806265214991673,
+     1.579242669883966
+    ],
+    "aim": [
+     0.3403958311644847,
+     -0.18865669156243056,
+     1.1596951358796763
+    ],
+    "T": 0.8776174795701974,
+    "v0": [
+     -2.4686637618084584,
+     -0.542982479434319,
+     3.9625608310260274
+    ],
+    "spin": [
+     4.969590195082859,
+     5.829974598453697,
+     -0.4783639052187523
+    ],
+    "release": 0.19339155845717473
+   },
+   "overrun_ticks": [
+    {
+     "k": 1466,
+     "wall_us": 29141.7,
+     "cpu_us": 28.7
+    }
+   ]
+  },
+  {
+   "seed": 23,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 1.02,
+   "held_s": 0.0,
+   "speed": 4.603,
+   "spin_rad_s": 5.18,
+   "tau_peak": [
+    2.45,
+    4.52,
+    6.91,
+    1.19,
+    0.21,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.45,
+    21.53,
+    12.51,
+    1.37,
+    0.23,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1449,
+    "p50_us": 1.67,
+    "p99_us": 143.77,
+    "max_us": 198.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 590,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8348,
+   "first_move_tick": 121,
+   "first_touch_t": 1.0320833333333335,
+   "launch": {
+    "p0": [
+     2.2616256359694153,
+     0.23507916641092208,
+     1.5770307887888935
+    ],
+    "aim": [
+     0.4608751345001073,
+     0.07365846663350262,
+     1.178532864015701
+    ],
+    "T": 0.8856613090975383,
+    "v0": [
+     -2.241737957741735,
+     -0.20093527014273946,
+     4.0154485280923415
+    ],
+    "spin": [
+     4.7261450511758785,
+     0.10901771293546683,
+     -2.1209725813326514
+    ],
+    "release": 0.13214451581726805
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 24,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7200000000000001,
+   "held_s": 1.25,
+   "speed": 3.741,
+   "spin_rad_s": 3.53,
+   "tau_peak": [
+    6.28,
+    4.3,
+    1.56,
+    0.43,
+    0.59,
+    0.24
+   ],
+   "tau_motor_peak": [
+    6.28,
+    16.07,
+    5.21,
+    0.63,
+    0.58,
+    0.24
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1314,
+    "p50_us": 1.63,
+    "p99_us": 90.34,
+    "max_us": 102.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 543,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.445,
+   "first_move_tick": 78,
+   "first_touch_t": 0.7412500000000001,
+   "launch": {
+    "p0": [
+     1.8171341099119955,
+     0.07398189133194233,
+     1.5053492718691694
+    ],
+    "aim": [
+     0.3088399180992468,
+     0.14100414835924474,
+     1.194047883837741
+    ],
+    "T": 0.6662354627651964,
+    "v0": [
+     -2.4266122802558683,
+     0.10307027403088474,
+     2.8451794068751677
+    ],
+    "spin": [
+     -1.3334300723673662,
+     -2.2546392436721168,
+     2.3636908190719
+    ],
+    "release": 0.07108899908467903
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 25,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.989,
+   "spin_rad_s": 10.38,
+   "tau_peak": [
+    5.41,
+    7.74,
+    8.65,
+    1.31,
+    0.31,
+    0.13
+   ],
+   "tau_motor_peak": [
+    5.41,
+    18.27,
+    13.39,
+    1.38,
+    0.32,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1272,
+    "p50_us": 1.66,
+    "p99_us": 89.65,
+    "max_us": 98.2,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 525,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7887,
+   "first_move_tick": 60,
+   "first_touch_t": 0.6175,
+   "launch": {
+    "p0": [
+     2.2342668214944754,
+     0.4859949923948894,
+     1.607119756234533
+    ],
+    "aim": [
+     0.42126124512167856,
+     -0.0954288725699509,
+     1.0847174797595258
+    ],
+    "T": 0.6126927446181112,
+    "v0": [
+     -3.203887404227797,
+     -1.0100807991138736,
+     2.151515170890885
+    ],
+    "spin": [
+     8.370856765285668,
+     -1.7858487113243293,
+     -5.871139180280304
+    ],
+    "release": 0.03657369500440018
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 26,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.109,
+   "spin_rad_s": 8.29,
+   "tau_peak": [
+    5.21,
+    9.77,
+    5.93,
+    1.69,
+    0.48,
+    0.11
+   ],
+   "tau_motor_peak": [
+    5.21,
+    22.1,
+    9.05,
+    1.46,
+    0.47,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1335,
+    "p50_us": 1.64,
+    "p99_us": 119.04,
+    "max_us": 130.1,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 553,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.6942,
+   "first_move_tick": 86,
+   "first_touch_t": 0.7122916666666668,
+   "launch": {
+    "p0": [
+     2.4445976815445802,
+     -0.438456741744329,
+     1.650881397831283
+    ],
+    "aim": [
+     0.40817811860381314,
+     0.08243477582236769,
+     0.9030114915469382
+    ],
+    "T": 0.7545874788671796,
+    "v0": [
+     -2.9589633135276663,
+     0.7499933140845884,
+     2.750895456268087
+    ],
+    "spin": [
+     -3.2670773851390473,
+     7.252361163983904,
+     2.3487959744004154
+    ],
+    "release": 0.026442426836734922
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 27,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.68,
+   "held_s": 1.31,
+   "speed": 3.617,
+   "spin_rad_s": 16.94,
+   "tau_peak": [
+    3.85,
+    7.37,
+    5.3,
+    0.59,
+    0.31,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.85,
+    21.3,
+    10.11,
+    0.6,
+    0.29,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1296,
+    "p50_us": 1.7,
+    "p99_us": 94.87,
+    "max_us": 350.3,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 533,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6313,
+   "first_move_tick": 68,
+   "first_touch_t": 0.6910416666666667,
+   "launch": {
+    "p0": [
+     1.9889551859954113,
+     -0.4571537226012219,
+     1.6513109578920075
+    ],
+    "aim": [
+     0.39880857121364566,
+     0.06350835199725602,
+     1.0625884711055944
+    ],
+    "T": 0.6521614743646987,
+    "v0": [
+     -2.6252328998620515,
+     0.838809913392307,
+     2.34306249282932
+    ],
+    "spin": [
+     0.8650628650080768,
+     14.983876570728912,
+     7.85148044491223
+    ],
+    "release": 0.04645819363489745
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 28,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.89,
+   "held_s": 1.48,
+   "speed": 4.393,
+   "spin_rad_s": 10.21,
+   "tau_peak": [
+    6.19,
+    7.32,
+    1.92,
+    0.56,
+    0.43,
+    0.19
+   ],
+   "tau_motor_peak": [
+    6.19,
+    21.71,
+    6.25,
+    0.52,
+    0.44,
+    0.18
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1400,
+    "p50_us": 1.69,
+    "p99_us": 91.23,
+    "max_us": 102.1,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 583,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6172,
+   "first_move_tick": 135,
+   "first_touch_t": 0.9114583333333334,
+   "launch": {
+    "p0": [
+     1.9743779272274298,
+     0.3112323277433269,
+     1.1749045180040478
+    ],
+    "aim": [
+     0.3695434118815184,
+     -0.1970298446963649,
+     1.111966903079788
+    ],
+    "T": 0.7285028420836712,
+    "v0": [
+     -2.3925236331052737,
+     -0.7310279139691888,
+     3.6116596112715755
+    ],
+    "spin": [
+     -4.844291919857345,
+     3.758093231877487,
+     -8.162245440218825
+    ],
+    "release": 0.1874402368993366
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 29,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.75,
+   "held_s": 0.0,
+   "speed": 3.855,
+   "spin_rad_s": 11.07,
+   "tau_peak": [
+    8.43,
+    7.66,
+    5.06,
+    1.84,
+    0.56,
+    0.15
+   ],
+   "tau_motor_peak": [
+    8.43,
+    21.77,
+    9.93,
+    1.61,
+    0.57,
+    0.15
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1340,
+    "p50_us": 1.7,
+    "p99_us": 148.51,
+    "max_us": 169.4,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 550,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.6735,
+   "first_move_tick": 131,
+   "first_touch_t": 0.7645833333333334,
+   "launch": {
+    "p0": [
+     1.8361670062363362,
+     0.47891467240650687,
+     1.2125689401817625
+    ],
+    "aim": [
+     0.42194423016070237,
+     0.15797844104756048,
+     0.9969895318867714
+    ],
+    "T": 0.6918444993937061,
+    "v0": [
+     -2.199916905923857,
+     -0.5003342272189121,
+     3.1264744052362854
+    ],
+    "spin": [
+     2.7398514814647346,
+     -10.7226045196038,
+     0.370341512946289
+    ],
+    "release": 0.09836911275275002
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 30,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.27,
+   "spin_rad_s": 5.2,
+   "tau_peak": [
+    0.0,
+    0.21,
+    0.35,
+    0.04,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    13.06,
+    4.79,
+    0.3,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1279,
+    "p50_us": 6.52,
+    "p99_us": 119.46,
+    "max_us": 3082.8,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 530,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.0,
+   "first_move_tick": null,
+   "first_touch_t": 0.7056250000000001,
+   "launch": {
+    "p0": [
+     1.9850165614510549,
+     -0.19823659125878434,
+     1.642749518909047
+    ],
+    "aim": [
+     0.4774828260201599,
+     -0.00899093918157004,
+     0.9422564051722926
+    ],
+    "T": 0.6472979974353135,
+    "v0": [
+     -2.4892075669386005,
+     0.31175592121206597,
+     2.096848099574713
+    ],
+    "spin": [
+     2.2303633174400654,
+     4.679874186696102,
+     0.3540584471566878
+    ],
+    "release": 0.01716336630972215
+   },
+   "overrun_ticks": [
+    {
+     "k": 45,
+     "wall_us": 3082.8,
+     "cpu_us": 86.3
+    }
+   ]
+  },
+  {
+   "seed": 31,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.072,
+   "spin_rad_s": 6.99,
+   "tau_peak": [
+    3.17,
+    12.8,
+    9.17,
+    1.58,
+    0.27,
+    0.1
+   ],
+   "tau_motor_peak": [
+    3.17,
+    16.51,
+    14.73,
+    1.6,
+    0.27,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1340,
+    "p50_us": 1.66,
+    "p99_us": 116.65,
+    "max_us": 44247.9,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 552,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5205,
+   "first_move_tick": 112,
+   "first_touch_t": 0.7210416666666667,
+   "launch": {
+    "p0": [
+     1.8042822804306702,
+     -0.05988860012729824,
+     1.6643489946975336
+    ],
+    "aim": [
+     0.43354513335249767,
+     0.00436013989918993,
+     0.9154718973788052
+    ],
+    "T": 0.6691443892725693,
+    "v0": [
+     -2.1807602501127556,
+     0.11447355111591402,
+     2.16105042318615
+    ],
+    "spin": [
+     -1.5744140575297154,
+     3.4117372843469984,
+     -5.898877600802116
+    ],
+    "release": 0.1219101851313156
+   },
+   "overrun_ticks": [
+    {
+     "k": 239,
+     "wall_us": 44247.9,
+     "cpu_us": 129.7
+    }
+   ]
+  },
+  {
+   "seed": 32,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 5.033,
+   "spin_rad_s": 18.4,
+   "tau_peak": [
+    3.01,
+    20.35,
+    10.87,
+    1.69,
+    0.37,
+    0.11
+   ],
+   "tau_motor_peak": [
+    3.01,
+    15.54,
+    16.38,
+    1.81,
+    0.39,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1424,
+    "p50_us": 1.63,
+    "p99_us": 106.22,
+    "max_us": 42244.5,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 588,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.0343,
+   "first_move_tick": 135,
+   "first_touch_t": 0.9700000000000001,
+   "launch": {
+    "p0": [
+     2.482531762822392,
+     -0.46440629225983765,
+     1.3494621234277273
+    ],
+    "aim": [
+     0.4991824601413237,
+     -0.04811940776721654,
+     1.1434117269837993
+    ],
+    "T": 0.8921040109594802,
+    "v0": [
+     -2.4432868345356855,
+     0.536223459343486,
+     4.367762705753869
+    ],
+    "spin": [
+     -1.008626479379904,
+     17.728762831308227,
+     -4.807280077917422
+    ],
+    "release": 0.07462824365810865
+   },
+   "overrun_ticks": [
+    {
+     "k": 313,
+     "wall_us": 42244.5,
+     "cpu_us": 128.2
+    }
+   ]
+  },
+  {
+   "seed": 33,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.306,
+   "spin_rad_s": 7.38,
+   "tau_peak": [
+    3.44,
+    12.42,
+    7.8,
+    1.14,
+    0.33,
+    0.13
+   ],
+   "tau_motor_peak": [
+    3.44,
+    17.0,
+    13.73,
+    1.14,
+    0.35,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1467,
+    "p50_us": 1.71,
+    "p99_us": 118.94,
+    "max_us": 133.6,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 606,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.6854,
+   "first_move_tick": 147,
+   "first_touch_t": 1.0120833333333334,
+   "launch": {
+    "p0": [
+     1.8812257853691605,
+     0.20777828108653773,
+     1.4423330258516522
+    ],
+    "aim": [
+     0.46951143144635177,
+     0.12053032787359491,
+     0.9998565021890423
+    ],
+    "T": 0.8846412849623271,
+    "v0": [
+     -1.7424878953464757,
+     -0.12431825299287945,
+     3.936230190047263
+    ],
+    "spin": [
+     3.7503857171608765,
+     -2.9936659514182344,
+     5.608120379040009
+    ],
+    "release": 0.17149869724398095
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 34,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.5,
+   "spin_rad_s": 5.5,
+   "tau_peak": [
+    4.86,
+    11.87,
+    6.67,
+    1.27,
+    0.37,
+    0.17
+   ],
+   "tau_motor_peak": [
+    4.86,
+    17.98,
+    12.58,
+    1.31,
+    0.4,
+    0.16
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1432,
+    "p50_us": 1.65,
+    "p99_us": 96.65,
+    "max_us": 244.2,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 592,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.0587,
+   "first_move_tick": 110,
+   "first_touch_t": 0.9583333333333334,
+   "launch": {
+    "p0": [
+     2.200116917438311,
+     0.00819674510586299,
+     1.4630397058133637
+    ],
+    "aim": [
+     0.4345684465286139,
+     -0.19687287971960019,
+     1.092819450856697
+    ],
+    "T": 0.8539888518102229,
+    "v0": [
+     -2.2646825184937445,
+     -0.26456679440319897,
+     3.8795823806277765
+    ],
+    "spin": [
+     2.675588038971614,
+     4.731349498537455,
+     -0.82469270118702
+    ],
+    "release": 0.1283026334165632
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 35,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.717,
+   "spin_rad_s": 21.74,
+   "tau_peak": [
+    2.82,
+    10.46,
+    8.58,
+    1.13,
+    0.33,
+    0.12
+   ],
+   "tau_motor_peak": [
+    2.82,
+    17.93,
+    13.94,
+    1.14,
+    0.34,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1369,
+    "p50_us": 1.67,
+    "p99_us": 94.61,
+    "max_us": 109.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 564,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.1419,
+   "first_move_tick": 115,
+   "first_touch_t": 0.795625,
+   "launch": {
+    "p0": [
+     1.8213913648462596,
+     -0.027337513397656332,
+     1.3783011618677286
+    ],
+    "aim": [
+     0.4240134474374653,
+     -0.08342053863473967,
+     0.9853186460879635
+    ],
+    "T": 0.7338923335041098,
+    "v0": [
+     -2.0494282350206903,
+     -0.03739308654834148,
+     3.101175996850858
+    ],
+    "spin": [
+     -4.2789565089407215,
+     -8.836304047928085,
+     -19.39211541345374
+    ],
+    "release": 0.11703728159372291
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 36,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.39,
+   "spin_rad_s": 11.63,
+   "tau_peak": [
+    1.52,
+    14.09,
+    9.62,
+    1.29,
+    0.14,
+    0.08
+   ],
+   "tau_motor_peak": [
+    1.52,
+    16.37,
+    15.14,
+    1.54,
+    0.14,
+    0.08
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1394,
+    "p50_us": 1.71,
+    "p99_us": 94.92,
+    "max_us": 107.6,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 577,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.1384,
+   "first_move_tick": 71,
+   "first_touch_t": 0.8514583333333334,
+   "launch": {
+    "p0": [
+     1.8580886812655,
+     -0.00965220544731804,
+     1.3011226761595216
+    ],
+    "aim": [
+     0.4472212243727014,
+     0.00835787856986242,
+     0.970375424061322
+    ],
+    "T": 0.8704763647985561,
+    "v0": [
+     -1.7565989366195245,
+     0.000783899199867344,
+     4.023783411704959
+    ],
+    "spin": [
+     3.1596027945942295,
+     7.82133301945333,
+     8.003836144729588
+    ],
+    "release": 0.03371933439342165
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 37,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.223,
+   "spin_rad_s": 3.87,
+   "tau_peak": [
+    2.96,
+    9.37,
+    8.69,
+    1.29,
+    0.22,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.96,
+    17.95,
+    14.81,
+    1.32,
+    0.23,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1400,
+    "p50_us": 1.67,
+    "p99_us": 90.18,
+    "max_us": 105.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 579,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5335,
+   "first_move_tick": 86,
+   "first_touch_t": 0.8539583333333334,
+   "launch": {
+    "p0": [
+     2.153170592099034,
+     -0.3857478632545722,
+     1.6357590833742979
+    ],
+    "aim": [
+     0.49519719586647837,
+     0.12227575298084675,
+     0.9019524731602007
+    ],
+    "T": 0.8962360057196954,
+    "v0": [
+     -2.030433105356835,
+     0.6189998844184719,
+     3.6509426537666143
+    ],
+    "spin": [
+     -2.2147613232960826,
+     2.5057280767582597,
+     1.9447300303907613
+    ],
+    "release": 0.01884987219885899
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 38,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7200000000000001,
+   "held_s": 1.54,
+   "speed": 4.33,
+   "spin_rad_s": 19.63,
+   "tau_peak": [
+    4.51,
+    13.33,
+    6.37,
+    1.24,
+    0.47,
+    0.15
+   ],
+   "tau_motor_peak": [
+    4.51,
+    19.39,
+    11.18,
+    1.29,
+    0.5,
+    0.15
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1303,
+    "p50_us": 1.68,
+    "p99_us": 90.92,
+    "max_us": 98.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 538,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.812,
+   "first_move_tick": 49,
+   "first_touch_t": 0.7306250000000001,
+   "launch": {
+    "p0": [
+     2.4080334054211496,
+     0.2535775702049804,
+     1.4972883395140524
+    ],
+    "aim": [
+     0.4480728597029135,
+     0.17892311884439976,
+     1.178842999321193
+    ],
+    "T": 0.7032066720032649,
+    "v0": [
+     -3.0306085951966693,
+     -0.16574779868227418,
+     3.088677083482807
+    ],
+    "spin": [
+     -4.873128469819127,
+     7.2951758485545986,
+     17.556204146711153
+    ],
+    "release": 0.011115160739713283
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 39,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.742,
+   "spin_rad_s": 15.66,
+   "tau_peak": [
+    3.63,
+    13.3,
+    8.24,
+    1.64,
+    0.25,
+    0.09
+   ],
+   "tau_motor_peak": [
+    3.63,
+    16.03,
+    13.31,
+    1.68,
+    0.23,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1363,
+    "p50_us": 1.68,
+    "p99_us": 96.49,
+    "max_us": 759.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7128,
+   "first_move_tick": 117,
+   "first_touch_t": 0.7781250000000001,
+   "launch": {
+    "p0": [
+     1.820918442684725,
+     -0.3644476191448529,
+     1.307389843028239
+    ],
+    "aim": [
+     0.3782382353528123,
+     0.021607037353972597,
+     0.9805218572741563
+    ],
+    "T": 0.6842344215717879,
+    "v0": [
+     -2.2631048572806054,
+     0.6067947895424392,
+     2.91791491427809
+    ],
+    "spin": [
+     -15.216495925528108,
+     -1.4828939501993472,
+     3.3705979203132257
+    ],
+    "release": 0.15391207858305095
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 40,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8700000000000001,
+   "held_s": 1.39,
+   "speed": 4.731,
+   "spin_rad_s": 2.97,
+   "tau_peak": [
+    5.67,
+    8.51,
+    2.43,
+    0.76,
+    0.45,
+    0.15
+   ],
+   "tau_motor_peak": [
+    5.67,
+    22.62,
+    6.46,
+    0.89,
+    0.48,
+    0.15
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1386,
+    "p50_us": 1.68,
+    "p99_us": 94.62,
+    "max_us": 102.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 570,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5509,
+   "first_move_tick": 91,
+   "first_touch_t": 0.8814583333333333,
+   "launch": {
+    "p0": [
+     2.049436590367824,
+     0.45717177344227933,
+     1.1170769823917408
+    ],
+    "aim": [
+     0.3654207685588149,
+     0.17866884091169083,
+     1.136532261437758
+    ],
+    "T": 0.8036108312219465,
+    "v0": [
+     -2.2965861732257276,
+     -0.37735412409035324,
+     4.118660492889536
+    ],
+    "spin": [
+     -2.583209085995129,
+     -1.2604341478019028,
+     0.7386977493556711
+    ],
+    "release": 0.08391685347577804
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 41,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.108,
+   "spin_rad_s": 16.22,
+   "tau_peak": [
+    0.0,
+    0.04,
+    0.02,
+    0.12,
+    0.02,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    13.09,
+    4.44,
+    0.26,
+    0.01,
+    0.0
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1343,
+    "p50_us": 4.33,
+    "p99_us": 149.01,
+    "max_us": 158.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.0,
+   "first_move_tick": null,
+   "first_touch_t": 0.7625000000000001,
+   "launch": {
+    "p0": [
+     2.2186794546876016,
+     -0.40559014005262517,
+     1.284306275184612
+    ],
+    "aim": [
+     0.41195046033111277,
+     -0.02479002608530209,
+     0.9427370670780446
+    ],
+    "T": 0.6760473333651705,
+    "v0": [
+     -2.8901000203442186,
+     0.6523760123790346,
+     2.845289788337463
+    ],
+    "spin": [
+     -4.643716083734551,
+     -6.350404357588748,
+     -14.181281212433543
+    ],
+    "release": 0.12185503899593704
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 42,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8300000000000001,
+   "held_s": 1.49,
+   "speed": 4.019,
+   "spin_rad_s": 12.92,
+   "tau_peak": [
+    3.06,
+    3.99,
+    2.28,
+    0.51,
+    0.3,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.06,
+    17.97,
+    5.78,
+    0.6,
+    0.31,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1365,
+    "p50_us": 1.67,
+    "p99_us": 90.99,
+    "max_us": 107.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.3396,
+   "first_move_tick": 125,
+   "first_touch_t": 0.8416666666666667,
+   "launch": {
+    "p0": [
+     2.265105400361686,
+     -0.019697098358899656,
+     1.6801726934324384
+    ],
+    "aim": [
+     0.361647444384979,
+     -0.08833593071232615,
+     1.1579983348221528
+    ],
+    "T": 0.6794682577270561,
+    "v0": [
+     -3.0358327866978483,
+     -0.11572891719375569,
+     2.6305757614506704
+    ],
+    "spin": [
+     -2.447003086800777,
+     12.467123738786723,
+     2.330113075268354
+    ],
+    "release": 0.16420926780510253
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 43,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.861,
+   "spin_rad_s": 0.63,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    13.06,
+    4.44,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1458,
+    "p50_us": 4.53,
+    "p99_us": 91.6,
+    "max_us": 39153.8,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.0,
+   "first_move_tick": null,
+   "first_touch_t": null,
+   "launch": {
+    "p0": [
+     2.345947785729311,
+     0.060446499799389874,
+     1.0952507783473968
+    ],
+    "aim": [
+     0.4970608585789111,
+     -0.06859233074597015,
+     0.9415512264858386
+    ],
+    "T": 0.8707151337286407,
+    "v0": [
+     -2.3470094069399914,
+     -0.1650838321984536,
+     4.253651414573666
+    ],
+    "spin": [
+     0.6120663571242552,
+     -0.09006686592026927,
+     0.10742720988991895
+    ],
+    "release": 0.1655048515004106
+   },
+   "overrun_ticks": [
+    {
+     "k": 1174,
+     "wall_us": 39153.8,
+     "cpu_us": 35.9
+    }
+   ]
+  },
+  {
+   "seed": 44,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8,
+   "held_s": 1.12,
+   "speed": 4.599,
+   "spin_rad_s": 11.13,
+   "tau_peak": [
+    2.99,
+    6.42,
+    2.73,
+    0.82,
+    0.26,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.99,
+    20.77,
+    7.52,
+    0.83,
+    0.26,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1362,
+    "p50_us": 1.63,
+    "p99_us": 92.59,
+    "max_us": 38185.5,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 563,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5672,
+   "first_move_tick": 73,
+   "first_touch_t": 0.8210416666666667,
+   "launch": {
+    "p0": [
+     2.2262677718642943,
+     0.18298666885684933,
+     1.1885986284373604
+    ],
+    "aim": [
+     0.3715708866688569,
+     -0.07342389832040355,
+     1.07593098368496
+    ],
+    "T": 0.7713053653338282,
+    "v0": [
+     -2.641996445657787,
+     -0.33193537615710106,
+     3.7498046480150418
+    ],
+    "spin": [
+     -3.9730870456509098,
+     -4.554694690554752,
+     -9.34008789028915
+    ],
+    "release": 0.06540783453545711
+   },
+   "overrun_ticks": [
+    {
+     "k": 270,
+     "wall_us": 38185.5,
+     "cpu_us": 65.0
+    }
+   ]
+  },
+  {
+   "seed": 45,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.8700000000000001,
+   "held_s": 0.0,
+   "speed": 4.436,
+   "spin_rad_s": 1.6,
+   "tau_peak": [
+    2.13,
+    6.08,
+    5.51,
+    1.96,
+    0.26,
+    0.1
+   ],
+   "tau_motor_peak": [
+    2.13,
+    21.47,
+    10.95,
+    2.24,
+    0.26,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1401,
+    "p50_us": 1.72,
+    "p99_us": 94.87,
+    "max_us": 110.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 575,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6706,
+   "first_move_tick": 83,
+   "first_touch_t": 0.88,
+   "launch": {
+    "p0": [
+     2.283880732371098,
+     0.4370846341002713,
+     1.6393299702809592
+    ],
+    "aim": [
+     0.3492479763104388,
+     -0.09127602718921245,
+     0.9162449071214771
+    ],
+    "T": 0.8998332744812652,
+    "v0": [
+     -2.3812744655369427,
+     -0.6451770067118724,
+     3.686324645639979
+    ],
+    "spin": [
+     -0.01707777274748919,
+     -0.3785164684440429,
+     -1.5551298331028376
+    ],
+    "release": 0.017238570496318384
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 46,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.66,
+   "held_s": 1.44,
+   "speed": 3.729,
+   "spin_rad_s": 7.27,
+   "tau_peak": [
+    3.64,
+    6.22,
+    4.57,
+    0.77,
+    0.29,
+    0.14
+   ],
+   "tau_motor_peak": [
+    3.64,
+    22.25,
+    10.25,
+    0.53,
+    0.27,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1305,
+    "p50_us": 1.65,
+    "p99_us": 89.92,
+    "max_us": 99.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 540,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.83,
+   "first_move_tick": 67,
+   "first_touch_t": 0.6708333333333334,
+   "launch": {
+    "p0": [
+     2.153973299445937,
+     -0.44147315503590645,
+     1.747260404058211
+    ],
+    "aim": [
+     0.3128878397836784,
+     0.13851490465293897,
+     0.9207232221178919
+    ],
+    "T": 0.6644385977872448,
+    "v0": [
+     -3.0061570525091637,
+     0.9419920527321021,
+     1.9944079007410722
+    ],
+    "spin": [
+     6.645341273486946,
+     -2.04929133378991,
+     2.1218366438170753
+    ],
+    "release": 0.053001859091800024
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 47,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9400000000000001,
+   "held_s": 1.03,
+   "speed": 4.681,
+   "spin_rad_s": 9.98,
+   "tau_peak": [
+    4.15,
+    7.55,
+    2.57,
+    1.14,
+    0.36,
+    0.12
+   ],
+   "tau_motor_peak": [
+    4.15,
+    22.35,
+    5.81,
+    1.24,
+    0.39,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1424,
+    "p50_us": 1.64,
+    "p99_us": 91.18,
+    "max_us": 48209.9,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 588,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.3878,
+   "first_move_tick": 131,
+   "first_touch_t": 0.9514583333333334,
+   "launch": {
+    "p0": [
+     2.220351191691776,
+     -0.4362274293263423,
+     1.2103195690645694
+    ],
+    "aim": [
+     0.3364083360899564,
+     -0.11836875838876099,
+     1.0948129338509363
+    ],
+    "T": 0.7879227949388679,
+    "v0": [
+     -2.6291107768130537,
+     0.41586094328065293,
+     3.8508363281088993
+    ],
+    "spin": [
+     -1.5193673000106398,
+     0.4596142858276032,
+     9.853169033389868
+    ],
+    "release": 0.17722818112822897
+   },
+   "overrun_ticks": [
+    {
+     "k": 213,
+     "wall_us": 48209.9,
+     "cpu_us": 102.2
+    }
+   ]
+  },
+  {
+   "seed": 48,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.25,
+   "held_s": 1.37,
+   "speed": 4.21,
+   "spin_rad_s": 11.71,
+   "tau_peak": [
+    14.91,
+    8.24,
+    6.61,
+    2.07,
+    1.0,
+    0.28
+   ],
+   "tau_motor_peak": [
+    14.91,
+    22.13,
+    11.1,
+    1.83,
+    0.97,
+    0.28
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1385,
+    "p50_us": 1.64,
+    "p99_us": 125.1,
+    "max_us": 225.4,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 572,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5891,
+   "first_move_tick": 322,
+   "first_touch_t": 0.8491666666666667,
+   "launch": {
+    "p0": [
+     2.1961972686588935,
+     -0.48193053738183156,
+     1.3651278177455857
+    ],
+    "aim": [
+     0.4329002604234964,
+     0.05262828989955415,
+     1.0910117873301377
+    ],
+    "T": 0.6984540052468016,
+    "v0": [
+     -2.7418824982077616,
+     0.8449742960193944,
+     3.081180419864772
+    ],
+    "spin": [
+     2.3592409718248795,
+     -9.816813535032628,
+     -5.940750533102405
+    ],
+    "release": 0.18693354380713104
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 49,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.75,
+   "held_s": 0.88,
+   "speed": 3.949,
+   "spin_rad_s": 18.47,
+   "tau_peak": [
+    3.3,
+    8.12,
+    4.36,
+    0.67,
+    0.22,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.3,
+    21.08,
+    9.36,
+    0.86,
+    0.23,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1338,
+    "p50_us": 1.8,
+    "p99_us": 95.08,
+    "max_us": 190.4,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6393,
+   "first_move_tick": 48,
+   "first_touch_t": 0.7604166666666667,
+   "launch": {
+    "p0": [
+     2.178098273476859,
+     0.11205804470131486,
+     1.6439200693640386
+    ],
+    "aim": [
+     0.36511093405866435,
+     0.050607038996415166,
+     1.0279530754110422
+    ],
+    "T": 0.777863179702649,
+    "v0": [
+     -2.544270954987159,
+     -0.07459607295714261,
+     3.0189058517514344
+    ],
+    "spin": [
+     4.689850102037091,
+     -17.195261631810574,
+     -4.851956942587645
+    ],
+    "release": 0.008649742551348162
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 50,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.02,
+   "held_s": 1.42,
+   "speed": 4.495,
+   "spin_rad_s": 13.98,
+   "tau_peak": [
+    5.88,
+    6.44,
+    7.0,
+    1.25,
+    0.38,
+    0.12
+   ],
+   "tau_motor_peak": [
+    5.88,
+    20.26,
+    12.63,
+    1.28,
+    0.38,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1458,
+    "p50_us": 1.71,
+    "p99_us": 99.61,
+    "max_us": 43202.8,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 601,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.814,
+   "first_move_tick": 132,
+   "first_touch_t": 1.0320833333333335,
+   "launch": {
+    "p0": [
+     2.0142755474500897,
+     -0.08773455229183313,
+     1.422559000417943
+    ],
+    "aim": [
+     0.4169084397628543,
+     -0.0454350690573449,
+     1.0876381250651614
+    ],
+    "T": 0.8772094144894307,
+    "v0": [
+     -2.0069892291064817,
+     0.04031224589347433,
+     4.022168413218903
+    ],
+    "spin": [
+     10.389486017474104,
+     -9.332174093087545,
+     -0.5238897755602014
+    ],
+    "release": 0.15992779103100943
+   },
+   "overrun_ticks": [
+    {
+     "k": 183,
+     "wall_us": 43202.8,
+     "cpu_us": 91.8
+    }
+   ]
+  },
+  {
+   "seed": 51,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.91,
+   "held_s": 1.27,
+   "speed": 3.997,
+   "spin_rad_s": 6.15,
+   "tau_peak": [
+    3.1,
+    6.54,
+    6.24,
+    1.08,
+    0.21,
+    0.1
+   ],
+   "tau_motor_peak": [
+    3.1,
+    19.64,
+    11.85,
+    1.33,
+    0.23,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1418,
+    "p50_us": 1.75,
+    "p99_us": 93.82,
+    "max_us": 100.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 585,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8342,
+   "first_move_tick": 85,
+   "first_touch_t": 0.9189583333333334,
+   "launch": {
+    "p0": [
+     1.9393864088134563,
+     -0.1710408732352069,
+     1.7057118606374142
+    ],
+    "aim": [
+     0.39044205976395896,
+     -0.07974225085825144,
+     0.9222285024703641
+    ],
+    "T": 0.8857494832492947,
+    "v0": [
+     -1.907996261100658,
+     0.10577790179272396,
+     3.5108893837831148
+    ],
+    "spin": [
+     5.844709967488925,
+     -1.5584466853018903,
+     1.1289974236510207
+    ],
+    "release": 0.06766505560921605
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 52,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.68,
+   "held_s": 0.0,
+   "speed": 4.063,
+   "spin_rad_s": 1.49,
+   "tau_peak": [
+    8.03,
+    7.36,
+    2.39,
+    0.47,
+    0.6,
+    0.16
+   ],
+   "tau_motor_peak": [
+    8.03,
+    22.03,
+    7.07,
+    0.54,
+    0.61,
+    0.16
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1307,
+    "p50_us": 1.69,
+    "p99_us": 90.29,
+    "max_us": 99.6,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 541,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5522,
+   "first_move_tick": 60,
+   "first_touch_t": 0.691875,
+   "launch": {
+    "p0": [
+     2.1652625399464265,
+     -0.09151286139798787,
+     1.4454752053525652
+    ],
+    "aim": [
+     0.30408986133941507,
+     -0.14074845229553215,
+     1.0282359478489789
+    ],
+    "T": 0.6831488831700132,
+    "v0": [
+     -2.952792992765434,
+     -0.0758802963922455,
+     2.789565517451959
+    ],
+    "spin": [
+     -0.37062425549548955,
+     1.2516427924363156,
+     -0.7191839171476467
+    ],
+    "release": 0.03939006023387037
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 53,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.77,
+   "held_s": 0.0,
+   "speed": 4.642,
+   "spin_rad_s": 18.71,
+   "tau_peak": [
+    2.35,
+    6.96,
+    2.18,
+    0.67,
+    0.19,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.35,
+    18.55,
+    6.17,
+    0.7,
+    0.18,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1349,
+    "p50_us": 1.56,
+    "p99_us": 90.19,
+    "max_us": 204.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 557,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.2927,
+   "first_move_tick": 109,
+   "first_touch_t": 0.7933333333333333,
+   "launch": {
+    "p0": [
+     2.0926927163260163,
+     0.37116315437551395,
+     1.082609606019552
+    ],
+    "aim": [
+     0.30321734216427393,
+     0.014346713375825049,
+     1.169399534588123
+    ],
+    "T": 0.6836444096334392,
+    "v0": [
+     -2.8483949894619083,
+     -0.5155771631426813,
+     3.6285737792339687
+    ],
+    "spin": [
+     -4.69955897787284,
+     7.062547500349211,
+     -16.675089053154046
+    ],
+    "release": 0.12657814469722534
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 54,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.94,
+   "spin_rad_s": 16.15,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    13.06,
+    4.44,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1406,
+    "p50_us": 5.48,
+    "p99_us": 97.62,
+    "max_us": 119.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 581,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.0,
+   "first_move_tick": null,
+   "first_touch_t": null,
+   "launch": {
+    "p0": [
+     2.2695702907595807,
+     -0.43243151771136823,
+     1.058579601908507
+    ],
+    "aim": [
+     0.4923021223847006,
+     0.0913269540692433,
+     0.9799757433855983
+    ],
+    "T": 0.8709833939332536,
+    "v0": [
+     -2.2812377629511986,
+     0.6201823444484507,
+     4.337290934500586
+    ],
+    "spin": [
+     6.181797773443766,
+     -8.491061199524335,
+     12.273998443806931
+    ],
+    "release": 0.0576985988446745
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 55,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.92,
+   "held_s": 1.36,
+   "speed": 4.345,
+   "spin_rad_s": 17.8,
+   "tau_peak": [
+    3.2,
+    8.43,
+    3.07,
+    0.56,
+    0.29,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.2,
+    22.87,
+    6.44,
+    0.56,
+    0.32,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1434,
+    "p50_us": 1.69,
+    "p99_us": 91.52,
+    "max_us": 102.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 592,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5245,
+   "first_move_tick": 135,
+   "first_touch_t": 0.9414583333333334,
+   "launch": {
+    "p0": [
+     1.9608780851029706,
+     -0.31098670159991293,
+     1.216049165780113
+    ],
+    "aim": [
+     0.3126530258718951,
+     -0.09587840087970717,
+     0.9922191361736553
+    ],
+    "T": 0.7924443563470577,
+    "v0": [
+     -2.274595694769579,
+     0.29259132789286724,
+     3.6900820145714364
+    ],
+    "spin": [
+     13.49650192104525,
+     -10.468856773589195,
+     -4.993103871586158
+    ],
+    "release": 0.19332146352025836
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 56,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8,
+   "held_s": 1.25,
+   "speed": 3.983,
+   "spin_rad_s": 13.51,
+   "tau_peak": [
+    9.23,
+    13.09,
+    4.7,
+    1.11,
+    0.85,
+    0.26
+   ],
+   "tau_motor_peak": [
+    9.23,
+    21.55,
+    7.84,
+    1.25,
+    0.86,
+    0.26
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1357,
+    "p50_us": 1.7,
+    "p99_us": 89.96,
+    "max_us": 103.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 564,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5182,
+   "first_move_tick": 100,
+   "first_touch_t": 0.8120833333333334,
+   "launch": {
+    "p0": [
+     2.068754377093121,
+     -0.2576376152734364,
+     1.6007141255590045
+    ],
+    "aim": [
+     0.31214282936453525,
+     0.1715568115400123,
+     1.1195518478350799
+    ],
+    "T": 0.7274965624480682,
+    "v0": [
+     -2.6193942168386344,
+     0.6600033244937199,
+     2.9273496016372995
+    ],
+    "spin": [
+     2.1827770368669053,
+     -10.795802072596056,
+     -7.8194362162476905
+    ],
+    "release": 0.09894614280802908
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 57,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.77,
+   "held_s": 1.3,
+   "speed": 4.404,
+   "spin_rad_s": 11.06,
+   "tau_peak": [
+    3.43,
+    8.38,
+    2.66,
+    1.02,
+    0.32,
+    0.13
+   ],
+   "tau_motor_peak": [
+    3.43,
+    22.58,
+    6.31,
+    1.12,
+    0.33,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1346,
+    "p50_us": 1.66,
+    "p99_us": 92.12,
+    "max_us": 105.3,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.3035,
+   "first_move_tick": 68,
+   "first_touch_t": 0.7916666666666667,
+   "launch": {
+    "p0": [
+     2.0177933839586135,
+     -0.12060786896056552,
+     1.1811840073109472
+    ],
+    "aim": [
+     0.3327481532558359,
+     -0.0942594948676041,
+     1.097670612933062
+    ],
+    "T": 0.7490758742780783,
+    "v0": [
+     -2.4543587696056095,
+     0.04950723223129853,
+     3.6558699704879176
+    ],
+    "spin": [
+     3.613051122291838,
+     -8.556527226080261,
+     -6.001760271491947
+    ],
+    "release": 0.05431993070369963
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 58,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9900000000000001,
+   "held_s": 0.71,
+   "speed": 4.331,
+   "spin_rad_s": 16.24,
+   "tau_peak": [
+    3.52,
+    13.85,
+    3.86,
+    0.69,
+    0.2,
+    0.1
+   ],
+   "tau_motor_peak": [
+    3.52,
+    21.35,
+    9.24,
+    0.85,
+    0.23,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1457,
+    "p50_us": 1.67,
+    "p99_us": 155.84,
+    "max_us": 39305.8,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 603,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7345,
+   "first_move_tick": 129,
+   "first_touch_t": 0.9995833333333334,
+   "launch": {
+    "p0": [
+     1.963373947594318,
+     -0.43863890640175285,
+     1.4865201272159805
+    ],
+    "aim": [
+     0.39158566308798726,
+     0.05380999579059792,
+     0.997756648112117
+    ],
+    "T": 0.8735007743058929,
+    "v0": [
+     -1.972131498431324,
+     0.6343997955912964,
+     3.8034761961544556
+    ],
+    "spin": [
+     7.417212168071705,
+     -10.071101515782992,
+     -10.363291573602263
+    ],
+    "release": 0.16089280499325542
+   },
+   "overrun_ticks": [
+    {
+     "k": 357,
+     "wall_us": 39305.8,
+     "cpu_us": 188.1
+    }
+   ]
+  },
+  {
+   "seed": 59,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8700000000000001,
+   "held_s": 1.34,
+   "speed": 4.215,
+   "spin_rad_s": 9.29,
+   "tau_peak": [
+    2.93,
+    13.63,
+    8.79,
+    1.37,
+    0.27,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.93,
+    22.48,
+    13.95,
+    1.43,
+    0.29,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1399,
+    "p50_us": 1.84,
+    "p99_us": 92.29,
+    "max_us": 104.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 576,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.0123,
+   "first_move_tick": 100,
+   "first_touch_t": 0.8814583333333333,
+   "launch": {
+    "p0": [
+     1.976058629248288,
+     0.4788842972977475,
+     1.3655293299278928
+    ],
+    "aim": [
+     0.40296919400319375,
+     0.07779943071457474,
+     0.9565907419875005
+    ],
+    "T": 0.8213492233662877,
+    "v0": [
+     -2.088999467377018,
+     -0.5080543717576284,
+     3.624960617328697
+    ],
+    "spin": [
+     -2.26962142434146,
+     2.0276602179562753,
+     -8.772320901231637
+    ],
+    "release": 0.093214896381074
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 60,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.987,
+   "spin_rad_s": 13.21,
+   "tau_peak": [
+    4.88,
+    15.89,
+    10.29,
+    1.6,
+    0.25,
+    0.11
+   ],
+   "tau_motor_peak": [
+    4.88,
+    15.4,
+    15.07,
+    1.89,
+    0.26,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1415,
+    "p50_us": 1.72,
+    "p99_us": 100.04,
+    "max_us": 124.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 582,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8822,
+   "first_move_tick": 114,
+   "first_touch_t": 0.8918750000000001,
+   "launch": {
+    "p0": [
+     2.106941444266378,
+     0.2678014939596437,
+     1.5939193402231324
+    ],
+    "aim": [
+     0.39144876377854015,
+     -0.05168001602238187,
+     0.9465149369466477
+    ],
+    "T": 0.8172855349585975,
+    "v0": [
+     -2.2943953234945793,
+     -0.42549834160801703,
+     3.2328754909497097
+    ],
+    "spin": [
+     4.431087822104465,
+     -12.400693548729256,
+     -1.1064216358769434
+    ],
+    "release": 0.1298584128984175
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 61,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.818,
+   "spin_rad_s": 5.36,
+   "tau_peak": [
+    4.82,
+    18.33,
+    9.27,
+    1.65,
+    0.58,
+    0.15
+   ],
+   "tau_motor_peak": [
+    4.82,
+    13.3,
+    14.1,
+    1.86,
+    0.62,
+    0.15
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1341,
+    "p50_us": 1.62,
+    "p99_us": 94.39,
+    "max_us": 119.4,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 556,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8362,
+   "first_move_tick": 115,
+   "first_touch_t": 0.7683333333333334,
+   "launch": {
+    "p0": [
+     2.1930787344988723,
+     -0.16147366816723674,
+     1.551720227137871
+    ],
+    "aim": [
+     0.4211503822552186,
+     -0.08682197340403462,
+     1.0450201070972813
+    ],
+    "T": 0.6499399407604887,
+    "v0": [
+     -2.9385499539605355,
+     0.13450210625680994,
+     2.4340962018515335
+    ],
+    "spin": [
+     -3.739838336689113,
+     1.3651800952478237,
+     -3.586223488834972
+    ],
+    "release": 0.14311217437732796
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 62,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.874,
+   "spin_rad_s": 20.71,
+   "tau_peak": [
+    6.63,
+    15.82,
+    5.73,
+    1.88,
+    0.53,
+    0.16
+   ],
+   "tau_motor_peak": [
+    6.63,
+    14.82,
+    11.45,
+    1.95,
+    0.56,
+    0.16
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1363,
+    "p50_us": 1.61,
+    "p99_us": 93.92,
+    "max_us": 116.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 560,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.3021,
+   "first_move_tick": 123,
+   "first_touch_t": 0.8152083333333334,
+   "launch": {
+    "p0": [
+     2.3937651657795347,
+     0.0647121352816743,
+     1.7110065594266177
+    ],
+    "aim": [
+     0.4761052107237135,
+     0.07948739214470762,
+     1.086184246702195
+    ],
+    "T": 0.6715768500040654,
+    "v0": [
+     -3.0965473915023756,
+     -0.011620731708552795,
+     2.3280289799380696
+    ],
+    "spin": [
+     5.041272710869159,
+     -16.24259456724939,
+     11.81392032111657
+    ],
+    "release": 0.16683342104543558
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 63,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.938,
+   "spin_rad_s": 6.47,
+   "tau_peak": [
+    3.78,
+    5.64,
+    6.48,
+    1.2,
+    0.34,
+    0.15
+   ],
+   "tau_motor_peak": [
+    3.78,
+    19.94,
+    12.88,
+    1.1,
+    0.33,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1338,
+    "p50_us": 1.69,
+    "p99_us": 121.66,
+    "max_us": 159.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 550,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.4703,
+   "first_move_tick": 93,
+   "first_touch_t": 0.7193750000000001,
+   "launch": {
+    "p0": [
+     1.9557570493966496,
+     -0.38386560834793737,
+     1.339212293364862
+    ],
+    "aim": [
+     0.45937638841325856,
+     0.10026062851573264,
+     0.9540634894513658
+    ],
+    "T": 0.7471622968744142,
+    "v0": [
+     -2.166558592181193,
+     0.6839810527794848,
+     3.2161030857706114
+    ],
+    "spin": [
+     2.033290649166353,
+     0.6059110362053165,
+     6.109256292107353
+    ],
+    "release": 0.040077160141297745
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 64,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7200000000000001,
+   "held_s": 1.38,
+   "speed": 4.389,
+   "spin_rad_s": 15.18,
+   "tau_peak": [
+    4.45,
+    9.08,
+    10.63,
+    1.6,
+    0.33,
+    0.1
+   ],
+   "tau_motor_peak": [
+    4.45,
+    19.01,
+    15.4,
+    1.72,
+    0.33,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1326,
+    "p50_us": 1.81,
+    "p99_us": 92.91,
+    "max_us": 102.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 544,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8473,
+   "first_move_tick": 68,
+   "first_touch_t": 0.7054166666666667,
+   "launch": {
+    "p0": [
+     2.4788829423394185,
+     0.09378217176172132,
+     1.4284077420832477
+    ],
+    "aim": [
+     0.3565789095141789,
+     -0.03310430092377761,
+     0.9725207647791136
+    ],
+    "T": 0.7284584666996297,
+    "v0": [
+     -3.1917824781356097,
+     -0.2357166452219902,
+     3.003747163300534
+    ],
+    "spin": [
+     -4.782141741777823,
+     -1.2890770455790799,
+     14.3514529623216
+    ],
+    "release": 0.03242018977321672
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 65,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.68,
+   "held_s": 1.24,
+   "speed": 3.79,
+   "spin_rad_s": 0.08,
+   "tau_peak": [
+    6.88,
+    7.18,
+    5.16,
+    0.65,
+    0.54,
+    0.18
+   ],
+   "tau_motor_peak": [
+    6.88,
+    20.46,
+    10.58,
+    0.55,
+    0.58,
+    0.18
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1297,
+    "p50_us": 1.79,
+    "p99_us": 91.01,
+    "max_us": 120.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 530,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.82,
+   "first_move_tick": 58,
+   "first_touch_t": 0.7008333333333334,
+   "launch": {
+    "p0": [
+     1.9295778036526547,
+     -0.3748073352393386,
+     1.3959216397590248
+    ],
+    "aim": [
+     0.39874767657333815,
+     -0.19153863741839072,
+     1.0940513345868794
+    ],
+    "T": 0.6655338085570144,
+    "v0": [
+     -2.4662745434696487,
+     0.2950993274785709,
+     2.863144436308707
+    ],
+    "spin": [
+     0.057306683433091414,
+     0.020412621007314273,
+     0.05318845491915988
+    ],
+    "release": 0.035381615447784134
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 66,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.872,
+   "spin_rad_s": 4.44,
+   "tau_peak": [
+    4.39,
+    14.05,
+    8.86,
+    1.36,
+    0.37,
+    0.14
+   ],
+   "tau_motor_peak": [
+    4.39,
+    16.38,
+    14.5,
+    1.38,
+    0.39,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1399,
+    "p50_us": 1.69,
+    "p99_us": 96.6,
+    "max_us": 622.6,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 580,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.2882,
+   "first_move_tick": 106,
+   "first_touch_t": 0.8741666666666668,
+   "launch": {
+    "p0": [
+     1.981191176061876,
+     -0.019521048153093856,
+     1.579528479865278
+    ],
+    "aim": [
+     0.45996079767425535,
+     -0.10937101639541313,
+     1.0292664214179459
+    ],
+    "T": 0.7979177217483848,
+    "v0": [
+     -2.0640649638134065,
+     -0.11403887843649296,
+     3.274211724893832
+    ],
+    "spin": [
+     -2.6169478932831334,
+     -2.5287219083052492,
+     -2.542745400866175
+    ],
+    "release": 0.1150767385997093
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 67,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.77,
+   "held_s": 1.25,
+   "speed": 4.261,
+   "spin_rad_s": 1.5,
+   "tau_peak": [
+    1.92,
+    6.85,
+    6.17,
+    1.2,
+    0.19,
+    0.08
+   ],
+   "tau_motor_peak": [
+    1.92,
+    20.91,
+    11.09,
+    1.26,
+    0.19,
+    0.08
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1338,
+    "p50_us": 1.73,
+    "p99_us": 91.59,
+    "max_us": 143.1,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 554,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5844,
+   "first_move_tick": 69,
+   "first_touch_t": 0.7816666666666667,
+   "launch": {
+    "p0": [
+     2.2343823217719803,
+     0.13541105220690552,
+     1.3888991515789955
+    ],
+    "aim": [
+     0.3916930718510365,
+     0.0025731987873902074,
+     1.0723967258881082
+    ],
+    "T": 0.7398723115292494,
+    "v0": [
+     -2.7114558312618144,
+     -0.1955074156586051,
+     3.2811589430406176
+    ],
+    "spin": [
+     1.32958915209813,
+     0.5742092794749898,
+     -0.38054260328199496
+    ],
+    "release": 0.04730037775180765
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 68,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.8400000000000001,
+   "held_s": 0.0,
+   "speed": 4.479,
+   "spin_rad_s": 9.92,
+   "tau_peak": [
+    3.8,
+    9.07,
+    10.2,
+    1.57,
+    0.23,
+    0.11
+   ],
+   "tau_motor_peak": [
+    3.8,
+    17.6,
+    15.46,
+    1.67,
+    0.23,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1384,
+    "p50_us": 1.69,
+    "p99_us": 114.15,
+    "max_us": 138.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 572,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7451,
+   "first_move_tick": 56,
+   "first_touch_t": 0.8495833333333334,
+   "launch": {
+    "p0": [
+     2.3840873301032826,
+     -0.0644625047499725,
+     1.5124269691166567
+    ],
+    "aim": [
+     0.3287798429443506,
+     0.068263463664474,
+     0.9374110256510472
+    ],
+    "T": 0.8572826402133749,
+    "v0": [
+     -2.6529378525087557,
+     0.16847725381460352,
+     3.605154768090758
+    ],
+    "spin": [
+     8.366681272329357,
+     -5.125411814807822,
+     -1.4407004469952631
+    ],
+    "release": 0.024637507216804824
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 69,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7400000000000001,
+   "held_s": 1.29,
+   "speed": 4.747,
+   "spin_rad_s": 5.24,
+   "tau_peak": [
+    6.28,
+    6.61,
+    1.98,
+    1.01,
+    0.55,
+    0.2
+   ],
+   "tau_motor_peak": [
+    6.28,
+    20.8,
+    5.56,
+    1.05,
+    0.55,
+    0.2
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1316,
+    "p50_us": 1.64,
+    "p99_us": 91.16,
+    "max_us": 108.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 541,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4778,
+   "first_move_tick": 75,
+   "first_touch_t": 0.7516666666666667,
+   "launch": {
+    "p0": [
+     2.469399781406998,
+     -0.013449596157865007,
+     1.2914607039996235
+    ],
+    "aim": [
+     0.35849654610822135,
+     -0.16327284494511674,
+     1.1960702430437755
+    ],
+    "T": 0.6708530368203175,
+    "v0": [
+     -3.443038778196967,
+     -0.2514361940510127,
+     3.2575718395066606
+    ],
+    "spin": [
+     -3.6639822232278783,
+     2.0532793836127854,
+     3.1344442677335573
+    ],
+    "release": 0.06944439389600372
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 70,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9700000000000001,
+   "held_s": 1.21,
+   "speed": 4.618,
+   "spin_rad_s": 3.01,
+   "tau_peak": [
+    4.62,
+    9.69,
+    2.94,
+    0.91,
+    0.4,
+    0.12
+   ],
+   "tau_motor_peak": [
+    4.62,
+    22.44,
+    6.98,
+    1.12,
+    0.38,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1447,
+    "p50_us": 1.62,
+    "p99_us": 91.69,
+    "max_us": 103.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 597,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4373,
+   "first_move_tick": 103,
+   "first_touch_t": 0.9804166666666667,
+   "launch": {
+    "p0": [
+     1.8837729325465562,
+     0.4915655061329167,
+     1.4245445161231616
+    ],
+    "aim": [
+     0.3369328338557421,
+     -0.11516640931330864,
+     1.0693319772445826
+    ],
+    "T": 0.8988482146364152,
+    "v0": [
+     -1.8929078318529504,
+     -0.7447999797185336,
+     4.145404067099737
+    ],
+    "spin": [
+     -2.072125551734507,
+     -0.8035133019371536,
+     2.0269030105527617
+    ],
+    "release": 0.11456650620060543
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 71,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7100000000000001,
+   "held_s": 1.36,
+   "speed": 4.386,
+   "spin_rad_s": 13.96,
+   "tau_peak": [
+    5.83,
+    9.24,
+    2.81,
+    0.74,
+    0.42,
+    0.17
+   ],
+   "tau_motor_peak": [
+    5.83,
+    22.67,
+    6.12,
+    0.67,
+    0.43,
+    0.17
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1301,
+    "p50_us": 1.73,
+    "p99_us": 93.42,
+    "max_us": 130.4,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 539,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5833,
+   "first_move_tick": 45,
+   "first_touch_t": 0.721875,
+   "launch": {
+    "p0": [
+     2.113085802829363,
+     0.1802390818507007,
+     1.2107802005133235
+    ],
+    "aim": [
+     0.41400793324904894,
+     0.1482499061236427,
+     1.1616274879288575
+    ],
+    "T": 0.7062357633601022,
+    "v0": [
+     -2.592363649228579,
+     -0.049151400355475994,
+     3.53790800345909
+    ],
+    "spin": [
+     -2.0286935179503396,
+     13.782642879330389,
+     0.8965584724775468
+    ],
+    "release": 0.004236050182410423
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 72,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.78,
+   "held_s": 1.49,
+   "speed": 4.523,
+   "spin_rad_s": 12.03,
+   "tau_peak": [
+    4.05,
+    5.51,
+    2.29,
+    0.9,
+    0.39,
+    0.12
+   ],
+   "tau_motor_peak": [
+    4.05,
+    19.01,
+    6.46,
+    0.96,
+    0.4,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1342,
+    "p50_us": 1.66,
+    "p99_us": 90.66,
+    "max_us": 98.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.2492,
+   "first_move_tick": 94,
+   "first_touch_t": 0.801875,
+   "launch": {
+    "p0": [
+     2.0047844325512862,
+     0.27906375558995467,
+     1.051536383462649
+    ],
+    "aim": [
+     0.36763262144117503,
+     0.07253537856813963,
+     1.1832852861303693
+    ],
+    "T": 0.6929677584852458,
+    "v0": [
+     -2.5640929234891856,
+     -0.31584212028833525,
+     3.712900429553956
+    ],
+    "spin": [
+     -10.965960851958695,
+     -3.8394069198740852,
+     3.103975007492406
+    ],
+    "release": 0.10209857308115156
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 73,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.9,
+   "held_s": 1.51,
+   "speed": 4.557,
+   "spin_rad_s": 18.6,
+   "tau_peak": [
+    3.41,
+    13.6,
+    6.98,
+    1.37,
+    0.25,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.41,
+    21.71,
+    12.24,
+    1.43,
+    0.26,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1412,
+    "p50_us": 1.71,
+    "p99_us": 101.98,
+    "max_us": 185.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 577,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.7633,
+   "first_move_tick": 93,
+   "first_touch_t": 0.9110416666666667,
+   "launch": {
+    "p0": [
+     2.4170922503957963,
+     -0.18252449952607297,
+     1.478879520180092
+    ],
+    "aim": [
+     0.34455652244410323,
+     0.17368079511149526,
+     0.9995858866124973
+    ],
+    "T": 0.8453294286708816,
+    "v0": [
+     -2.7221568396463245,
+     0.48975150356582015,
+     3.621173820677989
+    ],
+    "spin": [
+     -8.305302567990905,
+     -15.883126428562674,
+     -4.972843261862585
+    ],
+    "release": 0.09501668938673523
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 74,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.003,
+   "spin_rad_s": 7.32,
+   "tau_peak": [
+    1.3,
+    16.08,
+    11.91,
+    1.43,
+    0.09,
+    0.09
+   ],
+   "tau_motor_peak": [
+    1.3,
+    13.64,
+    17.02,
+    1.52,
+    0.11,
+    0.09
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1375,
+    "p50_us": 1.69,
+    "p99_us": 90.05,
+    "max_us": 100.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 569,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5475,
+   "first_move_tick": 134,
+   "first_touch_t": null,
+   "launch": {
+    "p0": [
+     2.3467227197547382,
+     0.32845364145693967,
+     1.676303509631927
+    ],
+    "aim": [
+     0.49748409711860847,
+     -0.08234447620762393,
+     1.0034299600566654
+    ],
+    "T": 0.7809931825844911,
+    "v0": [
+     -2.583759135627878,
+     -0.5756928133541968,
+     3.0026206115305616
+    ],
+    "spin": [
+     7.310495140846405,
+     -0.010389646371575386,
+     -0.44100984085256156
+    ],
+    "release": 0.08173542081424011
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 75,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.715,
+   "spin_rad_s": 9.77,
+   "tau_peak": [
+    7.1,
+    16.76,
+    9.74,
+    1.62,
+    0.38,
+    0.14
+   ],
+   "tau_motor_peak": [
+    7.1,
+    15.43,
+    15.26,
+    1.68,
+    0.4,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1309,
+    "p50_us": 1.65,
+    "p99_us": 99.58,
+    "max_us": 141.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 544,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.3067,
+   "first_move_tick": 64,
+   "first_touch_t": 0.7060416666666667,
+   "launch": {
+    "p0": [
+     2.0115032425772905,
+     0.37331683465434873,
+     1.5014384401530247
+    ],
+    "aim": [
+     0.47138074244609934,
+     0.12366047456739088,
+     1.0790611524744864
+    ],
+    "T": 0.6954088720368113,
+    "v0": [
+     -2.383651056308445,
+     -0.3865241204787705,
+     2.8231198441841086
+    ],
+    "spin": [
+     1.1132094787439046,
+     -9.701443693455005,
+     0.14908006869070567
+    ],
+    "release": 0.031016319884262303
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 76,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.985,
+   "spin_rad_s": 15.7,
+   "tau_peak": [
+    3.23,
+    18.8,
+    13.14,
+    1.37,
+    0.41,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.23,
+    13.06,
+    17.81,
+    1.5,
+    0.42,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1339,
+    "p50_us": 1.66,
+    "p99_us": 116.37,
+    "max_us": 173.4,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 554,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.2816,
+   "first_move_tick": 130,
+   "first_touch_t": 0.7589583333333334,
+   "launch": {
+    "p0": [
+     2.261657684421451,
+     0.08584857395319467,
+     1.4218481410766994
+    ],
+    "aim": [
+     0.4541061260234108,
+     0.058417531498006214,
+     1.0174257349745406
+    ],
+    "T": 0.6188224159488093,
+    "v0": [
+     -3.146406946222439,
+     -0.05430517928778099,
+     2.4448105071398576
+    ],
+    "spin": [
+     9.75494816871153,
+     12.23924492438617,
+     1.259429731565288
+    ],
+    "release": 0.17006464208827177
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 77,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.072,
+   "spin_rad_s": 17.97,
+   "tau_peak": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "tau_motor_peak": [
+    0.0,
+    13.06,
+    4.44,
+    0.26,
+    0.0,
+    0.0
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1351,
+    "p50_us": 6.41,
+    "p99_us": 120.99,
+    "max_us": 134.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 559,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.0,
+   "first_move_tick": null,
+   "first_touch_t": null,
+   "launch": {
+    "p0": [
+     2.0977420751282514,
+     -0.42004895241347295,
+     1.3064197084164098
+    ],
+    "aim": [
+     0.4729633170078074,
+     -0.17035891943087234,
+     1.0144427936015612
+    ],
+    "T": 0.7286230192574636,
+    "v0": [
+     -2.410434445278867,
+     0.3407332821147884,
+     3.26386844949567
+    ],
+    "spin": [
+     16.186240609709365,
+     4.290392000895475,
+     6.512914781704786
+    ],
+    "release": 0.0843545708461706
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 78,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.096,
+   "spin_rad_s": 16.05,
+   "tau_peak": [
+    5.37,
+    19.21,
+    10.72,
+    1.47,
+    0.45,
+    0.13
+   ],
+   "tau_motor_peak": [
+    5.37,
+    14.65,
+    16.26,
+    2.21,
+    0.46,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1374,
+    "p50_us": 1.65,
+    "p99_us": 97.41,
+    "max_us": 42192.7,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 568,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.1777,
+   "first_move_tick": 59,
+   "first_touch_t": 0.8075000000000001,
+   "launch": {
+    "p0": [
+     2.2210013986063433,
+     0.24052629561420213,
+     1.6050948256872697
+    ],
+    "aim": [
+     0.38656687951004276,
+     0.1165157814099238,
+     0.9000202843186605
+    ],
+    "T": 0.8440702439482518,
+    "v0": [
+     -2.3843674823815846,
+     -0.18644184911761466,
+     3.325585259125142
+    ],
+    "spin": [
+     9.022214749468526,
+     -11.217061164207099,
+     7.086831827606159
+    ],
+    "release": 0.01647656594464859
+   },
+   "overrun_ticks": [
+    {
+     "k": 87,
+     "wall_us": 42192.7,
+     "cpu_us": 84.5
+    }
+   ]
+  },
+  {
+   "seed": 79,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 1.01,
+   "held_s": 1.54,
+   "speed": 3.914,
+   "spin_rad_s": 18.28,
+   "tau_peak": [
+    3.22,
+    8.26,
+    5.38,
+    1.32,
+    0.37,
+    0.12
+   ],
+   "tau_motor_peak": [
+    3.22,
+    19.27,
+    10.32,
+    1.35,
+    0.37,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1335,
+    "p50_us": 1.73,
+    "p99_us": 95.09,
+    "max_us": 151.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 554,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.701,
+   "first_move_tick": 88,
+   "first_touch_t": 0.7166666666666667,
+   "launch": {
+    "p0": [
+     1.9453364996062543,
+     0.19901631556696198,
+     1.269992127119716
+    ],
+    "aim": [
+     0.3542344122272228,
+     -0.015397683674626711,
+     0.9714739646745777
+    ],
+    "T": 0.6899729087945303,
+    "v0": [
+     -2.482733865331473,
+     -0.34184827025496684,
+     3.006318475418286
+    ],
+    "spin": [
+     -16.036238928166124,
+     -4.576455767761672,
+     7.485892105431256
+    ],
+    "release": 0.09103911450544724
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 80,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.311,
+   "spin_rad_s": 14.95,
+   "tau_peak": [
+    2.53,
+    18.18,
+    11.8,
+    1.28,
+    0.18,
+    0.11
+   ],
+   "tau_motor_peak": [
+    2.53,
+    14.7,
+    17.34,
+    1.36,
+    0.2,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1442,
+    "p50_us": 1.69,
+    "p99_us": 129.92,
+    "max_us": 37231.4,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 592,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5564,
+   "first_move_tick": 123,
+   "first_touch_t": 0.9445833333333334,
+   "launch": {
+    "p0": [
+     1.9642646134685164,
+     -0.1387625664037705,
+     1.3420211331202254
+    ],
+    "aim": [
+     0.44836862277970346,
+     -0.019595933089567696,
+     0.9146077652951664
+    ],
+    "T": 0.8637501633815541,
+    "v0": [
+     -1.9029271299132875,
+     0.16495475051198988,
+     3.8646436920259957
+    ],
+    "spin": [
+     -10.950457580239318,
+     10.145128215492727,
+     -0.8057259978564636
+    ],
+    "release": 0.13859504995719693
+   },
+   "overrun_ticks": [
+    {
+     "k": 140,
+     "wall_us": 37231.4,
+     "cpu_us": 110.8
+    }
+   ]
+  },
+  {
+   "seed": 81,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.749,
+   "spin_rad_s": 13.54,
+   "tau_peak": [
+    7.85,
+    19.92,
+    11.39,
+    2.12,
+    0.72,
+    0.14
+   ],
+   "tau_motor_peak": [
+    7.85,
+    13.12,
+    16.37,
+    2.9,
+    0.7,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1334,
+    "p50_us": 1.72,
+    "p99_us": 107.74,
+    "max_us": 117.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.9626,
+   "first_move_tick": 98,
+   "first_touch_t": 0.769375,
+   "launch": {
+    "p0": [
+     2.392742144276117,
+     0.3175492978694874,
+     1.0725094035785177
+    ],
+    "aim": [
+     0.4444094893958582,
+     -0.1341150487112877,
+     1.0919259343792485
+    ],
+    "T": 0.7060655240760428,
+    "v0": [
+     -3.026643208871868,
+     -0.730307015902135,
+     3.586200129235304
+    ],
+    "spin": [
+     3.6762377796316716,
+     -9.935047268569274,
+     8.429609180541418
+    ],
+    "release": 0.07225373251266079
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 82,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.952,
+   "spin_rad_s": 3.62,
+   "tau_peak": [
+    4.26,
+    17.25,
+    11.87,
+    1.63,
+    0.31,
+    0.13
+   ],
+   "tau_motor_peak": [
+    4.26,
+    13.06,
+    16.61,
+    1.75,
+    0.31,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1300,
+    "p50_us": 1.64,
+    "p99_us": 103.83,
+    "max_us": 148.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 538,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.0819,
+   "first_move_tick": 79,
+   "first_touch_t": 0.654375,
+   "launch": {
+    "p0": [
+     2.2040912012699536,
+     0.05050768460429744,
+     1.4016296293649182
+    ],
+    "aim": [
+     0.3812542302039726,
+     0.06363959575930495,
+     0.9635806032037276
+    ],
+    "T": 0.6374373690876868,
+    "v0": [
+     -3.0869835374140937,
+     0.020700455588541056,
+     2.467896148488366
+    ],
+    "spin": [
+     -3.466564137136889,
+     -0.5097962132904359,
+     0.9170219903284523
+    ],
+    "release": 0.06986022755041923
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 83,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": 0.77,
+   "held_s": 0.0,
+   "speed": 3.768,
+   "spin_rad_s": 4.9,
+   "tau_peak": [
+    7.47,
+    7.45,
+    2.51,
+    0.99,
+    0.57,
+    0.22
+   ],
+   "tau_motor_peak": [
+    7.47,
+    20.61,
+    6.4,
+    1.05,
+    0.57,
+    0.22
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1339,
+    "p50_us": 1.65,
+    "p99_us": 90.25,
+    "max_us": 124.1,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 550,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.475,
+   "first_move_tick": 128,
+   "first_touch_t": 0.78125,
+   "launch": {
+    "p0": [
+     2.081664532395449,
+     0.1478058407855224,
+     1.67298522354241
+    ],
+    "aim": [
+     0.34076772154052015,
+     -0.17341840106475648,
+     1.13615288725323
+    ],
+    "T": 0.6122929385221426,
+    "v0": [
+     -3.057661442524802,
+     -0.5735287557474965,
+     2.1259339185847512
+    ],
+    "spin": [
+     2.284114328290973,
+     -2.7717249338154057,
+     3.3274221192723226
+    ],
+    "release": 0.17691294809636318
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 84,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8300000000000001,
+   "held_s": 1.45,
+   "speed": 4.301,
+   "spin_rad_s": 4.57,
+   "tau_peak": [
+    3.83,
+    7.55,
+    5.18,
+    1.16,
+    0.3,
+    0.11
+   ],
+   "tau_motor_peak": [
+    3.83,
+    19.82,
+    11.66,
+    1.04,
+    0.31,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1367,
+    "p50_us": 1.81,
+    "p99_us": 125.4,
+    "max_us": 162.3,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 565,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5786,
+   "first_move_tick": 125,
+   "first_touch_t": 0.8164583333333334,
+   "launch": {
+    "p0": [
+     1.826367706922107,
+     0.38914424367955514,
+     1.0777130027436534
+    ],
+    "aim": [
+     0.4905076909397303,
+     0.124859412640761,
+     1.0822306279712497
+    ],
+    "T": 0.7568055806748398,
+    "v0": [
+     -1.909266133012122,
+     -0.36865883045992687,
+     3.836273147621211
+    ],
+    "spin": [
+     0.11055192221870902,
+     -2.1660843384113373,
+     -4.018053728601017
+    ],
+    "release": 0.08938264522067446
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 85,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.93,
+   "held_s": 1.46,
+   "speed": 4.335,
+   "spin_rad_s": 3.0,
+   "tau_peak": [
+    2.73,
+    9.09,
+    2.67,
+    0.39,
+    0.19,
+    0.12
+   ],
+   "tau_motor_peak": [
+    2.73,
+    22.55,
+    6.62,
+    0.46,
+    0.19,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1422,
+    "p50_us": 1.64,
+    "p99_us": 90.89,
+    "max_us": 100.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 586,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6548,
+   "first_move_tick": 141,
+   "first_touch_t": 0.9414583333333334,
+   "launch": {
+    "p0": [
+     2.1209528546799294,
+     0.14620474477942136,
+     1.2854436461884349
+    ],
+    "aim": [
+     0.3871240635848146,
+     -0.01770856364145898,
+     1.0554515672029288
+    ],
+    "T": 0.7656126766392632,
+    "v0": [
+     -2.4635517070142,
+     -0.23025440987957274,
+     3.5590709265289115
+    ],
+    "spin": [
+     -2.517273692251393,
+     1.6317158278481212,
+     -0.052644638460804624
+    ],
+    "release": 0.19619010227949946
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 86,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8700000000000001,
+   "held_s": 1.42,
+   "speed": 4.562,
+   "spin_rad_s": 14.91,
+   "tau_peak": [
+    4.28,
+    12.47,
+    2.7,
+    1.01,
+    0.38,
+    0.13
+   ],
+   "tau_motor_peak": [
+    4.28,
+    22.68,
+    6.0,
+    1.13,
+    0.39,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1390,
+    "p50_us": 1.63,
+    "p99_us": 92.27,
+    "max_us": 100.9,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 574,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.3734,
+   "first_move_tick": 99,
+   "first_touch_t": 0.8814583333333333,
+   "launch": {
+    "p0": [
+     2.1657480329502063,
+     0.09701344459842376,
+     1.2546256251644679
+    ],
+    "aim": [
+     0.3578126510511014,
+     0.052150986605693506,
+     1.1202957226430446
+    ],
+    "T": 0.7762312676079344,
+    "v0": [
+     -2.529284413498131,
+     -0.049849724604847066,
+     3.7957554817629737
+    ],
+    "spin": [
+     -4.171687224313234,
+     14.020236069278836,
+     -2.868020336220589
+    ],
+    "release": 0.11895123839705042
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 87,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8300000000000001,
+   "held_s": 0.61,
+   "speed": 4.112,
+   "spin_rad_s": 17.89,
+   "tau_peak": [
+    4.37,
+    5.85,
+    2.55,
+    0.64,
+    0.36,
+    0.14
+   ],
+   "tau_motor_peak": [
+    4.37,
+    19.87,
+    7.51,
+    0.82,
+    0.38,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1377,
+    "p50_us": 1.7,
+    "p99_us": 91.79,
+    "max_us": 101.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 567,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4816,
+   "first_move_tick": 61,
+   "first_touch_t": 0.8408333333333334,
+   "launch": {
+    "p0": [
+     1.9417061100094186,
+     -0.1610717844398778,
+     1.5989037871243041
+    ],
+    "aim": [
+     0.30461206625693965,
+     -0.18248524166068078,
+     1.0435168210492578
+    ],
+    "T": 0.8323485272547262,
+    "v0": [
+     -2.13331571090068,
+     -0.0022657066831220218,
+     3.5149696754527144
+    ],
+    "spin": [
+     6.058661824697617,
+     11.738897278402096,
+     -12.060805093319377
+    ],
+    "release": 0.03584342057477859
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 88,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.28,
+   "spin_rad_s": 15.06,
+   "tau_peak": [
+    16.61,
+    6.29,
+    9.64,
+    1.47,
+    0.92,
+    0.27
+   ],
+   "tau_motor_peak": [
+    16.61,
+    19.15,
+    15.63,
+    1.31,
+    0.91,
+    0.27
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1374,
+    "p50_us": 1.64,
+    "p99_us": 113.82,
+    "max_us": 123.2,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 568,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5968,
+   "first_move_tick": 142,
+   "first_touch_t": 0.7910416666666668,
+   "launch": {
+    "p0": [
+     2.233359070325713,
+     -0.0994940680778692,
+     1.1646892289381607
+    ],
+    "aim": [
+     0.47661502020571345,
+     0.02128336662451455,
+     0.9599640362020422
+    ],
+    "T": 0.7202620608539824,
+    "v0": [
+     -2.6357427643127096,
+     0.2118304234644018,
+     3.3651688571410006
+    ],
+    "spin": [
+     -4.928477402179401,
+     10.830004485310708,
+     -9.23210231564225
+    ],
+    "release": 0.14150517281782757
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 89,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7400000000000001,
+   "held_s": 1.44,
+   "speed": 4.558,
+   "spin_rad_s": 12.7,
+   "tau_peak": [
+    5.34,
+    8.78,
+    1.83,
+    0.76,
+    0.44,
+    0.12
+   ],
+   "tau_motor_peak": [
+    5.34,
+    22.56,
+    6.71,
+    0.82,
+    0.46,
+    0.12
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1325,
+    "p50_us": 1.7,
+    "p99_us": 91.01,
+    "max_us": 397.2,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 546,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.4638,
+   "first_move_tick": 57,
+   "first_touch_t": 0.7522916666666667,
+   "launch": {
+    "p0": [
+     2.2729354581892176,
+     0.369345065139827,
+     1.2548206830379294
+    ],
+    "aim": [
+     0.35178153273040375,
+     0.1410160551275963,
+     1.1212983102098208
+    ],
+    "T": 0.7297726224635743,
+    "v0": [
+     -2.8728403953044843,
+     -0.32009266145796195,
+     3.524117379202865
+    ],
+    "spin": [
+     -11.181521850884822,
+     5.06101796009562,
+     -3.254741439004214
+    ],
+    "release": 0.02964246490961993
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 90,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.88,
+   "held_s": 0.66,
+   "speed": 4.283,
+   "spin_rad_s": 1.35,
+   "tau_peak": [
+    8.92,
+    8.7,
+    12.43,
+    4.6,
+    0.58,
+    0.23
+   ],
+   "tau_motor_peak": [
+    8.92,
+    23.78,
+    17.07,
+    4.38,
+    0.58,
+    0.23
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1406,
+    "p50_us": 1.69,
+    "p99_us": 91.37,
+    "max_us": 176.8,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 582,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5254,
+   "first_move_tick": 294,
+   "first_touch_t": 0.8927083333333334,
+   "launch": {
+    "p0": [
+     1.9803606661986026,
+     -0.4845442420658945,
+     1.2505141530378694
+    ],
+    "aim": [
+     0.44217946394711477,
+     -0.04349183082697533,
+     1.023835832464998
+    ],
+    "T": 0.7853898826850166,
+    "v0": [
+     -2.1267291604853518,
+     0.611763070558017,
+     3.6667153808801145
+    ],
+    "spin": [
+     -1.3020227088163956,
+     0.337146062595423,
+     -0.13914455720239957
+    ],
+    "release": 0.14336343414231448
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 91,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.8300000000000001,
+   "held_s": 0.81,
+   "speed": 3.741,
+   "spin_rad_s": 3.53,
+   "tau_peak": [
+    5.63,
+    5.28,
+    4.98,
+    1.79,
+    0.37,
+    0.11
+   ],
+   "tau_motor_peak": [
+    5.63,
+    22.08,
+    9.96,
+    1.56,
+    0.34,
+    0.11
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1385,
+    "p50_us": 1.77,
+    "p99_us": 108.3,
+    "max_us": 123.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 572,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.5201,
+   "first_move_tick": 156,
+   "first_touch_t": 0.8445833333333334,
+   "launch": {
+    "p0": [
+     2.01334799107529,
+     -0.406165085398007,
+     1.6312150209636374
+    ],
+    "aim": [
+     0.4503347657473124,
+     0.11061067554045562,
+     0.9402736252954169
+    ],
+    "T": 0.7768882591928209,
+    "v0": [
+     -2.1773743996994197,
+     0.7190276292040472,
+     2.9563459948820072
+    ],
+    "spin": [
+     -2.0460503598750024,
+     2.7771457565664885,
+     0.7498912186416996
+    ],
+    "release": 0.10855813130351613
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 92,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.427,
+   "spin_rad_s": 18.55,
+   "tau_peak": [
+    3.79,
+    18.38,
+    10.39,
+    1.33,
+    0.39,
+    0.14
+   ],
+   "tau_motor_peak": [
+    3.79,
+    14.13,
+    15.88,
+    2.11,
+    0.42,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1413,
+    "p50_us": 1.7,
+    "p99_us": 103.53,
+    "max_us": 1097.3,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 585,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.4571,
+   "first_move_tick": 113,
+   "first_touch_t": 0.8979166666666667,
+   "launch": {
+    "p0": [
+     1.8259190725136143,
+     0.4144485497397514,
+     1.0967658191217509
+    ],
+    "aim": [
+     0.4508496671464544,
+     0.10721280110363723,
+     0.9866266246483266
+    ],
+    "T": 0.8215482716947943,
+    "v0": [
+     -1.8202554772412471,
+     -0.44421512528346063,
+     4.011029034392532
+    ],
+    "spin": [
+     17.243960567274424,
+     -3.303996726414096,
+     5.994042681950663
+    ],
+    "release": 0.12167929843526946
+   },
+   "overrun_ticks": [
+    {
+     "k": 155,
+     "wall_us": 1097.3,
+     "cpu_us": 128.0
+    }
+   ]
+  },
+  {
+   "seed": 93,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.7300000000000001,
+   "held_s": 1.32,
+   "speed": 4.735,
+   "spin_rad_s": 0.85,
+   "tau_peak": [
+    5.74,
+    10.41,
+    4.28,
+    0.8,
+    0.38,
+    0.18
+   ],
+   "tau_motor_peak": [
+    5.74,
+    22.83,
+    6.44,
+    0.86,
+    0.4,
+    0.18
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1318,
+    "p50_us": 1.67,
+    "p99_us": 91.03,
+    "max_us": 103.5,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 542,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5437,
+   "first_move_tick": 74,
+   "first_touch_t": 0.7516666666666667,
+   "launch": {
+    "p0": [
+     2.4057174924380953,
+     0.1203059979378811,
+     1.1736630622599633
+    ],
+    "aim": [
+     0.40048508483510986,
+     0.13567291537555592,
+     1.1819366819077113
+    ],
+    "T": 0.6818716186643985,
+    "v0": [
+     -3.2132926184706134,
+     0.025845545742716403,
+     3.4782148246774196
+    ],
+    "spin": [
+     -0.3243725559776357,
+     0.7385813374233771,
+     -0.2707495534325599
+    ],
+    "release": 0.06261069505562276
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 94,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.91,
+   "held_s": 1.53,
+   "speed": 4.387,
+   "spin_rad_s": 8.29,
+   "tau_peak": [
+    6.04,
+    6.16,
+    2.33,
+    0.69,
+    0.46,
+    0.13
+   ],
+   "tau_motor_peak": [
+    6.04,
+    21.71,
+    7.53,
+    0.7,
+    0.45,
+    0.13
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1408,
+    "p50_us": 1.65,
+    "p99_us": 89.25,
+    "max_us": 102.0,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 583,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.5594,
+   "first_move_tick": 67,
+   "first_touch_t": 0.9208333333333334,
+   "launch": {
+    "p0": [
+     1.8969000918704513,
+     -0.2739500306060154,
+     1.547248962729893
+    ],
+    "aim": [
+     0.3634379376445114,
+     0.18980451126137438,
+     1.0837927249936485
+    ],
+    "T": 0.8861350267955102,
+    "v0": [
+     -1.9053037745870094,
+     0.5689333600524425,
+     3.9109944909809764
+    ],
+    "spin": [
+     -3.9669479252614006,
+     -6.257719004754776,
+     3.7176216576574506
+    ],
+    "release": 0.04714202832031198
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 95,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.239,
+   "spin_rad_s": 4.13,
+   "tau_peak": [
+    4.8,
+    20.09,
+    10.19,
+    1.58,
+    0.43,
+    0.14
+   ],
+   "tau_motor_peak": [
+    4.8,
+    13.06,
+    14.97,
+    1.7,
+    0.45,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1344,
+    "p50_us": 1.68,
+    "p99_us": 90.25,
+    "max_us": 35152.7,
+    "budget_us": 1041.7,
+    "overruns": 1,
+    "missed": 1,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 551,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.067,
+   "first_move_tick": 99,
+   "first_touch_t": 0.78,
+   "launch": {
+    "p0": [
+     2.266089323182974,
+     0.07486430492129081,
+     1.2756758004363862
+    ],
+    "aim": [
+     0.43284117420892687,
+     0.1315895031532398,
+     1.050675235840172
+    ],
+    "T": 0.6788534741767536,
+    "v0": [
+     -2.9306868751161956,
+     0.09484384189832842,
+     3.0609066606275106
+    ],
+    "spin": [
+     -1.4096109001982662,
+     -3.7152605207086373,
+     -1.1193781697171852
+    ],
+    "release": 0.11967513383780329
+   },
+   "overrun_ticks": [
+    {
+     "k": 286,
+     "wall_us": 35152.7,
+     "cpu_us": 60.2
+    }
+   ]
+  },
+  {
+   "seed": 96,
+   "task": "r3cup-hard",
+   "success": true,
+   "touched_table_or_floor": false,
+   "first_inside_t": 0.88,
+   "held_s": 1.02,
+   "speed": 4.122,
+   "spin_rad_s": 1.94,
+   "tau_peak": [
+    5.05,
+    6.46,
+    2.81,
+    1.03,
+    0.31,
+    0.13
+   ],
+   "tau_motor_peak": [
+    5.05,
+    20.65,
+    8.0,
+    1.01,
+    0.3,
+    0.14
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1412,
+    "p50_us": 1.73,
+    "p99_us": 92.48,
+    "max_us": 190.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 579,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8069,
+   "first_move_tick": 119,
+   "first_touch_t": 0.8995833333333334,
+   "launch": {
+    "p0": [
+     2.1120676726097614,
+     -0.47101189471031335,
+     1.5222689387771529
+    ],
+    "aim": [
+     0.3447765305559809,
+     0.17884916787190014,
+     0.963194944799738
+    ],
+    "T": 0.7810398331173456,
+    "v0": [
+     -2.4713936679762694,
+     0.9033416893916227,
+     3.1726093323653757
+    ],
+    "spin": [
+     1.1380550877216076,
+     0.3066760748696912,
+     1.5453786646498195
+    ],
+    "release": 0.1587484661604036
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 97,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 3.741,
+   "spin_rad_s": 17.99,
+   "tau_peak": [
+    7.04,
+    11.62,
+    3.65,
+    2.38,
+    0.64,
+    0.19
+   ],
+   "tau_motor_peak": [
+    7.04,
+    16.81,
+    7.46,
+    2.41,
+    0.68,
+    0.19
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1307,
+    "p50_us": 1.65,
+    "p99_us": 90.09,
+    "max_us": 99.3,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 542,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.6896,
+   "first_move_tick": 72,
+   "first_touch_t": 0.6547916666666667,
+   "launch": {
+    "p0": [
+     2.16869351140572,
+     0.1665722557558521,
+     1.693240693980357
+    ],
+    "aim": [
+     0.30369664249028283,
+     -0.17383019795826718,
+     0.9320356086561881
+    ],
+    "T": 0.6575773469728922,
+    "v0": [
+     -3.08020213240495,
+     -0.5103451956162306,
+     2.0605270525637436
+    ],
+    "spin": [
+     -3.5334749703846775,
+     1.3671850402231038,
+     -17.582570596132918
+    ],
+    "release": 0.06339209983662251
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 98,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.531,
+   "spin_rad_s": 7.99,
+   "tau_peak": [
+    3.27,
+    14.05,
+    10.54,
+    1.71,
+    0.2,
+    0.1
+   ],
+   "tau_motor_peak": [
+    3.27,
+    16.52,
+    16.0,
+    1.8,
+    0.18,
+    0.1
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1396,
+    "p50_us": 1.77,
+    "p99_us": 107.24,
+    "max_us": 123.1,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 573,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 0.8315,
+   "first_move_tick": 112,
+   "first_touch_t": 0.8939583333333334,
+   "launch": {
+    "p0": [
+     2.1683221941420796,
+     -0.44751394302765224,
+     1.3123498806851783
+    ],
+    "aim": [
+     0.4709535520968629,
+     -0.06110618778567531,
+     1.1411403420387
+    ],
+    "T": 0.8064193987720677,
+    "v0": [
+     -2.307400865250383,
+     0.5006509965651609,
+     3.8671954220933693
+    ],
+    "spin": [
+     2.896435454405221,
+     -0.926813574106632,
+     7.393317149117108
+    ],
+    "release": 0.10055280730777794
+   },
+   "overrun_ticks": []
+  },
+  {
+   "seed": 99,
+   "task": "r3cup-hard",
+   "success": false,
+   "touched_table_or_floor": true,
+   "first_inside_t": null,
+   "held_s": 0.0,
+   "speed": 4.968,
+   "spin_rad_s": 12.0,
+   "tau_peak": [
+    2.7,
+    20.74,
+    11.58,
+    1.43,
+    0.23,
+    0.1
+   ],
+   "tau_motor_peak": [
+    2.7,
+    13.68,
+    16.9,
+    1.8,
+    0.25,
+    0.09
+   ],
+   "within_ceilings": true,
+   "ticks": {
+    "ticks": 1455,
+    "p50_us": 1.74,
+    "p99_us": 99.5,
+    "max_us": 132.7,
+    "budget_us": 1041.7,
+    "overruns": 0,
+    "missed": 0,
+    "holds": 0,
+    "errors": 0
+   },
+   "reflex": "rust:cupcatch@0.3",
+   "tracker": {
+    "captured": 602,
+    "overflow": 0
+   },
+   "cmd_max_dev_rad": 1.1382,
+   "first_move_tick": 151,
+   "first_touch_t": 0.9800000000000001,
+   "launch": {
+    "p0": [
+     2.242446072118576,
+     -0.41978717778300345,
+     1.0662747487369115
+    ],
+    "aim": [
+     0.3997469338791828,
+     -0.055637088118244776,
+     0.9112786502693438
+    ],
+    "T": 0.8890177674481896,
+    "v0": [
+     -2.281097029497134,
+     0.44168169019364306,
+     4.390785090932433
+    ],
+    "spin": [
+     5.334197412177614,
+     10.684420657144894,
+     1.218882783550616
+    ],
+    "release": 0.14148071923358593
+   },
+   "overrun_ticks": []
+  }
+ ]
+}

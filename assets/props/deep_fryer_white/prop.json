@@ -1,0 +1,33 @@
+{
+ "id": "deep_fryer_white",
+ "usd": "assets/props/deep_fryer_white/deep_fryer_white.usda",
+ "parts": 7,
+ "triangles": 1572,
+ "bounds_local": [
+  -0.2125,
+  -0.199,
+  0.0,
+  0.234,
+  0.199,
+  0.188
+ ],
+ "inventory_size": [
+  0.46,
+  0.41,
+  0.19
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   829,
+   737
+  ],
+  "texels_per_m": 700.0,
+  "coverage": 0.677,
+  "matched_of_covered": 1.0
+ }
+}

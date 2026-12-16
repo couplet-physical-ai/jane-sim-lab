@@ -1,0 +1,33 @@
+{
+ "id": "camo_bag_on_cabinet_short_1",
+ "usd": "assets/props/camo_bag_on_cabinet_short_1/camo_bag_on_cabinet_short_1.usda",
+ "parts": 1,
+ "triangles": 19936,
+ "bounds_local": [
+  -0.1846,
+  -0.1605,
+  0.0,
+  0.1805,
+  0.1603,
+  0.1141
+ ],
+ "inventory_size": [
+  0.38,
+  0.34,
+  0.14
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   292,
+   312
+  ],
+  "texels_per_m": 450.0,
+  "coverage": 0.591,
+  "matched_of_covered": 1.0
+ }
+}

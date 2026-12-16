@@ -1,0 +1,62 @@
+{
+ "eval_seed": 90000,
+ "n_envs": 256,
+ "attempts_target": 1280,
+ "tracker": {
+  "rate_hz": 200.0,
+  "latency_s": 0.02,
+  "sigma_m": 0.002,
+  "dropout": 0.01,
+  "outlier": 0.0,
+  "history": 24,
+  "est_window": 0.3
+ },
+ "by_latency_ms": {
+  "0": {
+   "trained": {
+    "attempts": 1280,
+    "mean_credit": 0.8469,
+    "runs": 256,
+    "mean_run_score": 0.7438,
+    "wall_s": 75.3
+   },
+   "zero": {
+    "attempts": 1280,
+    "mean_credit": 0.0039,
+    "runs": 256,
+    "mean_run_score": 0.002,
+    "wall_s": 27.4
+   },
+   "expert": {
+    "attempts": 1280,
+    "mean_credit": 0.6375,
+    "runs": 256,
+    "mean_run_score": 0.4496,
+    "wall_s": 59.9
+   }
+  },
+  "20": {
+   "trained": {
+    "attempts": 1280,
+    "mean_credit": 0.825,
+    "runs": 256,
+    "mean_run_score": 0.7055,
+    "wall_s": 75.7
+   },
+   "zero": {
+    "attempts": 1280,
+    "mean_credit": 0.0055,
+    "runs": 256,
+    "mean_run_score": 0.0027,
+    "wall_s": 26.9
+   },
+   "expert": {
+    "attempts": 1280,
+    "mean_credit": 0.6516,
+    "runs": 256,
+    "mean_run_score": 0.4625,
+    "wall_s": 73.1
+   }
+  }
+ }
+}

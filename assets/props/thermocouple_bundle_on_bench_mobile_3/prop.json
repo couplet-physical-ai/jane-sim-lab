@@ -1,0 +1,25 @@
+{
+ "id": "thermocouple_bundle_on_bench_mobile_3",
+ "usd": "assets/props/thermocouple_bundle_on_bench_mobile_3/thermocouple_bundle_on_bench_mobile_3.usda",
+ "parts": 2,
+ "triangles": 5024,
+ "bounds_local": [
+  -0.1205,
+  -0.0715,
+  0.01,
+  0.142,
+  0.0527,
+  0.0965
+ ],
+ "inventory_size": [
+  0.27,
+  0.15,
+  0.11
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

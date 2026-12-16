@@ -1,0 +1,25 @@
+{
+ "id": "cardboard_box_stack_east",
+ "usd": "assets/props/cardboard_box_stack_east/cardboard_box_stack_east.usda",
+ "parts": 3,
+ "triangles": 360,
+ "bounds_local": [
+  -0.104,
+  -0.27,
+  0.0,
+  0.104,
+  0.27,
+  0.7588
+ ],
+ "inventory_size": [
+  0.21,
+  0.54,
+  0.76
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

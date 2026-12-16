@@ -1,0 +1,154 @@
+{
+ "weights": "policy.pt",
+ "sha256": "5c6cda2ef913751e4d0ec1240f0c48bbdef9136125d8ee4ac538fd30e6e5cb0b",
+ "env_steps": 1507328,
+ "updates": 368,
+ "wall_s": 510.1,
+ "seed": 0,
+ "device": "cpu",
+ "algo": "PPO (torch)",
+ "hyper": {
+  "T": 64,
+  "N": 64,
+  "epochs": 5,
+  "minibatches": 4,
+  "lr": 0.0003,
+  "gamma": 0.99,
+  "lam": 0.95,
+  "clip": 0.2,
+  "hidden": [
+   128,
+   128
+  ]
+ },
+ "dyn_git": "ef41c0e",
+ "family": "r1-trap",
+ "pace": "slow",
+ "spec_sha": "313eae4b2c0a",
+ "spec": {
+  "K": 5,
+  "air": false,
+  "ball": {
+   "friction": 0.5,
+   "hollow": false,
+   "mass": 0.026,
+   "radius": 0.014,
+   "restitution_table": 0.3,
+   "rolling": 0.005
+  },
+  "bounce_x": [
+   0.55,
+   0.75
+  ],
+  "catch_x": [
+   0.3,
+   0.5
+  ],
+  "catch_y": 0.2,
+  "catch_z": [
+   0.15,
+   0.45
+  ],
+  "family": "r1-trap",
+  "held_rel_speed": 0.05,
+  "held_time": 1.0,
+  "launch_x": [
+   1.8,
+   2.5
+  ],
+  "launch_y": 0.5,
+  "launch_z": [
+   0.3,
+   1.0
+  ],
+  "pace": "slow",
+  "phys_dt": 0.001,
+  "policy_hz": 50.0,
+  "r1_jitter": 0.3,
+  "r1_limit": 4.0,
+  "r2_after": 2.0,
+  "r2_jitter": 0.2,
+  "spin_rev_s": [
+   0.0,
+   10.0
+  ],
+  "still_speed": 0.02,
+  "still_time": 1.0,
+  "tracker": {
+   "dropout": 0.01,
+   "history": 8,
+   "latency_s": 0.015,
+   "outlier": 0.0,
+   "rate_hz": 120.0,
+   "sigma_m": 0.0025
+  },
+  "trap_x": [
+   0.25,
+   0.5
+  ],
+  "trap_y": 0.25,
+  "zone_c": [
+   0.4,
+   0.0
+  ],
+  "zone_r": [
+   0.05,
+   0.1
+  ]
+ },
+ "dr_level": 0.0,
+ "dr_ranges_public": {
+  "mass": [
+   0.8,
+   1.2
+  ],
+  "friction": [
+   0.5,
+   2.0
+  ],
+  "rolling": [
+   0.5,
+   2.0
+  ],
+  "restitution_d": [
+   -0.1,
+   0.1
+  ],
+  "sigma_m": [
+   0.001,
+   0.005
+  ],
+  "latency_s": [
+   0.01,
+   0.045
+  ],
+  "dropout": [
+   0.0,
+   0.05
+  ],
+  "rate_hz": [
+   100.0,
+   250.0
+  ],
+  "kp": [
+   0.8,
+   1.2
+  ],
+  "kv": [
+   0.8,
+   1.2
+  ],
+  "act_delay_s": [
+   0.0,
+   0.03
+  ],
+  "drop_action": [
+   0.0,
+   0.02
+  ]
+ },
+ "train_seed": 10000,
+ "train_cells": "launcher + DR draws from the public 1A spec, train stream only; no first-time task",
+ "backend": "cpu-mujoco rollout",
+ "n_envs": 64
+}

@@ -1,0 +1,33 @@
+{
+ "id": "ceramic_foam_disc",
+ "usd": "assets/props/ceramic_foam_disc/ceramic_foam_disc.usda",
+ "parts": 1,
+ "triangles": 4236,
+ "bounds_local": [
+  -0.0844,
+  -0.1065,
+  0.0,
+  0.0804,
+  0.1006,
+  0.03
+ ],
+ "inventory_size": [
+  0.17,
+  0.215,
+  0.03
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   286,
+   285
+  ],
+  "texels_per_m": 900.0,
+  "coverage": 0.598,
+  "matched_of_covered": 1.0
+ }
+}

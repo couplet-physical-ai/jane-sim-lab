@@ -1,0 +1,25 @@
+{
+ "id": "paper_bag_on_bench_mobile_3",
+ "usd": "assets/props/paper_bag_on_bench_mobile_3/paper_bag_on_bench_mobile_3.usda",
+ "parts": 1,
+ "triangles": 5360,
+ "bounds_local": [
+  -0.078,
+  -0.048,
+  0.0015,
+  0.078,
+  0.048,
+  0.024
+ ],
+ "inventory_size": [
+  0.16,
+  0.1,
+  0.025
+ ],
+ "exceeds_envelope_mm": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "bake": null
+}

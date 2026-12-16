@@ -1,0 +1,89 @@
+# Furnace operation (lab_autonomy.furnace): load the boat crucible with a densetone into the Carbolite CWF 13/65,
+# close it, switch it on, set the setpoint. Stage: robots/tools/build_lab_stage.py --scenario furnace.
+stage: robots/stages/lab_furnace_load.usda
+cell:
+  # the cell stands in front of the CWF (lab (-1.78, 1.00), yaw 180; furnace_cell_check.py); it was rolled there with its arms tucked:
+  # serve with LAB_START_Q=0,0.3,1.0,0.3,0,0 (Anvil's home would put the grippers inside the furnace's front)
+  start_q: [0.0, 0.3, 1.0, 0.3, 0.0, 0.0]
+densetone:
+  prop: densetone
+  diameter: 0.028
+  mass: 0.026
+  mu: 0.43
+boat:
+  prop: alumina_boat_crucible   # MSE PRO JA1200 100 x 100 x 30 mm, cover off; carried by a y-wall pinch
+  arm: left
+  staging_center: [-2.24, 0.368] # free bench spot south of the furnace (taught); the boat's pose is perceived
+  surface_z: 0.865
+  half_size: 0.09
+  size: 0.100
+  height: 0.030
+  wall: 0.004                    # lab-equip estimate
+  tip_depth: 0.015               # pads 15 mm below the rim: the inner pad's lower edge clears the 4 mm floor
+  mass: 0.312
+  pitch_deg: [50, 45, 55]        # hand pitched from top-down toward the furnace
+furnace:
+  machine: furnace_carbolite     # Carbolite CWF 13/65 + 301 controller (lab-equip assets/equipment/furnace_carbolite)
+  door_arm: right
+  door_open_lift: 0.30           # open_at (README): bottom edge 22 mm above the opening
+  door_open_min: 0.27            # accepted: bottom edge at most 8 mm below the opening's top (the soft arm lags the load)
+  # deepest spots the boat arm reaches with the boat (rear over the lip), deepest first (furnace_cell_check.py)
+  set_down_xy: [[-2.20, 1.0], [-2.20, 1.03], [-2.18, 1.0], [-2.18, 1.03], [-2.16, 1.0], [-2.16, 1.03]]
+  push_to_x: -2.24               # then pushed in: boat centre 120 mm behind the door panel's inner face (-2.12), its near wall 70 mm
+                                 # behind it (lead 06:28Z: P5 starts from -2.24 +- 5 mm; -2.27 left the hand too deep over the lip on GPU)
+  push_tol: 0.005                # another (short) stroke while the pole camera sees the boat more than 5 mm short
+  hearth_z: 1.225
+  lip_x: -2.068                  # entrance lip front
+  carry_clear: 0.018             # boat bottom above the hearth while sliding in
+  origin_lab: [-2.540, 1.055, 0.865]   # furnace_carbolite placement (asset frame origin, yaw 0)
+  door_slab_x: [-2.120, -2.093]  # the door panel (README: door face x -2.094, panel on the lip)
+  door_y: [0.78, 1.33]
+  door_h: 0.33
+  setpoint_c: 950                # example furnace program: 15 C/min to 950 C, 60 min dwell, cool to 500 C
+  ramp_rate_c_per_min: 15        # 301 SPrr, pre-programmed with the setpoint
+  # the 301 keeps its setpoint through power-off; the lab programmed it (scenario setup, not a robot action). Its keys
+  # are 7 x 4 mm silicone caps flush with the bezel bars: the Anvil fingertips bottom on the bars (a stylus would be
+  # needed), so the robot starts the run with the instrument switch and the 301 heats to its setpoint at once.
+  preset_setpoint: true
+  time_scale: 1200               # thermal model speed-up for the heat / dwell / cool watch (simulation only): 1 s = 20 min
+  watch_s: 45                    # simulated seconds watched at most (x time_scale = furnace time)
+  dwell_min: 60                  # example furnace program: 60 min dwell
+  cool_to_c: 25                  # cool-down: setpoint to ambient (elements off), door shut
+  open_below_c: 500              # the example program cools to 500 C (then ramps back); the watch ends there
+  handover_xy: [-2.16, 1.003]    # P4b -> P4c: where P4b leaves the boat (lab xy, the pole camera re-measures it)
+  # wedge-top push (pinch-free close): on GPU the fingers missed the wedge top by 16 mm (P4c s0/s1); the door is
+  # closed by pinch strokes (the closed-door pinch launch was fixed: pad damping 2 N s/m)
+  close_by_wedge_top: false
+hero:
+  eye: [-0.95, -0.15, 1.75]
+  target: [-2.15, 0.85, 1.15]
+  hfov_deg: 55
+unload:
+  # P5 (lab_autonomy.furnace_unload): cart B, after the cool-down. Two-hand door lift (FurnaceLoad.move_door_both), the
+  # boat pulled out to the lip by the open fingers hooked over its front wall, a y-wall pinch, carried to the bench.
+  # Offline reach check: python -m lab_autonomy.furnace_unload check --desc /tmp/furnace_desc.json
+  door_min: 0.25                 # accepted door lift: the hand and the carried boat pass under its bottom (lab z >= 1.475)
+  boat_guess_xy: [-2.239, 0.997] # taught: where P4c's push leaves the boat (lab); the pole camera re-measures it
+  pull_to_x: -2.16               # boat centre after the pull: its front over the entrance lip (P4b's hand-over spot)
+  # front-wall straddle: a fingertip hook INSIDE the wall is 4-20 cm out of reach from cart B, an upright straddle hits
+  # the mouth by 2-8 cm; the reachable one leans toward lab north and tilts into the furnace (pads not parallel to the
+  # wall, so the fingers stay open and the inner one hooks the wall's inner face ~6 mm below the rim)
+  front_v: [0.035, 0.03, 0.025, 0.02]   # along the wall from the boat centre (lab +y)
+  front_lean_deg: [40, 30, 45, 20, 50]
+  front_tilt_deg: [30, 35, 25, 40]
+  front_tip_depth: 0.016         # target pad point below the rim (the inner finger's real depth: hook_geometry)
+  hook_open: 0.025               # per finger (live run 1: 0.015/0.024 gave a 5.7 mm hook that rode over the rim)
+  hook_min_depth: 0.007
+  pull_close: true               # close on the wall before the pull (false: the open inner finger hooks it)
+  hook_pre_up: [0.05, 0.04, 0.03, 0.022]   # straight down onto the wall from here (the hand stays under the door)
+  pre_up: 0.05                   # fingers up out of the boat after the pull
+  lip_margin: 0.002              # hand a few mm over the entrance lip / under the opening (conservative spheres)
+  contact_margin: -0.004         # contact strokes (descent onto a wall, pull, lift, slide out): sphere model over-covers
+  pinch_along: [0.0, 0.02, -0.02]
+  pick_pre_up: [0.06, 0.045, 0.035, 0.025]
+  carry_clear: 0.018             # boat bottom above the hearth while it slides out
+  out_dx: [0.10, 0.08, 0.06]     # slide out toward the room at carry height before the free-space carry
+  staging_center: [-2.24, 0.368] # bench spot the boat cools on (P4a/b's staging spot, free)
+  surface_z: 0.865
+  set_above: 0.10
+  set_yaw_deg: [0, 10, -10, 20, -20]

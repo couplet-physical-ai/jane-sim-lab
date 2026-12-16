@@ -1,0 +1,10 @@
+{
+ "pose": {
+  "x": 2.185,
+  "y": 2.21,
+  "z": 0.0,
+  "yaw_deg": -180.0
+ },
+ "mass_kg": 43.344,
+ "note": "inventory pose (lab-world worktable_east); top 0.79 x 1.34 m centred on it. Free-standing on its 4 foot plates. y 2.21 (+0.04 m from 2.17; the scan footprint centre is y 2.207): at 2.17 the SE corner overlapped wire_shelf's north end by 8.4 mm at t=0 (lab-world check_overlap 2026-11-12); the scan puts the table's south edge just north of the shelf."
+}

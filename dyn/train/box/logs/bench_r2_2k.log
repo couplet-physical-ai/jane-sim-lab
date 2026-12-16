@@ -1,0 +1,7 @@
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+{"n": 4, "policy_steps": 100, "ball_pos_dev_m_max": 1.7616555672591119, "ball_pos_dev_m_median": 0.0716005727882611, "first_step_dev_over_1mm": 7, "credits_cpu": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "credits_mjx": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "wall_s_both": 14.1}
+{"n_envs": 4096, "compile_s": 7.9, "env_steps_per_s": 5029, "physics_steps_per_s": 201158}
+{"n_envs": 16384, "compile_s": 8.7, "env_steps_per_s": 17883, "physics_steps_per_s": 715314}
+{"n_envs": 32768, "compile_s": 10.1, "env_steps_per_s": 12056, "physics_steps_per_s": 482237}
+RESULT {"family": "r2-catch", "jax_devices": ["cuda:0"], "equivalence": {"n": 4, "policy_steps": 100, "ball_pos_dev_m_max": 1.7616555672591119, "ball_pos_dev_m_median": 0.0716005727882611, "first_step_dev_over_1mm": 7, "credits_cpu": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "credits_mjx": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "wall_s_both": 14.1}, "throughput": [{"n_envs": 4096, "compile_s": 7.9, "env_steps_per_s": 5029, "physics_steps_per_s": 201158}, {"n_envs": 16384, "compile_s": 8.7, "env_steps_per_s": 17883, "physics_steps_per_s": 715314}, {"n_envs": 32768, "compile_s": 10.1, "env_steps_per_s": 12056, "physics_steps_per_s": 482237}]}

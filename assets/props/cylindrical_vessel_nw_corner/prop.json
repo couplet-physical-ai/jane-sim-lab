@@ -1,0 +1,33 @@
+{
+ "id": "cylindrical_vessel_nw_corner",
+ "usd": "assets/props/cylindrical_vessel_nw_corner/cylindrical_vessel_nw_corner.usda",
+ "parts": 3,
+ "triangles": 2320,
+ "bounds_local": [
+  -0.151,
+  -0.151,
+  0.0,
+  0.151,
+  0.151,
+  1.135
+ ],
+ "inventory_size": [
+  0.3,
+  0.3,
+  1.14
+ ],
+ "exceeds_envelope_mm": [
+  2.0,
+  2.0,
+  0.0
+ ],
+ "bake": {
+  "atlas_px": [
+   335,
+   312
+  ],
+  "texels_per_m": 250.0,
+  "coverage": 0.687,
+  "matched_of_covered": 1.0
+ }
+}

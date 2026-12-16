@@ -1,0 +1,58 @@
+# Thermal-analyzer station (lab_autonomy.thermal): P8 TPS on the Thermtest MP-1 + P6 handheld type-K probe.
+# Stages: robots/tools/build_lab_stage.py --scenario thermal_tps | thermal_tc (robots/tools/scenarios/thermal.py).
+stage: robots/stages/lab_thermal_tps.usda
+stage_tc: robots/stages/lab_thermal_tc.usda
+cell:
+  # rolled up to bench_mobile_1 facing north (yaw 90), lift at max, arms tucked (serve with LAB_START_Q=0,0.3,1.0,0.3,0,0)
+  start_q: [0.0, 0.3, 1.0, 0.3, 0.0, 0.0]
+densetone:            # the whole ball (P6); Transfer's lab map leaves it out
+  prop: densetone
+  diameter: 0.028
+  mass: 0.026
+  mu: 0.43
+mp1:
+  machine: thermal_analyzer_gray
+  root: /World/Lab/Equipment/thermal_analyzer_gray
+  head_arm: right                # (legacy single-hand-role keys; P8 sets the roles per step, see TPS.run)
+  place_arm: left
+  holder_caption: "holder: generic model, not photographed; swing lever added for operability"
+  lever_out_rad: -1.0             # lever push out to here (-57 deg; push in clears 4.0-5.4 mm from -50..-62, nothing from full out)
+  out_min_rad: -0.85             # sensor arm out far enough: the lower half places from >= 45 deg, the lever push in plans from -53 (offline screen)
+  first_head_arm: left           # P8: lifts and holds the head while the other hand loads the lower half, then sets it down
+  sensor_arm_side: right         # P8: swings the sensor arm out and back in, loads the lower half, then holds the head
+  head_lift: 0.072               # README: >= 45 mm; lifted to 75 mm (up stop 82 mm) so the loading hand can come in steeper
+  head_mass: 0.72                # head + weight disc (README), carried as a TCP payload in the capacity check
+  head_grasp: rod                # knob | rod: where the head arm pinches it
+  pitch_deg: [75, 70, 80, 65]   # hand pitch from straight down toward the holder for the hemisphere grasps
+  lower_release_dz: 0.0015       # lower half: release with its flat face this far above the seated height
+  upper_release_dz: 0.0005       # upper half: release this far above the sensor top (lab-equip: lower to touch, release)
+  screen_press_depth: 0.004      # fingertip past the touchscreen surface (soft arm: ~0.5-1 N)
+hemi:
+  props: [hemi_lower, hemi_upper]
+  radius: 0.014
+  mass: 0.0130
+  spot_center: [0.225, 3.860]    # (legacy: both halves around one spot)
+  lower_spot: [0.410, 3.875]     # taught: where the lower half is laid out (cut face up), right of the holder (scenario); 20 mm behind the front edge: on GPU the faceted dome rests ~18 deg tilted, rolling ~4 mm (at 5 mm it rolled off the edge, dev1/dev4)
+  upper_spot: [0.250, 3.860]     # taught: where the upper half is laid out (cut face down), left of the holder (scenario)
+  spot_z: 1.108                  # MP-1 housing top
+  edge_y: 3.855                  # MP-1 top front edge (lab y); the sloped front panel falls away in front of it
+  slope_dz_dy: 1.571             # front panel slope (0.165 m over 0.105 m, thermal_analyzer_gray build)
+  dish_center: [0.17, 3.95]      # P6: the ball's dish on the MP-1 top left of the holder (scenario)
+  dish_floor_z: 1.110            # MP-1 top 1.108 + 2 mm glass floor
+dish:
+  prop: sample_dish
+  surface_z: 1.108
+  inner_r: 0.073
+probe:
+  machine: handheld_tc_probe
+  prop: handheld_thermometer_meter
+  arm: left                      # takes the probe (the clip is in front of it), touches the ball
+  steady_arm: right              # wrist camera on the ball, steadies the dish
+  exit_temp_c: 200.0             # P5 hand-off: ball out of the furnace at this temperature (scenario, captioned; lab-robots: ~200 C at door opening)
+  exit_age_s: 90.0               # ...this long before the phase starts (boat out, ball to the dish, cart rolled over)
+  settle_band_c: 0.5             # reading settled = no longer rising: up < this over settle_window_s (it then follows the cooling ball down)
+  settle_window_s: 3.0
+  max_hold_s: 50.0               # (GPU s9: a lost contact + re-aims needs the extra time; a clean touch settles in ~15 s)
+  touch_press_mm: 0.5            # after the first touch (the contact report already lags); 0.25 (s19) lost the contact at 11 s with the ball still
+  follow_every_s: 0.5            # during the hold the right wrist camera re-locates the ball this often...
+  follow_min_mm: 0.35            # ...and the hand follows once it has moved this much (camera noise ~0.2 mm, s19; s17 lost at 0.3 mm behind with 0.4 mm)
